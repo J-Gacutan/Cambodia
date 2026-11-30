@@ -30,6 +30,7 @@ export function layerDisplayTitle(layer: MapLayer): string {
     .replace(/GO class 8\s*±\s*CAUTION class 4/gi, "Open land opportunity ± tide reasons to pause")
     .replace(/≥\s*MMU/gi, "≥ 0.5 ha")
     .replace(/\bMMU\b/gi, "minimum site size");
+}
 
 /** Format project_overlap_ids for inspect (prefer VCS ####). */
 export function formatVerraIds(ids: string[] | null | undefined): string {
