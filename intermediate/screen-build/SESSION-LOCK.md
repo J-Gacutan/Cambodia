@@ -4,9 +4,11 @@
 
 ## Active lock
 
-- `khm-kgt` Coastal laws on screening console (About / Read / Act) — claimed by worker `bc-d93ce2c0…`. Branch `cursor/coastal-laws-in-app-24c8` off `origin/main` (`4f60281`, includes PR #35 pond `#C2185B`). UI copy only (`lawNotes.ts`, About accordion, Act box, shortlist report, tenure/verra informatives, Legal stop line); do not restomp open-cleared pin or invent MoE core GIS / STOP(legal).
+- None. `khm-kgt` coastal-laws-in-app shipped as PR #41 (`cursor/coastal-laws-in-app-24c8`); awaiting review/merge.
 
 ## Cleared / closed recently (do not reopen)
+
+- `khm-kgt` Coastal laws on screening console — PR #41 open (`cursor/coastal-laws-in-app-24c8` off `4f60281`).
 
 - `CSR-39` Means page presentation — prior lock; do not reopen unless reclaimed.
 - `CSR-38` GMW Locate loss — PR #31 merged (`a3d5e39`).
