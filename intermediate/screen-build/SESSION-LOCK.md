@@ -1,13 +1,16 @@
-# Session lock notice (25 Nov 2026)
+# Session lock notice (30 Nov 2026)
 
 **Rule.** A beads claim blocks every other session. Do not work an `in_progress` issue you did not claim.
 
 ## Active lock
 
-- `CSR-39` Means page presentation — claimed by worker `bc-8f762fe2…`. Branch `cursor/means-presentation-8bb9` off `a3d5e39` (main after #31 GMW loss). UI-only on `CasesPage` / Means copy + CSS; do not restomp change-stubs or open-cleared pin.
+- None. `khm-kgt` coastal-laws-in-app shipped as PR #41 (`cursor/coastal-laws-in-app-24c8`); awaiting review/merge.
 
 ## Cleared / closed recently (do not reopen)
 
+- `khm-kgt` Coastal laws on screening console — PR #41 open (`cursor/coastal-laws-in-app-24c8` off `4f60281`).
+
+- `CSR-39` Means page presentation — prior lock; do not reopen unless reclaimed.
 - `CSR-38` GMW Locate loss — PR #31 merged (`a3d5e39`).
 - Locate basemap-swap (`cursor/locate-basemap-swap-c0ec`) — PR #29 merged (`e6ec7f5`).
 - Act report QR (`khm-e8c`) / Act-About plain-copy — merged via PR #25 / #26 (24 Nov 2026).

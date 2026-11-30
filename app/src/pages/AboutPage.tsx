@@ -21,15 +21,26 @@ import { changeLayerTitle, stripRegisterCodes } from "../lib/changeLabels";
 import { loadChangeIndex, type ChangeIndex, type ChangeLayerMeta } from "../lib/changeLayers";
 import { parseEvidenceClass } from "../lib/evidence";
 import { layerDisplayTitle } from "../lib/layerLabels";
+import { LawNotesPanel } from "../common/LawNotesPanel";
+import { parseLawContextFlags, parseLawTopics } from "../lib/lawNotes";
 import { useBundle } from "../lib/useBundle";
-import { hashPath, useHash } from "../lib/hash";
+import { hashPath, hashQuery, useHash } from "../lib/hash";
 
-type SectionId = "how" | "colours" | "limits" | "data" | "licence" | "locate" | "layers";
+type SectionId =
+  | "how"
+  | "colours"
+  | "limits"
+  | "law"
+  | "data"
+  | "licence"
+  | "locate"
+  | "layers";
 
 const SECTIONS: { id: SectionId; nav: string }[] = [
   { id: "how", nav: "How it works" },
   { id: "colours", nav: "Colours" },
   { id: "limits", nav: "Limits" },
+  { id: "law", nav: "Law notes" },
   { id: "data", nav: "Data" },
   { id: "licence", nav: "Licence" },
   { id: "locate", nav: "Locate layers" },
@@ -69,12 +80,23 @@ function mapLayerHaystack(layer: MapLayer): string {
 
 export default function AboutPage() {
   const hash = useHash("#about");
-  const onLicence = hashPath(hash) === "licence";
+  const path = hashPath(hash);
+  const query = hashQuery(hash);
+  const onLicence = path === "licence";
+  const onLaw = path === "law";
+  const lawFlags = parseLawContextFlags(query.get("r"));
+  const lawTopics = parseLawTopics(query.get("t"));
   const manifest = useBundle(loadManifest);
   const layers = useBundle(loadMapLayers);
   const [changeIndex, setChangeIndex] = useState<ChangeIndex | null>(null);
   const [changeError, setChangeError] = useState<string | null>(null);
-  const [expanded, setExpanded] = useState<Set<SectionId>>(() => new Set<SectionId>(["how"]));
+  const [expanded, setExpanded] = useState<Set<SectionId>>(() => {
+    if (typeof window === "undefined") return new Set<SectionId>(["how"]);
+    const start = hashPath(window.location.hash || "#about");
+    if (start === "law") return new Set<SectionId>(["law"]);
+    if (start === "licence") return new Set<SectionId>(["licence"]);
+    return new Set<SectionId>(["how"]);
+  });
   const [filter, setFilter] = useState("");
   const publicReady = manifest.data?.public_ready === true;
   const version = manifest.data?.version ?? BUNDLE_VERSION;
@@ -97,15 +119,21 @@ export default function AboutPage() {
 
   useEffect(() => {
     if (!onLicence) return;
-    setExpanded((prev) => {
-      if (prev.has("licence")) return prev;
-      const next = new Set(prev);
-      next.add("licence");
-      return next;
+    // Deep link: open only Licence (same as jumping via the chip).
+    setExpanded(new Set<SectionId>(["licence"]));
+    requestAnimationFrame(() => {
+      document.getElementById("licence")?.scrollIntoView({ behavior: "smooth", block: "start" });
     });
-    const el = document.getElementById("licence");
-    el?.scrollIntoView({ behavior: "smooth", block: "start" });
   }, [onLicence, changeIndex, layers.data]);
+
+  useEffect(() => {
+    if (!onLaw) return;
+    // Deep link: open only Law notes — avoids stacking How + Law under a tall jump nav.
+    setExpanded(new Set<SectionId>(["law"]));
+    requestAnimationFrame(() => {
+      document.getElementById("law")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  }, [onLaw, changeIndex, layers.data]);
 
   useEffect(() => {
     if (!filterQ) return;
@@ -160,12 +188,18 @@ export default function AboutPage() {
       next.add(id);
       return next;
     });
+    const current = hashPath(window.location.hash || "#about");
     if (id === "licence") {
-      if (hashPath(window.location.hash || "#about") !== "licence") {
+      if (current !== "licence") {
         window.location.hash = "licence";
         return;
       }
-    } else if (hashPath(window.location.hash || "#about") === "licence") {
+    } else if (id === "law") {
+      if (current !== "law") {
+        window.location.hash = "law";
+        return;
+      }
+    } else if (current === "licence" || current === "law") {
       window.location.hash = "about";
     }
     requestAnimationFrame(() => {
@@ -328,6 +362,15 @@ export default function AboutPage() {
               approved or refused. Ministry core-zone stops are not on this pack yet — until they are, that check
               stays unavailable. Case B is not in this pack (no open-water override example or data).
             </p>
+          </AccordionContent>
+        </AccordionItem>
+
+        <AccordionItem isExpanded={expanded.has("law")} id="law" className="khm-about-section">
+          <AccordionToggle id="about-toggle-law" onClick={() => toggleSection("law")}>
+            Law notes (screening context)
+          </AccordionToggle>
+          <AccordionContent id="about-expand-law">
+            <LawNotesPanel flags={lawFlags} topics={lawTopics} />
           </AccordionContent>
         </AccordionItem>
 

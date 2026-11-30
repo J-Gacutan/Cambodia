@@ -31,6 +31,8 @@ import {
 import { captureShortlistMapShots } from "../lib/reportMapShots";
 import { useBundle } from "../lib/useBundle";
 import { meaningForClass, suitabilityLabel } from "../lib/classMeaning";
+import { LawNotesPointer } from "../common/LawNotesPanel";
+import { flagsFromDrivers, lawNotesHref } from "../lib/lawNotes";
 import { IllustrativeBadge } from "../common/Evidence";
 
 function shortlistAsProps(row: ShortlistItem): FeatureProps {
@@ -78,6 +80,13 @@ export default function LicencePage() {
   const [mapShotBusy, setMapShotBusy] = useState(false);
   const [mapShotProgress, setMapShotProgress] = useState<string | null>(null);
   const holds = useMemo(() => holdSummary(shortlist), [shortlist]);
+  const lawFlags = useMemo(() => {
+    const ids = new Set<CautionDriverId>();
+    for (const row of shortlist) {
+      for (const id of driversForFeature(shortlistAsProps(row))) ids.add(id);
+    }
+    return flagsFromDrivers(ids);
+  }, [shortlist]);
   const goCount = shortlist.filter((r) => r.suitability === "go").length;
   const cautionCount = shortlist.length - goCount;
   const ha = shortlist.reduce((s, r) => s + (Number.isFinite(r.area_ha) ? r.area_ha : 0), 0);
@@ -374,6 +383,11 @@ export default function LicencePage() {
         )}
       </PageSection>
 
+      <PageSection className="khm-prose">
+        <Title headingLevel="h2">Law notes</Title>
+        <LawNotesPointer flags={lawFlags} />
+      </PageSection>
+
       <PageSection>
         <Title headingLevel="h2">What to do next</Title>
         <ol className="khm-act-next">
@@ -382,8 +396,9 @@ export default function LicencePage() {
             check (tide, height, converted land, ponds), not a blanket “no”.
           </li>
           <li>
-            <strong>Check rights and projects</strong> — where the map shows a protected area, a pond reason to pause,
-            or an existing carbon project, confirm with the right authorities before any claim.
+            <strong>Check rights and projects</strong> — where the map shows a protected area, pond, or carbon-project
+            flag, confirm with the right authorities before any claim. Flags stay context, not approvals — see{" "}
+            <a href={lawNotesHref(lawFlags.length ? { flags: lawFlags } : null)}>About → Law notes</a>.
           </li>
           <li>
             <strong>Share carefully</strong> — this is a research check. Read{" "}

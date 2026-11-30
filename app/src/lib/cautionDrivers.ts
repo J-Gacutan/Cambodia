@@ -76,7 +76,7 @@ export const CAUTION_DRIVERS: CautionDriver[] = [
     label: "Protected-area flag",
     short: "Rights",
     holdsBack:
-      "A protected-area or similar rights flag is present (for example Ramsar). Confirm access before any claim. Ministry core-zone stops are not on this pack yet.",
+      "A protected-area or similar rights flag is present (for example Ramsar). Confirm access before any claim. Ministry core-zone Legal stop is not on this pack yet — CAUTION context, not an approval.",
     source: "Ramsar and protected-area attributes. A known flag is not a clearance.",
     status: "partial",
     color: "#6B4C9A"
