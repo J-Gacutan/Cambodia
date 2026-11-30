@@ -526,17 +526,17 @@
   max-width: 40rem;
   white-space: normal;
 }
+/* Not sticky — PF accordion toggles use z-index 100; a sticky nav under them
+   stacks chips/search over section titles when jumping to Law notes / Licence. */
 .khm-about-nav {
-  position: sticky;
-  top: 0;
-  z-index: 20;
+  position: relative;
+  z-index: 1;
   margin: 0.75rem 0 1rem;
   padding: 0.65rem 0.75rem 0.75rem;
   max-width: 40rem;
   box-sizing: border-box;
   border: 1px solid var(--pf-t--global--border--color--default, #c7c7c7);
   background: var(--pf-t--global--background--color--primary--default, #fff);
-  box-shadow: 0 1px 0 var(--pf-t--global--border--color--default, #c7c7c7);
 }
 .khm-about-nav-hint {
   margin: 0 0 0.5rem;
@@ -573,7 +573,13 @@
   max-width: 40rem;
 }
 .khm-about-section {
-  scroll-margin-top: 7.5rem;
+  scroll-margin-top: 1rem;
+}
+.khm-about .khm-about-accordion .pf-v6-c-accordion__toggle {
+  /* Keep toggles in normal document paint order under the jump nav. */
+  position: relative;
+  z-index: auto;
+  background: var(--pf-t--global--background--color--primary--default, #fff);
 }
 .khm-about .khm-about-accordion .pf-v6-c-accordion__toggle-text {
   font-weight: 600;

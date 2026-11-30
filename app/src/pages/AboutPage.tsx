@@ -86,7 +86,13 @@ export default function AboutPage() {
   const layers = useBundle(loadMapLayers);
   const [changeIndex, setChangeIndex] = useState<ChangeIndex | null>(null);
   const [changeError, setChangeError] = useState<string | null>(null);
-  const [expanded, setExpanded] = useState<Set<SectionId>>(() => new Set<SectionId>(["how"]));
+  const [expanded, setExpanded] = useState<Set<SectionId>>(() => {
+    if (typeof window === "undefined") return new Set<SectionId>(["how"]);
+    const start = hashPath(window.location.hash || "#about");
+    if (start === "law") return new Set<SectionId>(["law"]);
+    if (start === "licence") return new Set<SectionId>(["licence"]);
+    return new Set<SectionId>(["how"]);
+  });
   const [filter, setFilter] = useState("");
   const publicReady = manifest.data?.public_ready === true;
   const version = manifest.data?.version ?? BUNDLE_VERSION;
@@ -109,26 +115,20 @@ export default function AboutPage() {
 
   useEffect(() => {
     if (!onLicence) return;
-    setExpanded((prev) => {
-      if (prev.has("licence")) return prev;
-      const next = new Set(prev);
-      next.add("licence");
-      return next;
+    // Deep link: open only Licence (same as jumping via the chip).
+    setExpanded(new Set<SectionId>(["licence"]));
+    requestAnimationFrame(() => {
+      document.getElementById("licence")?.scrollIntoView({ behavior: "smooth", block: "start" });
     });
-    const el = document.getElementById("licence");
-    el?.scrollIntoView({ behavior: "smooth", block: "start" });
   }, [onLicence, changeIndex, layers.data]);
 
   useEffect(() => {
     if (!onLaw) return;
-    setExpanded((prev) => {
-      if (prev.has("law")) return prev;
-      const next = new Set(prev);
-      next.add("law");
-      return next;
+    // Deep link: open only Law notes — avoids stacking How + Law under a tall jump nav.
+    setExpanded(new Set<SectionId>(["law"]));
+    requestAnimationFrame(() => {
+      document.getElementById("law")?.scrollIntoView({ behavior: "smooth", block: "start" });
     });
-    const el = document.getElementById("law");
-    el?.scrollIntoView({ behavior: "smooth", block: "start" });
   }, [onLaw, changeIndex, layers.data]);
 
   useEffect(() => {
