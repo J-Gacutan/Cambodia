@@ -115,13 +115,25 @@ def to_wgs84(geom, src_crs):
 
 
 def province_lookup(provinces_gdf, geom_wgs84):
-    """Return shapeName of first intersecting coastal province, else None."""
+    """Return shapeName of coastal province with largest intersection, else None.
+
+    Border patches can touch more than one ADM1. First-intersect followed L20
+    file order (Koh Kong, Kep, Kampot, Preah Sihanouk) and mislabeled ~21
+    patches for the Read place filter. Match clip_go_caution_to_cambodia.province_for.
+    """
     if provinces_gdf is None or geom_wgs84.is_empty:
         return None
     hits = provinces_gdf[provinces_gdf.intersects(geom_wgs84)]
     if hits.empty:
         return None
-    return str(hits.iloc[0]["shapeName"])
+    best = None
+    best_area = -1.0
+    for _, row in hits.iterrows():
+        area = float(row.geometry.intersection(geom_wgs84).area)
+        if area > best_area:
+            best_area = area
+            best = str(row["shapeName"])
+    return best
 
 
 def feature_props(
