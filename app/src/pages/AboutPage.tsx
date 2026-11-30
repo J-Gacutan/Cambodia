@@ -21,9 +21,10 @@ import { changeLayerTitle, stripRegisterCodes } from "../lib/changeLabels";
 import { loadChangeIndex, type ChangeIndex, type ChangeLayerMeta } from "../lib/changeLayers";
 import { parseEvidenceClass } from "../lib/evidence";
 import { layerDisplayTitle } from "../lib/layerLabels";
-import { LAW_CLAIM_CEILING, LAW_NOTES, LAW_PACK_POINTER } from "../lib/lawNotes";
+import { LawNotesPanel } from "../common/LawNotesPanel";
+import { parseLawContextFlags, parseLawTopics } from "../lib/lawNotes";
 import { useBundle } from "../lib/useBundle";
-import { hashPath, useHash } from "../lib/hash";
+import { hashPath, hashQuery, useHash } from "../lib/hash";
 
 type SectionId =
   | "how"
@@ -80,8 +81,11 @@ function mapLayerHaystack(layer: MapLayer): string {
 export default function AboutPage() {
   const hash = useHash("#about");
   const path = hashPath(hash);
+  const query = hashQuery(hash);
   const onLicence = path === "licence";
   const onLaw = path === "law";
+  const lawFlags = parseLawContextFlags(query.get("r"));
+  const lawTopics = parseLawTopics(query.get("t"));
   const manifest = useBundle(loadManifest);
   const layers = useBundle(loadMapLayers);
   const [changeIndex, setChangeIndex] = useState<ChangeIndex | null>(null);
@@ -366,15 +370,7 @@ export default function AboutPage() {
             Law notes (screening context)
           </AccordionToggle>
           <AccordionContent id="about-expand-law">
-            <p>{LAW_CLAIM_CEILING}</p>
-            <ul className="khm-plain-list">
-              {LAW_NOTES.map((note) => (
-                <li key={note.title}>
-                  <strong>{note.title}</strong> — {note.body}
-                </li>
-              ))}
-            </ul>
-            <p className="pf-v6-u-font-size-sm">{LAW_PACK_POINTER}</p>
+            <LawNotesPanel flags={lawFlags} topics={lawTopics} />
           </AccordionContent>
         </AccordionItem>
 

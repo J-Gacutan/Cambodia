@@ -18,7 +18,13 @@ import {
   type CautionDriverId,
   driversForFeature
 } from "./cautionDrivers";
-import { LAW_CLAIM_CEILING, LAW_PACK_POINTER, LAW_REPORT_BULLETS } from "./lawNotes";
+import {
+  LAW_ABOUT_POINTER,
+  LAW_CLAIM_CEILING,
+  LAW_PACK_POINTER,
+  flagsFromDrivers,
+  lawNotesHref
+} from "./lawNotes";
 import { flagLabel, type FeatureProps } from "./bundle";
 import { meaningForClass, suitabilityLabel } from "./classMeaning";
 import { reportMapShotHtml } from "./reportMapShots";
@@ -194,12 +200,14 @@ export function shortlistReportMarkdown(rows: ShortlistItem[], meta: ShortlistRe
   for (const row of rows) {
     lines.push(...siteMarkdownTable(row, meta));
   }
+  const lawFlags = flagsFromDrivers(
+    rows.flatMap((row) => driversForFeature(asProps(row)))
+  );
+  const lawHref = lawNotesHref(lawFlags.length ? { flags: lawFlags } : null);
   lines.push(
-    `## Law notes (screening context)`,
+    `## Law notes`,
     ``,
-    LAW_CLAIM_CEILING,
-    ``,
-    ...LAW_REPORT_BULLETS.map((b) => `- ${b}`),
+    `${LAW_CLAIM_CEILING} ${LAW_ABOUT_POINTER} in the console: \`${lawHref}\`.`,
     ``,
     LAW_PACK_POINTER,
     ``,
@@ -208,7 +216,7 @@ export function shortlistReportMarkdown(rows: ShortlistItem[], meta: ShortlistRe
     `| Step | Action |`,
     `| --- | --- |`,
     `| 1 | Field visit — walk GO sites first; treat each CAUTION reason as a named check. |`,
-    `| 2 | Rights / access — confirm with MoE (inside a PA) or FiA/MAFF (outside); never CFi-committee-only contracts; flags are context not approvals. |`,
+    `| 2 | Rights / access — confirm with authorities where a protected-area or carbon-project flag appears; flags are context not approvals. |`,
     `| 3 | Share carefully — quote the evidence lines from this pack; do not republish protected-area or project extracts for commercial use. |`,
     ``,
     `## Companion downloads`,
@@ -328,6 +336,9 @@ export function shortlistReportHtml(rows: ShortlistItem[], meta: ShortlistReport
             .join("\n          ")}
         </tbody>
       </table>`;
+
+  const lawFlags = flagsFromDrivers(rows.flatMap((row) => driversForFeature(asProps(row))));
+  const lawHref = lawNotesHref(lawFlags.length ? { flags: lawFlags } : null);
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -654,11 +665,8 @@ export function shortlistReportHtml(rows: ShortlistItem[], meta: ShortlistReport
   </section>
 
   <section class="law-notes" aria-labelledby="law-heading">
-    <h2 id="law-heading">Law notes (screening context)</h2>
-    <p>${esc(LAW_CLAIM_CEILING)}</p>
-    <ul>
-      ${LAW_REPORT_BULLETS.map((b) => `<li>${esc(b)}</li>`).join("\n      ")}
-    </ul>
+    <h2 id="law-heading">Law notes</h2>
+    <p>${esc(LAW_CLAIM_CEILING)} ${esc(LAW_ABOUT_POINTER)} in the console: <code>${esc(lawHref)}</code>.</p>
     <p class="meta">${esc(LAW_PACK_POINTER)}</p>
   </section>
 
@@ -670,7 +678,7 @@ export function shortlistReportHtml(rows: ShortlistItem[], meta: ShortlistReport
       </thead>
       <tbody>
         <tr><td class="num">1</td><td>Field visit — walk GO sites first; treat each CAUTION reason as a named check.</td></tr>
-        <tr><td class="num">2</td><td>Rights / access — confirm with MoE (inside a PA) or FiA/MAFF (outside); never CFi-committee-only contracts; flags are context not approvals.</td></tr>
+        <tr><td class="num">2</td><td>Rights / access — confirm with authorities where a protected-area or carbon-project flag appears; flags are context not approvals.</td></tr>
         <tr><td class="num">3</td><td>Share carefully — quote the evidence lines from this pack; do not republish protected-area or project extracts for commercial use.</td></tr>
       </tbody>
     </table>

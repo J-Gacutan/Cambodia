@@ -589,6 +589,17 @@
   max-width: 40rem;
   line-height: 1.5;
 }
+.khm-law-notes .khm-law-links {
+  margin: 0.35rem 0 0.65rem 1.1rem;
+  padding: 0;
+  list-style: disc;
+}
+.khm-law-notes .khm-law-link-note {
+  color: var(--pf-t--global--text--color--subtle, #6a6e73);
+}
+.khm-law-index > li + li {
+  margin-block-start: 0.65rem;
+}
 .khm-home-hero {
   padding: 1.25rem 0 0.5rem;
 }

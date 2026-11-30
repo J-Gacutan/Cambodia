@@ -1105,7 +1105,7 @@ export default function MapPage() {
 
       <p className="khm-not-assessed-row pf-v6-u-font-size-sm">
         <strong>Legal stop.</strong> {LEGAL_STOP_NOT_ASSESSED}{" "}
-        <a href="#law">Law notes</a>
+        <a href="#law?r=legal">Law notes</a>
       </p>
 
       <Title headingLevel="h2" className="pf-v6-u-mt-md pf-v6-u-font-size-md">
