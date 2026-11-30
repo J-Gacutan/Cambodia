@@ -76,8 +76,9 @@ export const CAUTION_DRIVERS: CautionDriver[] = [
     label: "Protected-area flag",
     short: "Rights",
     holdsBack:
-      "A protected-area or similar rights flag is present (for example Ramsar). Confirm access before any claim. Ministry core-zone stops are not on this pack yet.",
-    source: "Ramsar and protected-area attributes. A known flag is not a clearance.",
+      "A protected-area or similar rights flag is present (for example Ramsar). Confirm access with MoE inside a protected area, or FiA/MAFF outside one, before any claim. Ministry core-zone Legal stop is not on this pack yet — this stays CAUTION context, not an approval.",
+    source:
+      "Ramsar and protected-area attributes. A known flag is not a clearance. See About → Law notes.",
     status: "partial",
     color: "#6B4C9A"
   },
@@ -86,8 +87,8 @@ export const CAUTION_DRIVERS: CautionDriver[] = [
     label: "Carbon-project outline",
     short: "Carbon project",
     holdsBack:
-      "Inside or overlapping an existing carbon-project outline. Check double-counting and access.",
-    source: "Project outlines included for research. Not for commercial republish.",
+      "Inside or overlapping an existing carbon-project outline. Check double-counting, MoE Article 6 nesting, and access. Blue carbon is not a standalone NDC mitigation line.",
+    source: "Project outlines included for research. Not for commercial republish. See About → Law notes.",
     status: "partial",
     color: "#B85C38"
   }

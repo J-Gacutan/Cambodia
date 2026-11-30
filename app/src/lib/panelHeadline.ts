@@ -11,7 +11,7 @@ export const CLAIM_CEILING =
 export const CLASS_RULE_V03 =
   "This pack draws tide flats, converted land, active ponds, and open land. Legal stop is not assessed.";
 export const LEGAL_STOP_NOT_ASSESSED =
-  "Not assessed yet. Ministry protected-area core zones are not on this pack. Do not guess from an IUCN label.";
+  "Not assessed yet. Official MoE core-zone maps are not on this pack (statute needs zoning; open GIS is missing). Do not guess from an IUCN or WDPA label — see About → Law notes.";
 /** @deprecated Ponds ship on this pack; kept for older imports. */
 export const PONDS_NOT_IN_PACK =
   "Active ponds are on this pack as a pause colour. Check rights before any claim.";

@@ -21,15 +21,25 @@ import { changeLayerTitle, stripRegisterCodes } from "../lib/changeLabels";
 import { loadChangeIndex, type ChangeIndex, type ChangeLayerMeta } from "../lib/changeLayers";
 import { parseEvidenceClass } from "../lib/evidence";
 import { layerDisplayTitle } from "../lib/layerLabels";
+import { LAW_CLAIM_CEILING, LAW_NOTES, LAW_PACK_POINTER } from "../lib/lawNotes";
 import { useBundle } from "../lib/useBundle";
 import { hashPath, useHash } from "../lib/hash";
 
-type SectionId = "how" | "colours" | "limits" | "data" | "licence" | "locate" | "layers";
+type SectionId =
+  | "how"
+  | "colours"
+  | "limits"
+  | "law"
+  | "data"
+  | "licence"
+  | "locate"
+  | "layers";
 
 const SECTIONS: { id: SectionId; nav: string }[] = [
   { id: "how", nav: "How it works" },
   { id: "colours", nav: "Colours" },
   { id: "limits", nav: "Limits" },
+  { id: "law", nav: "Law notes" },
   { id: "data", nav: "Data" },
   { id: "licence", nav: "Licence" },
   { id: "locate", nav: "Locate layers" },
@@ -69,7 +79,9 @@ function mapLayerHaystack(layer: MapLayer): string {
 
 export default function AboutPage() {
   const hash = useHash("#about");
-  const onLicence = hashPath(hash) === "licence";
+  const path = hashPath(hash);
+  const onLicence = path === "licence";
+  const onLaw = path === "law";
   const manifest = useBundle(loadManifest);
   const layers = useBundle(loadMapLayers);
   const [changeIndex, setChangeIndex] = useState<ChangeIndex | null>(null);
@@ -106,6 +118,18 @@ export default function AboutPage() {
     const el = document.getElementById("licence");
     el?.scrollIntoView({ behavior: "smooth", block: "start" });
   }, [onLicence, changeIndex, layers.data]);
+
+  useEffect(() => {
+    if (!onLaw) return;
+    setExpanded((prev) => {
+      if (prev.has("law")) return prev;
+      const next = new Set(prev);
+      next.add("law");
+      return next;
+    });
+    const el = document.getElementById("law");
+    el?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }, [onLaw, changeIndex, layers.data]);
 
   useEffect(() => {
     if (!filterQ) return;
@@ -160,12 +184,18 @@ export default function AboutPage() {
       next.add(id);
       return next;
     });
+    const current = hashPath(window.location.hash || "#about");
     if (id === "licence") {
-      if (hashPath(window.location.hash || "#about") !== "licence") {
+      if (current !== "licence") {
         window.location.hash = "licence";
         return;
       }
-    } else if (hashPath(window.location.hash || "#about") === "licence") {
+    } else if (id === "law") {
+      if (current !== "law") {
+        window.location.hash = "law";
+        return;
+      }
+    } else if (current === "licence" || current === "law") {
       window.location.hash = "about";
     }
     requestAnimationFrame(() => {
@@ -328,6 +358,23 @@ export default function AboutPage() {
               approved or refused. Ministry core-zone stops are not on this pack yet — until they are, that check
               stays unavailable. Case B is not in this pack (no open-water override example or data).
             </p>
+          </AccordionContent>
+        </AccordionItem>
+
+        <AccordionItem isExpanded={expanded.has("law")} id="law" className="khm-about-section">
+          <AccordionToggle id="about-toggle-law" onClick={() => toggleSection("law")}>
+            Law notes (screening context)
+          </AccordionToggle>
+          <AccordionContent id="about-expand-law">
+            <p>{LAW_CLAIM_CEILING}</p>
+            <ul className="khm-plain-list">
+              {LAW_NOTES.map((note) => (
+                <li key={note.title}>
+                  <strong>{note.title}</strong> — {note.body}
+                </li>
+              ))}
+            </ul>
+            <p className="pf-v6-u-font-size-sm">{LAW_PACK_POINTER}</p>
           </AccordionContent>
         </AccordionItem>
 

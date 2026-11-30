@@ -18,6 +18,7 @@ import {
   type CautionDriverId,
   driversForFeature
 } from "./cautionDrivers";
+import { LAW_CLAIM_CEILING, LAW_PACK_POINTER, LAW_REPORT_BULLETS } from "./lawNotes";
 import { flagLabel, type FeatureProps } from "./bundle";
 import { meaningForClass, suitabilityLabel } from "./classMeaning";
 import { reportMapShotHtml } from "./reportMapShots";
@@ -194,12 +195,20 @@ export function shortlistReportMarkdown(rows: ShortlistItem[], meta: ShortlistRe
     lines.push(...siteMarkdownTable(row, meta));
   }
   lines.push(
+    `## Law notes (screening context)`,
+    ``,
+    LAW_CLAIM_CEILING,
+    ``,
+    ...LAW_REPORT_BULLETS.map((b) => `- ${b}`),
+    ``,
+    LAW_PACK_POINTER,
+    ``,
     `## Next steps`,
     ``,
     `| Step | Action |`,
     `| --- | --- |`,
     `| 1 | Field visit — walk GO sites first; treat each CAUTION reason as a named check. |`,
-    `| 2 | Rights / access — confirm with authorities or project holders where a protected-area or carbon-project flag appears. |`,
+    `| 2 | Rights / access — confirm with MoE (inside a PA) or FiA/MAFF (outside); never CFi-committee-only contracts; flags are context not approvals. |`,
     `| 3 | Share carefully — quote the evidence lines from this pack; do not republish protected-area or project extracts for commercial use. |`,
     ``,
     `## Companion downloads`,
@@ -644,6 +653,15 @@ export function shortlistReportHtml(rows: ShortlistItem[], meta: ShortlistReport
     ${detailBlocks}
   </section>
 
+  <section class="law-notes" aria-labelledby="law-heading">
+    <h2 id="law-heading">Law notes (screening context)</h2>
+    <p>${esc(LAW_CLAIM_CEILING)}</p>
+    <ul>
+      ${LAW_REPORT_BULLETS.map((b) => `<li>${esc(b)}</li>`).join("\n      ")}
+    </ul>
+    <p class="meta">${esc(LAW_PACK_POINTER)}</p>
+  </section>
+
   <section class="next-steps" aria-labelledby="next-heading">
     <h2 id="next-heading">Next steps</h2>
     <table class="data">
@@ -652,7 +670,7 @@ export function shortlistReportHtml(rows: ShortlistItem[], meta: ShortlistReport
       </thead>
       <tbody>
         <tr><td class="num">1</td><td>Field visit — walk GO sites first; treat each CAUTION reason as a named check.</td></tr>
-        <tr><td class="num">2</td><td>Rights / access — confirm with authorities or project holders where a protected-area or carbon-project flag appears.</td></tr>
+        <tr><td class="num">2</td><td>Rights / access — confirm with MoE (inside a PA) or FiA/MAFF (outside); never CFi-committee-only contracts; flags are context not approvals.</td></tr>
         <tr><td class="num">3</td><td>Share carefully — quote the evidence lines from this pack; do not republish protected-area or project extracts for commercial use.</td></tr>
       </tbody>
     </table>

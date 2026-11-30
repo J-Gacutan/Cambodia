@@ -59,8 +59,9 @@ function route(hash: string) {
     case "act":
       return <LicencePage />;
     case "licence":
+    case "law":
     case "about":
-      // Masthead Licence opens the methods / pack notes page (AU spelling).
+      // Masthead Licence / Law notes open the methods / pack notes page (AU spelling).
       // Act is only `#act` — `#licence` is no longer an Act alias.
       return <AboutPage />;
     case "home":
@@ -78,7 +79,7 @@ export default function App() {
   const publicReady = manifest.data?.public_ready === true;
   const currentStep = stepFromHash(hash);
   const path = hashPath(hash);
-  const onAbout = path === "about" || path === "licence";
+  const onAbout = path === "about" || path === "licence" || path === "law";
 
   useEffect(() => {
     document.title = publicReady

@@ -31,6 +31,7 @@ import {
 import { captureShortlistMapShots } from "../lib/reportMapShots";
 import { useBundle } from "../lib/useBundle";
 import { meaningForClass, suitabilityLabel } from "../lib/classMeaning";
+import { LAW_CLAIM_CEILING, LAW_PACK_POINTER, LAW_REPORT_BULLETS } from "../lib/lawNotes";
 import { IllustrativeBadge } from "../common/Evidence";
 
 function shortlistAsProps(row: ShortlistItem): FeatureProps {
@@ -374,6 +375,19 @@ export default function LicencePage() {
         )}
       </PageSection>
 
+      <PageSection className="khm-prose">
+        <Title headingLevel="h2">Law notes before you advance</Title>
+        <p className="pf-v6-u-font-size-sm">{LAW_CLAIM_CEILING}</p>
+        <ul className="khm-plain-list pf-v6-u-font-size-sm">
+          {LAW_REPORT_BULLETS.map((line) => (
+            <li key={line}>{line}</li>
+          ))}
+        </ul>
+        <p className="pf-v6-u-font-size-sm">
+          Longer plain-English notes: <a href="#law">About → Law notes</a>. {LAW_PACK_POINTER}
+        </p>
+      </PageSection>
+
       <PageSection>
         <Title headingLevel="h2">What to do next</Title>
         <ol className="khm-act-next">
@@ -383,7 +397,8 @@ export default function LicencePage() {
           </li>
           <li>
             <strong>Check rights and projects</strong> — where the map shows a protected area, a pond reason to pause,
-            or an existing carbon project, confirm with the right authorities before any claim.
+            or an existing carbon project, confirm with MoE (inside a PA) or FiA/MAFF (outside), and never rely on a
+            CFi-only outside contract. Map flags stay context, not approvals.
           </li>
           <li>
             <strong>Share carefully</strong> — this is a research check. Read{" "}

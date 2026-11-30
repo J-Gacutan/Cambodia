@@ -60,7 +60,7 @@ export const FLOW_STEPS: FlowStep[] = [
     does: "Take your shortlist forward — summary, download, then plan the next visit.",
     cue: "Sites you kept on the map arrive here; download a report and plan the walk.",
     detail:
-      "Summarise holds, download a report, then plan the visit. Sharing rules and licences live under About — not on this step."
+      "Summarise holds, download a report, then plan the visit. Short law notes sit on this step; full Law notes and licences live under About."
   }
 ];
 
