@@ -30,7 +30,10 @@ Heavy rasters under `inputs/screen-layers/` are gitignored (~**13 GB** on a full
 | --- | --- |
 | [README.md](README.md) | Entry; only status table |
 | [CONTRACT.md](CONTRACT.md) | Commissioning / day facts stub |
-| [prd-cambodia-blue-carbon-seed-fund-scoping.md](prd-cambodia-blue-carbon-seed-fund-scoping.md) | Plan of record |
+| [prd-cambodia-blue-carbon-seed-fund-scoping.md](prd-cambodia-blue-carbon-seed-fund-scoping.md) | Plan of record for the four internal notes (Nov 2026) |
+| [prd-kd1-nrs-frel-blue-carbon.md](prd-kd1-nrs-frel-blue-carbon.md) | KD1 PRD: NRS and FREL recommendations (final 21 Dec 2026) |
+| [prd-kd2-blue-carbon-project-idea-note.md](prd-kd2-blue-carbon-project-idea-note.md) | KD2 PRD: project idea note (final 21 Dec 2026) |
+| [prd-kd3-seed-fund-blue-carbon-cfi.md](prd-kd3-seed-fund-blue-carbon-cfi.md) | KD3 PRD: Seed Fund x CFi, candidate projects (final 31 Dec 2026) |
 | [AGENTS.md](AGENTS.md) / [CLAUDE.md](CLAUDE.md) | Agent / beads workflow |
 | [docs/](docs/) | Modular docs pack |
 | [outputs/](outputs/) | Four internal notes + cover; [qgis-bridge/](outputs/qgis-bridge/) Phase 0 pack |

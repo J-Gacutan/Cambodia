@@ -1,0 +1,1431 @@
+
+##### PDF pages 1-2 #####
+                                                          CCB & VCS Project Description Template
+                                                                 CCB Version 3.0, VCS Version 4.4
+
+
+
+                         KRASOP BLUE CARBON
+
+
+Project title             KRASOP BLUE CARBON
+
+Project ID                5584
+
+Crediting period          15-Mar-2024 to 14-Mar-2064
+
+Project lifetime          15-Mar-2024 to 14-Mar-2064; 40-year lifetime
+
+(CCB) GHG accounting
+                          15-Mar-2024 to 14-Mar-2064; 40-year total period
+period
+
+Original date of issue    22-September-2026
+
+Most recent date of
+                          20-October-2026
+issue
+
+Version                   2.2c
+
+VCS Standard version      4.7
+
+CCB Standards version     3.1
+
+
+Project location          Cambodia, Koh Kong Province
+
+
+
+Project proponent(s)      Climate+ Pte. Ltd.
+
+
+Validation/verification
+                          EPIC (selected validation/verification body)
+body
+
+                          As at 20 October 2026, no CCB validation statement had been issued and
+History of CCB status
+                          the formal CCB public-comment period had not commenced.
+
+
+                          The project seeks Gold Level recognition under GL1 (climate adaptation),
+Gold Level criteria
+                          GL2 (exceptional community benefits) and GL3 (exceptional biodiversity
+
+
+
+
+                                                   1
+                                                       CCB & VCS Project Description Template
+                                                              CCB Version 3.0, VCS Version 4.4
+
+                        benefits), supported by the climate-adaptation, community-benefit and
+                        biodiversity evidence presented in Sections 3, 4 and 5.
+
+
+                        Verification will follow completion of the first monitoring period in
+Expected verification
+                        accordance with the validated monitoring plan and applicable Verra
+schedule
+                        requirements.
+
+Prepared by             Climate+ Pte. Ltd
+
+
+
+
+                                                 2
+
+##### PDF pages 9-9 #####
+                                                             CCB & VCS Project Description Template
+                                                                    CCB Version 3.0, VCS Version 4.4
+
+
+
+
+2 PROJECT DETAILS
+2.1 Project Goals, Design and Long-Term Viability
+
+2.1.1   Summary Description of the Project (VCS, 3.2, 3.6, 3.10, 3.11, 3.13, 3.14; CCB,
+        G1.2)
+
+        Krasop Blue Carbon is a grouped AFOLU conservation and restoration project in Koh Kong
+        Province, Cambodia, centered on the Peam Krasop Wildlife Sanctuary and Koh Kapik Ramsar
+        Site. The Project Zone is approximately 58,984.13 ha and the current Project Area is
+        approximately 31,010.98 ha. GHG accounting is limited to eligible Project activity areas. Climate+
+        Pte. Ltd. is the Project Proponent and implements the Project under applicable authorization.
+
+        Cambodia maintains national REDD+ accounting arrangements. Krasop Blue Carbon is
+        developed as a project-level VCS activity and will comply with applicable national jurisdictional
+        REDD+ accounting and nesting requirements, and applicable Verra Jurisdictional and Nested
+        REDD+ requirements, where relevant.
+
+        The project combines forest and wetland conservation, ecological restoration and community-
+        based natural-resource management. Activities include ranger and community patrols, threat
+        monitoring, boundary and land-use management, conservation of mangrove and other forest
+        ecosystems, wetland protection, mangrove/tidal restoration, assisted natural regeneration and
+        native planting where ecologically appropriate, terrestrial ARR/forest-stock enhancement,
+        community governance and livelihood measures, environmental education, biodiversity/HCV
+        protection, and long-term climate, community and biodiversity monitoring.
+
+        Prior to project implementation, the legally protected landscape remained subject to material
+        anthropogenic pressures, including illegal tree cutting and charcoal production, localized
+        encroachment and agricultural expansion, unsustainable extraction and fishing, hunting and
+        wildlife trade, and uneven enforcement capacity in remote areas. These pressures threatened
+        forest and soil carbon, wetland ecological function, habitat connectivity, fisheries productivity,
+        biodiversity and community well-being.
+
+        Current GHG accounting applies VM0007 v1.8, VM0033 v2.1 and VM0047 v1.1 to their
+        respective eligible Project activities. Detailed methodology application is provided in Section 3.
+
+        The project start date is 15 March 2024. The project and crediting period extend for 40 project
+        years, from 15 March 2024 through 14 March 2064.
+
+        Estimated GHG reductions, removals and expected VCU issuance are reported in Sections 2.1.13
+        and 3.2.
+
+
+
+
+                                                      9
+
+##### PDF pages 12-12 #####
+                                                     CCB & VCS Project Description Template
+                                                            CCB Version 3.0, VCS Version 4.4
+
+
+
+Eligibility Criteria                                   Justification
+
+Project area shall not overlap with the project        The project does not overlap with the
+area of another VCS AFOLU project.                     project area of another VCS AFOLU
+                                                       project.
+
+A1.1 Eligible ARR activities are those that            The project will implement eligible ARR
+increase carbon sequestration and/or reduce            activities to sequester carbon such as
+GHG emissions by establishing, increasing, or          assisted natural regeneration (ANR) and
+restoring vegetative cover (forest or non-forest)      planting activities in both the mangrove
+through the planting, sowing, or human-assisted        and terrestrial forests. Forest and
+natural regeneration of woody vegetation. Eligible     ecosystem restoration will increase native
+ARR projects may include timber harvesting in          biodiversity and provide ecosystem
+their management plan.                                 services while sequestering carbon.
+
+                                                       Sites selected for ARR have been
+                                                       screened using remote sensing to ensure
+                                                       they were all cleared greater than 10
+                                                       years before the project start date.
+
+A1.5 Eligible REDD activities are those that           The project will reduce GHG emissions by
+reduce net GHG emissions by reducing                   reducing deforestation. Forest types in
+deforestation and/or degradation of forests.           the project area are based on the
+Deforestation is the direct, human-induced             Cambodian national definition of forests
+conversion of forest land to non-forestland.           and have been forests for more than 10
+Degradation is the persistent reduction of canopy      years before the project start date.
+cover and/or carbon stocks in a forest due to
+                                                       The site is also a Ramsar site, with all the
+human activities such as animal grazing,
+                                                       wetlands habitats meeting the
+fuelwood extraction, timber removal or other such
+                                                       requirements of the Ramsar Convention
+activities, but which does not result in the
+                                                       on Wetlands.
+conversion of forest to non-forest land (which
+would be classified as deforestation), and
+qualifies as forests remaining as forests, such as
+set out under the IPCC 2003 Good Practice
+Guidance. The project area shall meet an
+internationally accepted definition of forest, such
+as those based on UNFCCC host-country
+thresholds or FAO definitions, and shall qualify as
+forest for a minimum of 10 years before the
+project start date. The definition of forest may
+include mature forests, secondary forests, and
+degraded forests. Under the VCS Program,
+
+
+
+                                           12
+
+##### PDF pages 15-23 #####
+                                                                CCB & VCS Project Description Template
+                                                                       CCB Version 3.0, VCS Version 4.4
+
+
+        a) Avoiding Planned Wetland Degradation (APWD):
+        This activity reduces GHG emissions by avoiding
+        degradation of wetlands, or further degradation in
+        partially drained wetlands that are legally
+        authorized and documented for conversion.
+
+        b) Avoiding Unplanned Wetland Degradation
+        (AUWD): This activity reduces GHG emissions by
+        avoiding unplanned degradation of wetlands, or by
+        avoiding further degradation in partially degraded
+        wetlands.
+
+2.1.5   Transfer Project Eligibility (VCS, 3.23, Appendix 2)
+
+        Not applicable.
+
+2.1.6   Project Design (VCS, 3.6)
+
+        ☐         Single location or installation
+
+        ☐         Multiple locations or project activity instances (but not a grouped project)
+
+        ☒         Grouped project
+
+2.1.6.1 Eligibility Criteria for Grouped Projects (VCS, 3.6; CCB, G1.14)
+
+        As a grouped project, Krasop Blue Carbon defines designated geographic areas and activity-
+        specific eligibility criteria for initial and future project activity instances. The requirements below
+        are applied together with the methodology-specific eligibility, baseline, additionality, rights,
+        safeguards and monitoring provisions described elsewhere in this PD. Prior to inclusion, each
+        future project activity instance shall satisfy the activity-specific eligibility criteria in Sections 2.1.4
+        and 3.1.2 and the grouped-project inclusion procedure set out in this Section 2.1.6.1.
+
+             Eligibility Criteria                                     Justification
+
+
+
+        3.6.10 Grouped projects shall specify one or             Designated geographic areas and permitted
+        more clearly defined geographic areas within             Project activities are defined by the geodetic
+        which project activity instances may be                  boundaries and eligibility criteria in this PD.
+        developed. Such geographic areas shall be
+        specified using geodetic polygons as set out in
+        Section 3.11 below.
+
+
+
+
+                                                        15
+                                                      CCB & VCS Project Description Template
+                                                             CCB Version 3.0, VCS Version 4.4
+
+
+
+3.6.11 Determination of baseline scenario and         Initial project activity instances are defined in
+demonstration of additionality are based upon         the validated geographic areas; future
+the initial project activity instances. The initial   instances are admitted only under the activity-
+project activity instances are those that are         specific eligibility criteria in this PD.
+included in the project description at validation
+and shall include all project activity instances
+currently implemented on the issue date of the
+project description. The initial project activity
+instances may also include any instances of the
+project activity that have been planned and
+developed to a sufficient level of detail to enable
+their assessment at validation.
+                                                       Each permitted project activity is assigned to
+3.6.12 As with non-grouped projects, grouped           the designated geographic area described in
+projects may incorporate multiple project              this PD.
+activities (see Section 3.6.1 – 3.6.3 for more
+information on multiple project activities). Where
+a grouped project includes multiple project
+activities, the project description shall designate
+which project activities may occur in each
+geographic area.
+
+3.6.14 The additionality of the initial project     Additionality is demonstrated separately for
+activity instances shall be demonstrated for each each designated geographic area and activity
+designated geographic area, in accordance with combination.
+the methodology applied to the project. Where
+the additionality of the initial project activity
+instances within a particular geographic area
+cannot be demonstrated for the entirety of that
+geographic area, the geographic area shall be
+redefined or divided such that the additionality of
+the instances occurring in the revised geographic
+area or areas can be demonstrated.
+
+
+
+
+                                             16
+                                                                 CCB & VCS Project Description Template
+                                                                        CCB Version 3.0, VCS Version 4.4
+
+
+
+        3.6.16 Grouped projects shall include one or             Prior to inclusion, future instances of the
+        more sets of eligibility criteria for the inclusion of   project will comply with the eligibility criteria
+        new project activity instances. At least one set of      and justification set out in Section 2.1.4
+        eligibility criteria for the inclusion of new project    (AFOLU Project Eligibility) and the activity-
+        activity instances shall be provided for each            specific grouped-project controls in this
+        combination of project activity and geographic           section.
+        area specified in the project description.
+
+
+
+        3.6.17 Grouped projects provide for the inclusion Future project activity instances are
+        of new project activity instances subsequent to    incorporated through the validated grouped-
+        the initial validation of the project. New project project eligibility procedure.
+        activity instances shall:
+
+        Occur within one of the designated geographic
+        areas specified in the project description.
+
+Procedure for Adding Future Project Activity Instances
+
+        Future Project activity instances may be added only within the designated geographic area after
+        satisfying the applicable grouped-project eligibility criteria and methodology requirements. The
+        designated geographic area and validated eligibility criteria define the Project’s scalability limits.
+
+2.1.7   Project Proponent (VCS, 3.7; CCB, G1.1)
+                                Climate+ Pte. Ltd.
+        Organization name
+                                ADDY CHENG
+        Contact person
+                                CEO
+        Title
+                                67 AYER RAJAH CRESCENT #04-11, SINGAPORE 139550
+        Address
+                                +65 80233623
+        Telephone
+                                projects@cplusglobal.com
+        Email
+
+2.1.8   Other Entities Involved in the Project
+                                Royal Government of Cambodia, Ministry of Environment
+        Organization name
+                                Competent statutory and governmental authority for the Project Area.
+        Role in the project
+                                H.E. CHUOP PARIS
+        Contact person
+
+
+
+                                                       17
+                                                            CCB & VCS Project Description Template
+                                                                   CCB Version 3.0, VCS Version 4.4
+
+
+                                 REDD+ TASK FORCE SECRETARIAT
+        Title
+                                 Morodok Techo Building (Lot 503), Tonle Bassac, Khan Chamkar Mon,
+        Address                  Phnom Penh, Cambodia
+                                 (+855) 23 213 908
+        Telephone
+                                 Paris.chuop@moe.gov.kh
+        Email
+
+2.1.9   Project Ownership (VCS, 3.2, 3.7, 3.10; CCB, G5.8)
+
+        Climate+ Pte. Ltd. is the Project Proponent and holds the applicable authority to develop and
+        implement Krasop Blue Carbon. MoE retains its applicable statutory functions in relation to the
+        Project Area.
+
+2.1.10 Project Start Date (VCS, 3.8)
+
+        Project start date        15-Mar-2024
+
+                                  Project implementation commenced on 15 March 2024 under the
+        Justification
+                                  Project implementation work plan.
+
+2.1.11 Benefits Assessment and Project Crediting Period (VCS, 3.9; CCB, G1.9)
+
+                                  15 March 2024 to 14 March 2064 (40 project years), in accordance
+        Crediting period
+                                  with the applicable VCS AFOLU crediting-period requirements.
+
+        Start date of first or
+        fixed crediting           15-Mar-2024 to 14-Mar-2064
+        period
+
+        CCB benefits              15-Mar-2024 to 14-Mar-2064 (40 project years), aligned with the
+        assessment period         project lifetime and monitoring period.
+
+
+2.1.12 Differences in Assessment/Project Crediting Periods (CCB, G1.9)
+
+        There is no difference in the crediting periods.
+
+2.1.13 Project Scale and Estimated Reductions or Removals (VCS, 3.10)
+
+        Indicate the estimated annual GHG emission reductions/carbon dioxide removals (ERRs) of the
+        Project:
+
+        ☐ < 300,000 tCO2e/year (project) ☒ ≥ 300,000 tCO2e/year (large project)
+
+
+
+
+                                                     18
+                                                 CCB & VCS Project Description Template
+                                                        CCB Version 3.0, VCS Version 4.4
+
+
+The table below reports estimated net pre-buffer ERRs as required by VCS 3.10. Expected VCU
+issuance after the current ex-ante AFOLU buffer allocation is reported in Section 3.2.4.
+
+                                                    Estimated reductions or removals
+        Calendar year of crediting period
+                                                                (tCO2e)
+15-Mar-2024 to 31-Dec-2024                        491,429.1
+01-Jan-2025 to 31-Dec-2025                        575,182.2
+01-Jan-2026 to 31-Dec-2026                        645,496.5
+01-Jan-2027 to 31-Dec-2027                        654,435.6
+01-Jan-2028 to 31-Dec-2028                        667,689.1
+01-Jan-2029 to 31-Dec-2029                        676,628.3
+01-Jan-2030 to 31-Dec-2030                        687,005.6
+01-Jan-2031 to 31-Dec-2031                        695,854.0
+01-Jan-2032 to 31-Dec-2032                        709,289.0
+01-Jan-2033 to 31-Dec-2033                        718,137.4
+01-Jan-2034 to 31-Dec-2034                        720,212.8
+01-Jan-2035 to 31-Dec-2035                        718,638.5
+01-Jan-2036 to 31-Dec-2036                        721,787.0
+01-Jan-2037 to 31-Dec-2037                        720,212.8
+01-Jan-2038 to 31-Dec-2038                        720,212.8
+01-Jan-2039 to 31-Dec-2039                        718,638.5
+01-Jan-2040 to 31-Dec-2040                        689,686.0
+01-Jan-2041 to 31-Dec-2041                        663,559.2
+01-Jan-2042 to 31-Dec-2042                        659,427.4
+01-Jan-2043 to 31-Dec-2043                        657,986.0
+01-Jan-2044 to 31-Dec-2044                        655,203.3
+01-Jan-2045 to 31-Dec-2045                        646,680.1
+01-Jan-2046 to 31-Dec-2046                        639,598.3
+01-Jan-2047 to 31-Dec-2047                        631,137.0
+01-Jan-2048 to 31-Dec-2048                        626,814.2
+01-Jan-2049 to 31-Dec-2049                        618,353.0
+01-Jan-2050 to 31-Dec-2050                        611,271.1
+01-Jan-2051 to 31-Dec-2051                        602,871.8
+
+
+
+                                            19
+                                                        CCB & VCS Project Description Template
+                                                               CCB Version 3.0, VCS Version 4.4
+
+
+                                                           Estimated reductions or removals
+               Calendar year of crediting period
+                                                                       (tCO2e)
+      01-Jan-2052 to 31-Dec-2052                         598,425.1
+      01-Jan-2053 to 31-Dec-2053                         590,025.7
+      01-Jan-2054 to 31-Dec-2054                         585,973.0
+      01-Jan-2055 to 31-Dec-2055                         581,405.3
+      01-Jan-2056 to 31-Dec-2056                         580,654.2
+      01-Jan-2057 to 31-Dec-2057                         576,086.6
+      01-Jan-2058 to 31-Dec-2058                         572,791.1
+      01-Jan-2059 to 31-Dec-2059                         568,252.3
+      01-Jan-2060 to 31-Dec-2060                         567,443.5
+      01-Jan-2061 to 31-Dec-2061                         562,904.7
+      01-Jan-2062 to 31-Dec-2062                         559,609.2
+      01-Jan-2063 to 31-Dec-2063                         555,099.2
+      01-Jan-2064 to 14-Mar-2064                         112,345.5
+      Total estimated ERRs during the first or fixed
+                                                         25,554,451.7
+      crediting period
+      Total number of years                              40
+      Average annual ERRs                                638,861.3
+
+
+
+2.1.14 Physical Parameters (CCB, G1.3)
+
+      The Project Zone comprises low-lying coastal, tidal, mangrove and wetland systems transitioning
+      to terrestrial forest and upland terrain. Koh Kong has a humid tropical monsoon climate, strong
+      freshwater–tidal interaction, mineral and organic/peat-influenced soils, and mangrove, rear-
+      mangrove, evergreen, regenerating forest, shrub/woodland, water and agricultural land-cover
+      classes. Elevation ranges from approximately 0.3 m to 425 m above sea level. The current
+      31,010.98-ha Project Area includes approximately 20,384.27 ha of mapped forest. Physical
+      parameters material to methodology eligibility and monitoring are addressed through the
+      applicable Project field, spatial and monitoring records.
+
+
+
+
+                                                   20
+                   CCB & VCS Project Description Template
+                          CCB Version 3.0, VCS Version 4.4
+
+
+
+
+Ecological Zone of the Project Zone
+
+
+
+
+            21
+                                                        CCB & VCS Project Description Template
+                                                               CCB Version 3.0, VCS Version 4.4
+
+
+
+
+2.1.15 Social Parameters (VCS, 3.18; CCB, G1.3)
+
+      The core Project-community baseline comprises 13 villages in six communes across three
+      districts/towns in Koh Kong Province, with 11,501 permanent residents in 2,929 households and
+      11,636 recorded residents including 135 temporary residents. Livelihoods are principally linked
+      to fisheries and coastal resources, agriculture, wage labour, small enterprise and tourism.
+      Communities are predominantly Khmer and include Cham and Vietnamese-origin households;
+      remoteness and transport access vary materially across the Project Zone. Detailed community
+      baseline, livelihood, demographic and vulnerability information is provided in Section 4.
+
+2.1.16 Project Zone Map and Project Location (VCS, 3.11, 3.18; CCB, G1.4-7, G1.13,
+      CM1.2, B1.2)
+
+      Krasop Blue Carbon has a Project Zone of approximately 58,984.13 ha and a current Project
+      Area of approximately 31,010.98 ha. The Project map identifies the required Project boundaries,
+      protected-area/Ramsar context, communities, HCV context and principal Project activity
+      geography. Eligible activity areas are maintained separately in Project spatial records.
+
+
+
+
+                            The Project Zone and Project Location Map
+
+
+
+
+                                                22
+                                                          CCB & VCS Project Description Template
+                                                                 CCB Version 3.0, VCS Version 4.4
+
+
+2.1.17 Project Activities and Theory of Change (VCS, 3.6; CCB, G1.8)
+
+      Krasop Blue Carbon combines forest and wetland protection, ecological restoration, community
+      governance and livelihood measures, biodiversity/HCV conservation and monitoring. These
+      activities generate protection, restoration, participation and monitoring outputs intended to
+      reduce identified pressures and improve ecosystem and management condition, leading to
+      maintained or increased carbon stocks, improved community well-being and maintained or
+      enhanced biodiversity/HCV condition. Climate activities apply VM0007, VM0033 and VM0047 as
+      specified in Section 3. Project activities are included only where applicable eligibility, safeguard
+      and monitoring requirements are satisfied.
+
+
+
+
+         Figure 3. Zonation of the wildlife sanctuary from sub-decree 179 of 3 August 2011.
+
+
+
+
+                                                  23
+
+##### PDF pages 27-39 #####
+                                                             CCB & VCS Project Description Template
+                                                                    CCB Version 3.0, VCS Version 4.4
+
+
+        At the project start date, the Project Zone was legally protected through the Peam Krasop Wildlife
+        Sanctuary, Koh Kapik Ramsar Site and associated protected-area and community-management
+        arrangements. Legal designation, however, did not eliminate anthropogenic pressure. Project
+        baseline studies, community consultations, field observations, enforcement information and land-
+        use analysis identify continuing pressures including illegal tree cutting and charcoal production,
+        localized encroachment and agricultural expansion, unauthorized extraction, hunting and wildlife
+        trade, unsustainable fishing and uneven enforcement coverage in remote portions of the
+        landscape.
+
+        The without-project scenario is activity-specific. Plausible trajectories include continued protected-
+        area management with ongoing unauthorized pressure, documented planned land-use change
+        where applicable, and continued unplanned forest or wetland degradation. The applicable most-
+        likely scenario is selected and quantified only where supported by baseline evidence and
+        methodology requirements. Methodology-specific climate baselines are addressed in Section 3;
+        community and biodiversity scenarios are addressed in Sections 4.1 and 5.1.
+
+2.2.2   Most-Likely Scenario Justification (CCB, G2.1)
+
+        The most-likely without-project scenario is supported by historical and recent land-use,
+        stakeholder, enforcement and field evidence. In the absence of the Project, identified pressures
+        are expected to continue affecting forest and wetland condition, habitat connectivity, biodiversity
+        and resource-dependent communities. Detailed climate, community and biodiversity baselines
+        are addressed in Sections 3, 4 and 5.
+
+2.2.3   Community and Biodiversity Additionality (CCB, G2.2)
+
+        Climate additionality is demonstrated under the applicable methodology for each eligible activity
+        and designated geographic area; protected-area designation is not treated as automatic proof of
+        additionality. Existing enforcement, finance and capacity constraints and the applicable baseline
+        are considered. Community and biodiversity benefits are additional through Project-supported
+        protection, restoration, governance, livelihood and monitoring measures that are not assured
+        under the without-project scenario. Net benefits are subject to safeguards, impact monitoring and
+        mitigation.
+
+2.2.4   Benefits to be used as Offsets (CCB, G2.2)
+
+        The project does not intend to issue or sell separate community or biodiversity offset units for the
+        benefits claimed under the CCB Standards.
+
+2.3 Safeguards and Stakeholder Engagement
+
+2.3.1   Stakeholder Identification (VCS, 3.18, 3.19; CCB G1.5)
+
+
+
+
+                                                     27
+                                                   CCB & VCS Project Description Template
+                                                          CCB Version 3.0, VCS Version 4.4
+
+
+
+Stakeholder Identification   Stakeholders were identified through community profiling, FPIC,
+                             livelihood/needs assessment and stakeholder consultation. The current
+                             core Project-community baseline comprises 13 villages in six communes
+                             within a wider 10-commune/21-village engagement footprint. Project
+                             stakeholder records identify affected communities, other stakeholders,
+                             relevant rights/interests and representation.
+
+
+
+
+                                            28
+                                                          CCB & VCS Project Description Template
+                                                                 CCB Version 3.0, VCS Version 4.4
+
+
+
+        Legal or customary         Land tenure and implementation authority are governed by applicable
+        tenure/access rights       Cambodian law and Project authorization. Project activities proceed only
+                                   where the relevant land, resource-use and implementation rights are
+                                   established.
+
+
+
+
+2.3.2     Stakeholder Descriptions (VCS, 3.18, 3.19; CCB, G1.6, G1.13)
+
+        Stakeholder diversity   Core Project communities, other affected communities and institutional
+        and changes over time   stakeholders are identified by location, relevant rights/resource
+                                dependence and Project relationship. Expected well-being effects include
+                                changes in livelihood resilience, employment and skills, resource
+                                governance/access and ecosystem services; detailed community
+                                impacts are addressed in Section 4. Relevant resources and activity sites
+                                are identified within the Project Zone and Project Area subject to
+                                applicable rights and activity-eligibility requirements.
+
+
+
+
+2.3.3     Stakeholder Access to Project Documents (VCS, 3.18, 3.19; CCB, G3.1)
+
+          Non-confidential project documents and summaries are made available through Verra and
+          Project stakeholder channels. Khmer-language project information is communicated through
+
+
+                                                   29
+                                                         CCB & VCS Project Description Template
+                                                                CCB Version 3.0, VCS Version 4.4
+
+
+        community, CPA/CFi and stakeholder engagement. Personal data and biodiversity- or
+        enforcement-sensitive information are controlled where permitted.
+
+2.3.4   Dissemination of Summary Project Documents (VCS, 3.18, 3.19; CCB, G3.1)
+
+        Project information is communicated in Khmer through repeated FPIC, village/CPA/CFi
+        engagement and stakeholder consultations. A current Khmer-language project summary covering
+        the required project information will be disseminated through Project stakeholder channels for
+        validation, and dissemination evidence will be retained. Monitoring-period summaries will be
+        communicated through the same channels using written, oral or visual formats appropriate to the
+        audience.
+
+2.3.5   Informational Meetings with Stakeholders (VCS, 3.18, 3.19; CCB, G3.1)
+
+        With support from the Ministry of Environment (MoE) and the Koh Kong Provincial Government,
+        Climate+ conducted a provincial stakeholder consultation on 12 June 2026 with 83 participants,
+        including 14 women, representing MoE, provincial departments, district and commune
+        authorities, village authorities, Community Protected Area (CPA) committees and members,
+        national and international organizations, development partners, private-sector representatives
+        and the Climate+ team. The 12 June 2026 event was a Project stakeholder consultation, not the
+        formal Verra public-comment period. The latter will commence after Verra opens the applicable
+        Under Validation public-comment process.
+
+        Project information has been communicated through Khmer-language community and
+        stakeholder meetings covering Project objectives, expected benefits, stakeholder roles,
+        safeguards and grievance arrangements. Meetings were publicized through local community
+        channels. Feedback was recorded and considered in Project design and implementation. The
+        provincial stakeholder consultation on 12 June 2026 included 83 participants, including 14
+        women.
+
+           No.       Stakeholder                         Participants            Female
+
+            1        MoE                                       9                   0
+
+            2        Koh Kong Provincial                       2                   0
+
+            3        PDoE                                     28                   7
+
+            4        Departments and forces                    8                   1
+
+            5        District authority                        4                   0
+
+            6        Commune authority                         6                   1
+
+            7        Village                                   6                   1
+
+
+
+                                                  30
+                                                            CCB & VCS Project Description Template
+                                                                   CCB Version 3.0, VCS Version 4.4
+
+
+
+            8         Private sector and NGO                      8                     2
+
+            9         Community Protected Area                    5                     1
+                      (CPA)
+
+            10        Climate+                                    7                     1
+
+                              Total                              83                    14
+
+
+
+
+2.3.6   Risks from the Project and No Net Harm (VCS, 3.18, 3.19)
+
+        Material Project risks include extreme weather, unauthorized resource use, stakeholder
+        participation barriers and occupational safety risks. These are addressed through appropriate
+        site/activity screening, protection and enforcement coordination, inclusive engagement and FPIC,
+        worker safeguards, monitoring, grievance response and adaptive management.
+
+2.3.7   Community Costs, Risks, and Benefits (CCB, G3.2)
+
+        The project has conducted stakeholder consultations, described further in Section 2.3.10.
+
+        Information on potential costs, risks, and benefits to communities is further outlined in section
+        4.2.1.
+
+2.3.8   Information to Stakeholders on Validation and Verification Process (VCS, 3.18.6,
+        3.19; CCB, G3.3)
+
+        Relevant communities and stakeholders will be informed in advance of applicable validation and
+        verification activities and of opportunities to participate or communicate with the VVB.
+
+2.3.9   Site Visit Information and Opportunities to Communicate with Auditor (VCS,
+        3.18.6; CCB, G3.3)
+
+        Relevant stakeholders will be informed of applicable audit/site-visit processes and provided
+        sufficient opportunity to communicate freely and directly with the auditor.
+
+2.3.10 Stakeholder Consultations (VCS, 3.18; CCB, G3.4)
+                                      Stakeholder engagement includes repeated FPIC rounds during
+        Date of stakeholder
+                                      2025–2026 and the 12 June 2026 provincial stakeholder
+        consultation
+                                      consultation. Engagement records document stakeholder input,
+                                      Project responses and material follow-up actions. Continued
+                                      communication and unresolved issues are addressed through
+                                      stakeholder engagement, grievance and adaptive-management
+                                      processes.
+
+
+
+                                                     31
+                                                         CCB & VCS Project Description Template
+                                                                CCB Version 3.0, VCS Version 4.4
+
+
+
+
+                                         When comment was
+      Summary of comment received                                Actions taken
+                                         received
+
+      Verra public-comment period
+      not yet open (20 October
+      2026).
+
+2.3.11 Continued Consultation and Adaptive Management (VCS, 3.18; CCB, G3.4)
+
+      Continued consultation is maintained throughout implementation. Material changes affecting
+      activities, access, benefit sharing, safeguards or monitoring trigger appropriate engagement with
+      affected stakeholders, with resulting actions incorporated into adaptive management.
+
+2.3.12 Stakeholder Consultation Channels (CCB, G3.5)
+
+      Communication channels include village/CPA/CFi meetings, household outreach where needed,
+      Khmer-language notices and summaries, local facilitators, phone/messaging contacts,
+      training/field activities and the grievance mechanism. Frequency is proportional to risk and
+      project change rather than limited to a fixed annual meeting.
+
+2.3.13 Stakeholder Participation in Decision-Making and Implementation (VCS, 3.18,
+      3.19; CCB, G3.6)
+
+      Affected communities participate in decisions through FPIC, village/CPA/CFi consultations,
+      participatory mapping, livelihood and monitoring design, grievance channels and implementation
+      roles. Decisions with material consequences for lawful resource access, benefit-sharing or
+      community rights are documented together with the stakeholder input considered and the project
+      response.
+
+2.3.14 Anti-Discrimination Assurance (VCS 3.19; CCB, G3.7)
+
+      Krasop Blue Carbon applies applicable non-discrimination, anti-harassment and worker-
+      protection requirements through recruitment, supervision and grievance arrangements
+      accessible to Project personnel and stakeholders.
+
+2.3.15 Feedback and Grievance Redress Procedure (VCS, 3.18.4; CCB, G3.8)
+
+
+
+
+                                                 32
+                                                            CCB & VCS Project Description Template
+                                                                   CCB Version 3.0, VCS Version 4.4
+
+
+
+          Development                 Krasop Blue Carbon maintains an accessible three-stage
+          process                     grievance mechanism for Project-related concerns. Stage 1 seeks
+                                      amicable resolution and written response, generally within 10
+                                      working days. Unresolved grievances may proceed to Stage 2
+                                      neutral third-party mediation, with the mediation stage initiated
+                                      within the following 15 business days where requested, and then
+                                      to Stage 3 arbitration where legally available or competent courts
+                                      under applicable procedural timelines. The procedure is
+                                      publicized and accessible, considers appropriate community or
+                                      traditional conflict-resolution methods, and documents grievances
+                                      and responses.
+
+
+
+
+2.3.16 Accessibility of the Feedback and Grievance Redress Procedure (VCS, 3.19;
+        CCB, G3.8)
+
+        The grievance mechanism is communicated through Project stakeholder channels and accepts
+        verbal and written submissions. Receipt, handling, outcome and closure are documented. Non-
+        confidential grievance, response and redress information is made publicly available as required.
+
+2.3.17 Worker Training (VCS, 3.19; CCB, G3.9)
+
+        Completed Project-supported training includes biomass inventory and field safety, environmental
+        and natural-resource law, SMART patrol monitoring and first aid. Role-based induction and
+        technical training continue for new and existing workers, with community capacity development
+        supporting local participation, including women and vulnerable or marginalized groups.
+
+2.3.18 Community Employment Opportunities (VCS, 3.19.13; CCB, G3.10)
+
+        Qualified community members have equal opportunity to apply for Project positions, including
+        management, under transparent, non-discriminatory selection and equal-pay requirements.
+        Capacity development supports participation by community members, including women, youth
+        and other groups facing access barriers.
+
+2.3.19 Occupational Safety Assessment (VCS, 3.19; CCB, G3.12)
+
+        Field activities are subject to occupational health and safety controls appropriate to identified
+        hazards, including training, supervision, first-aid capability, communication and appropriate
+        personal protective equipment.
+
+2.4 Management Capacity
+
+2.4.1   Project Governance Structures (CCB, G4.1)
+
+
+
+
+                                                     33
+                                                           CCB & VCS Project Description Template
+                                                                  CCB Version 3.0, VCS Version 4.4
+
+
+        Climate+ is responsible for Project governance, management and implementation. Competent
+        authorities, community institutions and specialist service providers perform applicable functions
+        within their respective mandates.
+
+2.4.2   Required Technical Skills (VCS, 3.19; CCB, G4.2)
+
+        Krasop Blue Carbon requires technical, ecological, social, financial and management capabilities
+        appropriate to the applied AFOLU methodologies and the Project’s conservation, restoration and
+        community activities.
+
+        The required competencies include:
+
+        •        VCS methodology application and AFOLU carbon accounting;
+
+        •        forest biomass inventory and carbon-stock assessment;
+
+        •        mangrove, wetland and peat ecology;
+
+        •        tidal-wetland restoration and assisted natural regeneration;
+
+        •        GIS, remote sensing, LULC classification and spatial carbon accounting;
+
+        •        biodiversity and HCV assessment and monitoring;
+
+        •        law-enforcement and protected-area management;
+
+        •        community safeguards, FPIC, grievance management and participatory planning;
+
+        •        livelihood, agroforestry and community-development design;
+
+        •        monitoring, data QA/QC and evidence management;
+
+        •        project finance and financial management; and
+
+        •        programme management and coordination.
+
+        These competencies are provided by qualified personnel and specialist partners as appropriate.
+
+
+
+2.4.3   Management Team Experience (VCS, 3.19; CCB, G4.2)
+
+        Climate+ has management experience relevant to long-duration nature-based projects, including
+        project finance, governance, stakeholder engagement and programme delivery.
+
+        Project implementation is supported by personnel and advisers with relevant AFOLU,
+        conservation, restoration, social-safeguard, carbon-accounting, GIS/remote-sensing, biodiversity
+        and monitoring expertise.
+
+
+
+
+                                                   34
+                                                          CCB & VCS Project Description Template
+                                                                 CCB Version 3.0, VCS Version 4.4
+
+
+        Climate+ maintains management and technical capacity appropriate to the Project’s
+        implementation requirements.
+
+2.4.4   Project Management Partnerships and Team Development (VCS, 3.19; CCB,
+        G4.2)
+
+        Project delivery combines Climate+ project management with competent authorities, community
+        institutions and specialist technical support according to their respective roles.
+
+        Specialist expertise is engaged where required for implementation, monitoring, safeguards,
+        biodiversity, carbon accounting and field safety.
+
+        Capacity development supports sustained local implementation and monitoring capability.
+        Training needs are reviewed against implementation and monitoring requirements.
+
+2.4.5   Financial Health of Implementing Organization(s) (CCB, G4.3)
+
+        Climate+ has financial capacity to support Project development and implementation prior to
+        carbon-credit issuance.
+
+        The Project maintains budgets and funding plans for required implementation, monitoring,
+        validation/verification, safeguards and restoration functions.
+
+        Financial capacity is maintained for Project implementation and validation requirements.
+
+2.4.6   Avoidance of Corruption and Other Unethical Behaviour (VCS, 3.19; CCB, G4.3)
+
+        Climate+ requires Project personnel, contractors and service providers to comply with applicable
+        anti-bribery, anti-fraud and ethical-conduct requirements, with concerns addressed through
+        applicable grievance and legal channels.
+
+2.4.7   Commercially Sensitive Information (VCS, 3.5.2 – 3.5.4; CCB Rules, 3.5.13 – 3.5.14)
+
+        Information required by applicable VCS and CCB rules is disclosed in this public Project
+        Description. Confidential information is handled in accordance with applicable VCS/CCB
+        requirements.
+
+2.5 Legal Status and Property Rights
+
+2.5.1   National and Local Laws (VCS, 3.1, 3.6. 3.7, 3.14, 3.18, 3.19; CCB, G5.6)
+
+        The principal legal instruments include the Code on Environment and Natural Resources (2023);
+        Land Law (2001); Law on Management, Use and Disposal of State Properties (2020); Law on
+        Forestry (2002), where applicable; Law on Fisheries (2025); Labour Law (1997), as amended;
+        and applicable site-specific Royal Decrees, Sub-Decrees, Ramsar instruments, authorizations and
+        boundary/management instruments. Krasop Blue Carbon complies with applicable national and
+        local legal requirements relevant to its activities and Project Area.
+
+
+
+
+                                                   35
+                                                            CCB & VCS Project Description Template
+                                                                   CCB Version 3.0, VCS Version 4.4
+
+
+2.5.2   Relevant Laws and Regulations Related to Worker’s Rights (VCS, 3.18.2; CCB,
+        G3.11)
+
+        Project employment is governed by Cambodia’s Labour Law of 10 January 1997 as subsequently
+        amended, together with applicable occupational safety, wage, social-security and other labour
+        instruments. Project labour safeguards address voluntary employment, minimum age, working
+        time, wages/benefits, equal opportunity, freedom from harassment/forced labour, worker
+        grievance channels, field safety and contractor compliance.
+
+2.5.3   Human Rights (VCS, 3.19)
+
+        The project applies the VCS/CCB safeguards and applicable Cambodian law to protect human
+        rights, lawful land/resource rights, cultural values, participation and freedom from discrimination,
+        coercion, retaliation and involuntary displacement.
+
+        FPIC and culturally appropriate stakeholder engagement are applied where relevant to affected
+        communities and rights holders. Rights, vulnerability, participation, benefit access and grievance
+        safeguards are applied according to the affected group and applicable legal and VCS/CCB
+        requirements.
+
+2.5.4   Indigenous Peoples and Cultural Heritage (VCS, 3.18, 3.19)
+
+        Cultural heritage and customary values are identified through stakeholder consultation and HCV
+        6 assessment. Public disclosure of sensitive cultural locations is proportionate to community
+        preference and risk. Project activities avoid material adverse effects on culturally important sites,
+        practices and access; any unavoidable impact is subject to consultation, mitigation and grievance
+        procedures.
+
+2.5.5   Statutory and Customary Property Rights (VCS, 3.18, 3.19; CCB, G5.1)
+
+        Applicable statutory and customary rights are assessed for Project activities. Activities proceed
+        only where the relevant rights and authority are established; unresolved material rights conflicts
+        are addressed before affected areas are credited.
+
+2.5.6   Recognition of Property Rights (VCS, 3.7, 3.18, 3.19; CCB, G5.1)
+
+        Project activities are designed to avoid involuntary displacement, unlawful restriction of legitimate
+        resource use and uncompensated interference with property or customary rights. Any access rule
+        arising from protected-area law is distinguished from a restriction created by the carbon project,
+        and project-induced restrictions are assessed through the safeguards and grievance systems.
+
+2.5.7   Free, Prior and Informed Consent (VCS, 3.18; CCB, G5.2)
+
+        Description of process    FPIC and rights safeguards apply to affected communities and relevant
+        for obtaining consent     rights holders through a transparent, agreed process. Climate+
+                                  implemented four FPIC rounds, culminating in written Project consent
+
+
+
+                                                    36
+                                                            CCB & VCS Project Description Template
+                                                                   CCB Version 3.0, VCS Version 4.4
+
+
+                                  during 29 June–7 July 2026 across the 13 selected Project villages.
+                                  The process addressed Project information, participation, rights,
+                                  safeguards, grievance access and benefit-sharing matters;
+                                  consultation and consent records are maintained as Project evidence.
+
+
+
+        Outcome of FPIC               ●
+        process
+
+2.5.8   Benefit Sharing Mechanisms (VCS, 3.18, 3.19;)
+
+                              Benefit-sharing arrangements are developed through the community
+                              baseline, needs assessment, stakeholder engagement and FPIC
+   Process used to design     process. The current Benefit-Sharing Framework addresses beneficiary,
+   the benefit sharing        governance, distribution, transparency, safeguard, grievance and
+   plan                       monitoring arrangements. Implementation and dissemination follow
+                              applicable Project, stakeholder and legal processes.
+
+
+   Summary of the benefit
+   sharing plan
+
+   Approval and
+   dissemination of
+   benefit sharing plan
+
+2.5.9   Property Rights Protection (VCS, 3.18, 3.19; CCB, G5.3)
+
+        Climate+ implements Krasop Blue Carbon as Project Proponent under applicable authorization
+        without superseding statutory, customary or lawful private rights. Project activities do not involve
+        involuntary relocation or extinguishment of lawful property rights; material Project-related rights
+        impacts are addressed through applicable safeguards, FPIC, grievance and benefit-sharing
+        processes.
+
+2.5.10 Illegal Activity Identification (VCS, 3.19; CCB, G5.4)
+
+        Material illegal activities include unauthorized logging or mangrove harvesting, land
+        encroachment, wildlife offences and other unlawful resource use affecting Project outcomes.
+        These risks are addressed through monitoring, competent-authority enforcement, community
+        engagement and appropriate livelihood/resource-management measures. Worker-rights
+        safeguards are addressed separately in Sections 2.3 and 2.5.2.
+
+2.5.11 Ongoing Disputes (VCS, 3.18, 3.19; CCB, G5.5)
+
+
+
+
+                                                     37
+                                                           CCB & VCS Project Description Template
+                                                                  CCB Version 3.0, VCS Version 4.4
+
+
+       Project grievance, FPIC and land/tenure records are used to identify and manage disputes. Any
+       active material dispute affecting rights, Project implementation or benefit claims is disclosed to
+       the VVB and managed through applicable grievance, legal and safeguard procedures. No Project
+       activity is undertaken where it would prejudice the outcome of an unresolved material rights
+       dispute.
+
+2.5.12 Approvals (CCB, G5.7)
+
+       Climate+ holds MoE authorization dated 5 December 2022 to develop and implement Krasop
+       Blue Carbon.
+
+2.5.13 Double Counting and Participation under Other GHG Programs (VCS, 3.23; CCB
+       G5.9)
+
+2.5.13.1 No Double Issuance
+
+       Is the project receiving or seeking credit for reductions and removals from a project activity under
+       another GHG program, or any other form of community, social, or biodiversity unit or credit?
+
+        ☐ Yes                      ☒ No
+
+2.5.13.2 Registration in Other GHG Programs
+
+       Has the project registered under any other GHG programs?
+
+                ☐ Yes                       ☒ No
+
+       Is the project active under the other program?
+
+                ☐ Yes                       ☒ No
+
+2.5.13.3 Projects Rejected by Other GHG Programs
+
+       Has the project been rejected by any other GHG programs?
+
+        ☐ Yes                      ☒ No
+
+2.5.14 Double Claiming, Other Forms of Credit, and Scope 3 Emissions (VCS, 3.24)
+
+2.5.14.1 No Double Claiming with Emissions Trading Programs or Binding Emission Limits
+
+       Are project reductions and removals or project activities also included in an emissions trading
+       program or binding emission limit? See the VCS Program Definitions for definitions of emissions
+       trading program and binding emission limit.
+
+       ☐ Yes                       ☒ No
+
+2.5.14.2 No Double Claiming with Other Forms of Environmental Credit
+
+
+
+
+                                                   38
+                                                             CCB & VCS Project Description Template
+                                                                    CCB Version 3.0, VCS Version 4.4
+
+
+        Has the project activity sought, received, or is planning to receive credit from another GHG-related
+        environmental credit system? See the VCS Program Definitions for definition of GHG-related
+        environmental credit system.
+
+        ☐ Yes                       ☒ No
+
+2.5.14.3 Supply Chain (Scope 3) Emissions
+
+        Do the project activities affect the emissions footprint of any product(s) (goods or services) that
+        are part of a supply chain?
+
+        ☐ Yes                       ☒ No
+
+        Is the project proponent(s) or authorized representative a buyer or seller of the product(s) (goods
+        or services) that are part of a supply chain?
+
+        ☐ Yes                       ☒ No
+
+        Has the project proponent(s) or authorized representative posted a public statement on their
+        website saying, “Carbon credits may be issued through Verified Carbon Standard project [project
+        ID] for the greenhouse gas emission reductions or removals associated with [project proponent or
+        authorized representative organization name(s)] [name of product(s) whose emissions footprint is
+        changed by the project activities].”?
+
+        ☐ Yes                       ☒ No
+
+2.6 Additional Information Relevant to the Project
+
+2.6.1   Leakage Management (VCS, 3.11, 3.15)
+
+        Leakage is assessed and quantified separately for each Project activity instance under the
+        applicable methodology/module; no generic Project-wide leakage percentage is applied.
+
+2.6.2   Further Information
+
+        N/A
+
+
+
+
+                                                     39
+
+##### PDF pages 77-80 #####
+                                                             CCB & VCS Project Description Template
+                                                                    CCB Version 3.0, VCS Version 4.4
+
+
+
+
+                                   Figure 4.5. High Conservation Value 6
+
+4.1.4   Without-Project Scenario: Community (CCB, CM1.3)
+
+        Without the Project, continued pressure on forest, wetland and fisheries resources, constrained
+        management capacity and limited livelihood alternatives are expected to increase risks to
+        resource-dependent household income, food security, lawful resource access and community
+        well-being. The Project scenario is assessed against this baseline through the indicators in
+        Sections 4.2 and 4.4.
+
+4.2 Net Positive Community Impacts
+
+4.2.1   Expected Community Impacts (CCB, CM2.1)
+
+        Benefits are considered achieved only when project activities result in a measurable change in
+        well-being; participation in a meeting, training or activity alone is not considered a benefit.
+
+        Primary beneficiaries are households and individuals in the 13 core project villages. Benefit
+        access is based on activity relevance, lawful rights/use, need and applicable eligibility criteria,
+        with safeguards for women and vulnerable or marginalized groups.
+
+        Expected impacts are assessed against the Section 4.1 without-project baseline; causal
+        pathways are described in Section 2.1.17.
+
+
+
+                                                     77
+                                              CCB & VCS Project Description Template
+                                                     CCB Version 3.0, VCS Version 4.4
+
+
+Community group             Fishers and fishing-dependent households
+
+Impact(s)                   More secure lawful access to fisheries; improved or
+                            diversified income; improved food security and resource-
+                            management capacity.
+
+Type of benefit/cost/risk   Predicted direct and indirect benefit.
+
+Change in well-being        Maintain/improve fishery productivity, livelihood income and
+                            food security without deterioration in lawful resource access.
+
+
+Community group             Small-scale farmers and families
+
+Impact(s)                   Improved farm productivity, food security, skills and
+                            household income.
+
+Type of benefit/cost/risk   Predicted direct benefit.
+
+Change in well-being        Improve productivity and income on existing lawful farmland
+                            while preventing project-supported expansion into protected
+                            habitat.
+
+
+Community group             Women and children
+
+Impact(s)                   Greater economic and decision-making participation of
+                            women; improved household food security; improved
+                            education and service access for children.
+
+Type of benefit/cost/risk   Predicted direct and indirect benefit.
+
+Change in well-being        Increase women’s meaningful influence and access to
+                            benefits without increasing unpaid burden; maintain/improve
+                            school attendance and service access for children.
+
+
+Community group             Youth
+
+Impact(s)                   Increased skills, employment/livelihood opportunities and
+                            community participation.
+
+Type of benefit/cost/risk   Predicted direct benefit.
+
+Change in well-being        Convert training into demonstrated skill use, paid work,
+                            enterprise or leadership opportunities.
+
+
+Community group             Elderly and vulnerable people/households
+
+
+
+                                      78
+                                                           CCB & VCS Project Description Template
+                                                                  CCB Version 3.0, VCS Version 4.4
+
+
+         Impact(s)                       Better access to livelihood/social support, services and
+                                         project participation.
+
+         Type of benefit/cost/risk       Predicted direct and indirect benefit.
+
+         Change in well-being            Prevent systematic exclusion and ensure eligible vulnerable
+                                         groups can access and use appropriate project benefits.
+
+4.2.2   Negative Community Impact Mitigation (VCS, 3.19; CCB, CM2.2)
+
+        Potential adverse community impacts, including human-wildlife interactions, access effects and
+        other project-related risks, are addressed through prevention and mitigation measures,
+        stakeholder communication, the grievance mechanism and adaptive management.
+
+4.2.3   Net Positive Community Well-Being (VCS, 3.19; CCB, CM2.3, GL1.4)
+
+        Krasop Blue Carbon is expected to generate net positive community well-being impacts through
+        improved natural-resource condition and governance, livelihood resilience, skills, employment
+        and access to appropriate Project benefits. Net impacts are assessed against the without-project
+        scenario using the community indicators in Section 4.4, with adverse effects addressed through
+        safeguards, grievance response and adaptive management.
+
+4.2.4   High Conservation Values Protected (CCB, CM2.4)
+
+        Project activities are designed to maintain or enhance HCV 4, HCV 5 and HCV 6 functions, lawful
+        access and cultural values. No negative effect on identified community HCVs is expected;
+        monitoring and corrective action apply.
+
+        Community HCV safeguards protect resource access, cultural values and ecosystem services
+        through participatory planning, monitoring, grievance response and corrective action. HCV 4/5/6
+        condition and access are monitored, and any project-induced restriction, degradation or
+        inequitable access triggers investigation and corrective action.
+
+4.3 Other Stakeholder Impacts
+
+4.3.1   Impacts on Other Stakeholders (VCS, 3.18, 3.19; CCB, CM3.1)
+
+        Other stakeholders include government authorities, neighboring protected-area managers, NGOs,
+        private actors and resource users outside the core project communities. Potential effects include
+        improved coordination and ecosystem services as well as possible displacement of resource
+        pressure, access changes or implementation conflicts. These are assessed through offsite
+        monitoring and the grievance system.
+
+4.3.2   Mitigation of Negative Impacts on Other Stakeholders (VCS, 3.18, 3.19; CCB,
+        CM3.2)
+
+
+
+
+                                                   79
+                                                                 CCB & VCS Project Description Template
+                                                                        CCB Version 3.0, VCS Version 4.4
+
+
+         Residual adverse effects are assessed as low and are controlled through access safeguards,
+         offsite monitoring, grievance response and the mitigation hierarchy. The project monitors
+         resource-access restrictions, displacement of extraction pressure, livelihood disruption,
+         inequitable benefit access and other grievances. Where a material impact is identified, the
+         project applies the mitigation hierarchy and documents the response through the grievance and
+         adaptive-management systems.
+
+ 4.3.3   Net Impacts on Other Stakeholders (VCS, 3.18, 3.19; CCB, CM3.3)
+
+         The current assessment concludes that project benefits outweigh residual adverse effects.
+         Monitoring verifies continued effectiveness of access, participation, grievance and mitigation
+         measures throughout implementation.
+
+ 4.4 Community Impact Monitoring
+
+ 4.4.1   Community Monitoring Plan (CCB, CM4.1, CM4.2, GL1.4, GL2.2, GL2.3, GL2.5)
+
+         Community impacts are monitored against the Project social baseline using variables linked to
+         Project community objectives and expected outcomes.
+
+                                                                   Data collection     Targeted     Monitoring
+Focal issue   Key result / outcome      Indicator / variable
+                                                                      method          community     frequency
+              Maintain or improve
+                                      Livelihood/income
+              lawful livelihood and
+                                      diversification; food
+              food-security                                                       Resource-
+Livelihoods                           security; lawful            Affected-
+              resilience under                                                    dependent
+/ food                                resource/ecosystem-         household/group
+              material climate                                                    households /      Annual
+security /                            service access;             sample survey +
+              stress without                                                      affected
+adaptation                            livelihood disruption       Project records
+              increasing pressure                                                 communities
+                                      under material climate
+              on protected
+                                      stress.
+              resources.
+                                      Paid roles; skills used;
+Employment
+           Fair access to paid        benefit                     Employment,
+/ skills /                                                                          Participating
+           roles, useful skills       access/exclusion;           training and
+benefit                                                                             groups          Annual
+           and Project benefits.      sex/vulnerability           benefit records +
+access
+                                      disaggregation.             follow-up
+
+
+                                                                                     Participating
+                                                                                     smallholders/
+                                      Rights/access                                  community
+                                      incidents;                                     members,
+              Avoid unmitigated                                   Issue/grievance
+Rights /                              participation                                  affected       Continuou
+              rights, access or                                   records +
+participation                         costs/barriers;                                rights/resourc s; annual
+              participation                                       community
+risks                                 grievances; corrective                         e-user groups synthesis
+              impacts.                                            feedback
+                                      actions.                                       and other
+                                                                                     affected
+                                                                                     stakeholders
+
+
+
+
+                                                      80
+
+##### PDF pages 93-93 #####
+                                                                                                CCB & VCS Project Description Template
+                                                                                                       CCB Version 3.0, VCS Version 4.4
+
+
+
+
+APPENDIX 1: STAKEHOLDER DESCRIPTION TABLE
+
+ Stakeholder                     Rights, interest, and overall relevance to the project
+
+ Project communities, CPA/CFi    See Section 2.3.1 and the stakeholder records for current stakeholder descriptions, rights and interests,
+ institutions, competent         consultation history and project relevance.
+ government authorities,
+ Climate+ Pte. Ltd. as Project
+ Proponent, and other
+ identified stakeholders.
+
+
+
+
+                                                                      93
+

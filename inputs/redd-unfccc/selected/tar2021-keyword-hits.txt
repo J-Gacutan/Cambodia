@@ -1,0 +1,26 @@
+43:        BUR                           biennial update report
+55:        NFI                           national forest inventory
+160:             its first BUR in 2020, it has not yet conducted an NFI. Most forest inventory data have been
+188:        12 See Sola et al. (2019) for details on updated forest carbon stocks.
+236:           provided information on confidence intervals.
+249:           18.    In constructing its second FRL, Cambodia used EFs that had been updated from those
+265:                deciduous, flooded and mangrove). Default IPCC root-to-shoot ratios were applied and high
+266:                carbon stock forests (community forests) were excluded from the analysis. The updates to
+267:                the EFs and emission estimates represent a significant improvement to the FRL, but an NFI
+291:                20.    The AT notes that Cambodia updated the information used to calculate its FRL since
+317:                low confidence in them, as well as limited data with which to determine a national growth
+330:     planned future inclusion, notes it as an area for future technical improvement, which will
+344:     its recently designed NFI, which is expected to improve country-specific EFs. The AT
+371:            (c)    The calculation of EFs were updated and new data integrated for the second
+404:           FRL submissions as part of the stepwise approach, subject to funding of a full NFI. Four
+411:           values for these pools but a full NFI has not yet been conducted. The AT considers that the
+416:           an area for future technical improvement of the FRL.
+420:           on forest wildfires for its next FRL submission. The AT, while commending Cambodia for
+421:           its intention to include non-CO2 gases in its next FRL submission, considers the treatment of
+422:           non-CO2 gases as an area for future technical improvement.
+427:           activities in the FRL as an area for technical improvement for future submissions, and
+490:            areas for future technical improvement:
+493:                   (b)    Conducting the recently designed NFI, which is expected to improve the
+526:                    (e)     Conduct the NFI in order to improve country-specific EFs.
+584:                                                         cases, not the same. The updated data
+645:           Sola, G., Van Rijn, M., & So, T. (2019). Updated Forest carbon stocks for REDD +

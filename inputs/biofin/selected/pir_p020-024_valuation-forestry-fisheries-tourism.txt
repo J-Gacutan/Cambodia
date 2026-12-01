@@ -1,0 +1,207 @@
+       Overlapping jurisdictional authorities: The Ministry of Environment is in charge of
+       conservation and management of forest ecosystem and biodiversity within the PAs. The
+       2008 PA Law provides the legal foundation for the management, conservation and
+       development of the country’s protected areas. Several other related laws, especially the
+       Forestry Law (2002), the Fisheries Law (2006), the Law on Water Resources Management
+       (2007), the Law on Tourism (2009), the Law on Mineral Resource Management and
+       Exploitation (2001) and the Land Law (2001) influence the management of Cambodia’s
+       protected areas. Article 2 of Mineral Resource Management Law explicitly states that all
+       mineral resources existing in the Kingdom of Cambodia are included in the state property
+       and under jurisdiction of the Ministry of Mine and Energy (MME). The tourism law, as
+       stipulated in article 3, applies and cover all tourism activities in the Kingdom of Cambodia.
+       All agricultural activities are under the responsibility of the Ministry of Agriculture,
+       Forestry and Fisheries. Whereby local authorities from provincial level down to village
+       level oversee people residing within the PAs. In addition, most PAs have plenty of
+       magnificent natural feature and non-living resources which create numerous opportunities
+       for development which may fall under other competent ministries, especially the MME,
+       Ministry of Tourism (MoT) and Ministry of Water Resources and Meteorology
+       (MoWRAM) .
+
+2.4 Biodiversity Valuation
+
+The value of biodiversity and ecosystems are to be found in products derived from terrestrial and
+aquatic habitats, in the value of water and carbon credits and in the value of recreational centers.
+They all play an important role in socio-economic development and contribute to poverty
+alleviation in Cambodia.
+
+2.4.1 Forestry and Fisheries Sector
+Forest resources such as timber, fuelwood and Non Timber Forest Products (NTFPs) play a key
+role in contributing to poverty alleviation and national economic development. Households
+dwelling within or adjacent to forested areas directly and indirectly rely on forest products and by-
+products for their livelihoods. Key NTFPs include resin, gum, honey, rattan, bamboo, palm, fiber
+material, traditional medicine, and many food sources. Forestry's revenue sources were from
+transaction fines and penalties, property rental, and state property income, whereas fisheries'
+sources of income were derived from fish traps, marine fisheries service, fines, fixed asset rental,
+public service, remaining expenditure and contract revenue from the state's crocodile farm. A
+number of studies of NTFP economic values carried out in 2014 reported that resin alone was
+estimated to engage 100,000 people, and its trade valued at US$ 4.7 million to US$ 7.8 million
+(Prom, 2009), while wild honey collection involved around 31,000 households. Bamboo and rattan
+
+
+
+
+                                                 4
+sectors were estimated to employ 641,000 households with total values of US$ 6.81 million,
+whereas commercial trade of traditional medicine was worth a minimum of US$ 0.63 million. In
+addition, the National Forestry Development Fund has generated approximately US$ 1 million
+from the forestry sector1.
+
+In the fisheries sector, in 2014, fish catch from all sources were 600,000 tonnes, and aquaculture
+production was 120,000 tonnes, contributing to 8% of the national GDP. The government projects
+maintaining fish catch and its percentage of GDP, while increasing aquaculture-based production
+to 740,000 tonnes by 2024.
+
+Carbon Credit
+In order to simplify our understanding in forest cover assessment, this section divides land use into
+three broad categories:
+   1. Main forest includes evergreen forest, semi-evergreen forest and deciduous forests
+   2. Other forest includes flooded forest, regrowth forest, bamboo grove, mangrove forest, rear
+        mangrove forest, pine forest, pine plantation, tree plantation, oil palm plantation, rubber
+        plantation, and
+   3. Non forest area includes grassland, crop land, paddy field, rock, sand, village, built up
+        areas, water and woody shrubs.
+
+Based assessment of forest cover over 4-year intervals from 2002 to 2016, as shown in Table 4 and
+Figure 3, main forest cover has constantly declined, whereby other forest and non-forest have kept
+increasing in size.
+
+Table 4: Change of Land Use from 2002 to 2016 in Cambodia
+
+     Type of land use       Main forest    Other forest      Non-forest     Total area
+
+                Size (ha)    10,009,563       1,094,728        7,056,383     18,160,674
+    2002
+                   %             55              6.03            38.85           100
+                Size (ha)    9,723,638        1,007,143        7,429,893     18,160,674
+    2006
+                   %             54              5.55            40.91           100
+                Size (ha)    9,255,188        1,108,600        7,796,885     18,160,673
+    2010
+                   %             51              6.1             42.93           100
+                Size (ha)    7,562,755        1,423,409        9,175,510     18,161,674
+    2014
+                   %             42              7.83            50.22           100
+
+
+
+1
+ https://www.dropbox.com/s/1t26u1zo3ba7oas/National%20Forestry%20Development%20Fund%20%28
+NFDF%29.pdf?dl=0
+
+
+
+                                                  5
+                 Size (ha)     7,269,529        1,472,872       9,418,273       18,160,674
+      2016
+                    %             40               8.1            51.86               100
+Source: MoE 2018
+
+
+
+
+Figure 3: Trend of Land Use Change in Percentage from 2002 to 2016
+
+
+The national REDD+ programme excludes oil palm and rubber plantations from forest cover, as
+they are part of drivers contributing to deforestation. It was estimated that, based on 2014 forest
+cover map, a total of 2.41 Gt of carbon dioxide are stored in the forest.
+
+Based on Table 5, forest cover has changed from 8,519,173 ha (49.91%) in 2014 to 8,181,901 ha
+(45.05%) in 2016, with an average annual change of 0.93% (MoE, 2018). The rate of forest cover
+change in 2014-2016 is higher than 2006-2010 with an annual change rate of 0.52%, but much
+lower than 2010-2014 with an annual change rate of 2.66%.
+Table 5: Forest Covers by Forest Types and Land Use
+                                              Forest cover (hectares)                   Change in
+No.     Type forest/land use
+                                      2014     Percent        2016          Percent        %
+       Main Forest                7,562,755         42 7,269,529                 40          -1.62
+1      Evergreen Forest           2,973,903      16.38 2,861,233              15.76          -0.62
+2      Semi-evergreen Forest      1,108,320       6.10 1,071,947               5.90          -0.20
+3      Deciduous Forest           3,480,532      19.17 3,336,349              18.37          -0.80
+       Other Forest               1,423,409       7.83 1,472,872                8.1          -0.24
+                                                    6
+4    Flooded Forest                481,078      2.65     477,813          2.63           -0.02
+5    Regrowth Forest               228,560      1.26     196,842          1.08           -0.18
+6    Bamboo Grove                  130,678      0.72     125,398          0.69           -0.03
+7    Mangrove Forest                33,002      0.18      31,226          0.17           -0.01
+8    Rear Mangrove Forest           25,906      0.14      25,906          0.14            0.00
+9    Pine Forest                     9,196      0.05       8,195          0.05            0.00
+10   Pine Plantation                 3,709      0.02       3,870          0.02            0.00
+11   Tree Plantation                44,289      0.24      43,122          0.24            0.00
+     Total Forest Cover          8,519,173     49.91   8,181,901         45.05           -1.86
+Source: MoE 2018
+
+
+2.4.2 Tourism Sector
+
+Tourism is one of the four pillars in the country’s development. Figure 4 indicates that trend of
+international tourists visiting Cambodia had steadily rose from 118,183 individuals in 1993 to
+6,201,077 individuals in 2018 (MoT, 2018). The average length of stays of international tourists in
+Cambodia is variable from 5.5-8 days, and 30-72.2% of them stay at hotels. The revenue generated
+from international tourism receipts has been increasing markedly from US$ 100 million in 1993 to
+US$ 4,375 million in 2018. As shown in Table 6, in 2016, Cambodia received 5 million
+international tourists, with gross revenue of US$ 3 billion, contributing 13% of the national GDP.
+By comparison, in 2017 more than 5.6 million tourists visited Cambodia, with average length of
+stay of 6.3 days and gross revenue at US$ 3.6 billion. The tourism sector in 2017 contributed to
+12.3% to Cambodia's GDP, of which hotels and restaurants were estimated to contribute 4.4%
+percent of the GDP. In 2018, international tourists to Cambodia continued to increase to 6.2
+million, creating 620,000 jobs and indirect employments of thousands through related services.
+Revenue collected from tourism in 2018 reached US$ 4 billion, and contributed 32.8% to the
+Cambodia's GDP (MoT, 2018).2 As shown in Table 6, the number of ecosystem-based tourists are
+still very small.
+
+
+
+
+2
+    https://www.ceicdata.com/en/indicator/cambodia/tourism-revenue
+
+
+
+                                                 7
+        Figure 4: Trend of International Tourist Arrival to Cambodia from 1993 to 2018
+Table 6: International Tourist Arrivals in January - December in 2016, 2017 and 2018
+         Region/landscape                     2016                2017               2018
+ Phnom Penh and surrounding area           2,806,438           3,114,875          3,610,262
+ Siem Reap - Angkor                        2,205,274           2,457,282          2,590,815
+ Coastal Areas                              643,289             739,884            877,236
+ Eco-tourism Areas                           66,349              71,697             75,096
+                              Total        5,721,350           6,413,738          7,153,409
+Source: Tourism Statistics Report, 2018
+
+Cambodia is rich in biodiversity and offers a wide range of natural landscape such as waterfalls,
+mountainous areas and rivers, as well as marine, mangrove and beach areas across the country.
+These can potentially be developed for eco-tourism for either income generation and biodiversity
+and ecosystem conservation. At present, the following PAs of Cambodia have potential to attract
+eco- tourism (Chamroeun, 2000).
+
+Kulen National Park: Semi-evergreen and evergreen forest together with waterfalls, natural
+streams, landscape views and cultural features make the park attractive for in tourism. The park
+used to contract to a private company, with an entrance ticket fee of US$ 20/person for
+international tourist. However, RGC through MoE discontinued the contract with the company,
+and all tourists are now welcome to visit the site without a fee.
+
+Kirirom National Park: This ecosystem is dominated by a two-needle pine forest at the plateau
+area, with evergreen forest on the slope and deciduous forest in the foothills. The top of the park
+contains waterfalls, streams, and natural lakes, providing an excellent natural environment for
+tourists to visit. In 2019, the park generated an annual revenue from entrance fees of KHR 175
+million or US$ 43,264 (MoE, 2019b).
+
+Bokor National Park: The park provides views over the Gulf of Thailand and Kampot Province,
+and is home to a famous waterfall. Its forest ecosystem of dwarf evergreens, grassland and wildlife
+along with high altitude and cool temperature makes this park most attractive among local and
+national tourists.
+
+Ream National Park: This park is rich in biodiversity. The landscape of the park is mountainous
+with a range of ecosystems including with mangrove forests, coral reefs, islands and beaches
+makes it a spectacular place for visiting. Tourism activities range from hiking mountain tops to see
+evergreen forests, to boating and diving.
+
+Tonle Sap Lake: This ecosystem is the largest refuge for migratory water birds and the largest
+tract of flooded forest in the ASEAN region. The traditional floating settlements make it a
+renowned site for tourism. The Lake itself also play important role in regulating water the Tonle
+Sap / Mekong river systems in the dry and rainy seasons.
+
+
+                                                 8
+

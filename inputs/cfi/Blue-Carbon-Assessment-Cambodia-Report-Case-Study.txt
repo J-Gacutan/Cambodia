@@ -1,0 +1,759 @@
+BLUE CARBON
+Assessing the Mitigation Potential of Strengthening Coastal
+Community Fisheries’ Tenure
+
+CAMBODIA                                    CASE STUDY
+Copyright © 2024
+
+Landesa
+1424 4th Ave. 430,
+Seattle
+United States
+
+
+
+
+AUTHORS: Juan Robalino, Sophal Sam, Rusrann Loeng
+
+REVIEWERS: Rachel McMonagle, Corey Creedon, Tatiana Gumucio, Christine Anderson, Ry
+Ravenholt
+
+
+
+This study would not have been possible without the invaluable support and data provided by the
+Kampot Fishery Cantonment, the Preah Sihanouk Fishery Cantonment, and Committee members
+from Koh Kresna Lok CFi, Bantey Prey CFi, Samrong CFi, Chumpou Khmao CFi, and Beng
+Roeung CFi.
+
+
+               Landesa’s coastal work in Cambodia is done through its local partners:
+
+
+
+
+DISCLAIMER
+This report has been prepared by Landesa. This report has the strict objective to inform and bolster project awareness and
+support, and consequently no opinions or conclusions intended to convey assurance or guarantee a particular outcome have
+been expressed or should be implied.
+
+Landesa is not responsible for any liability and accepts no responsibility whatsoever arising from the misapplication or
+misinterpretation by third parties of the contents of this report. Except where expressly stated, Landesa does not attempt to
+verify the accuracy, validity or comprehensiveness of any information supplied in this report. We have indicated within this
+report the sources of information provided. The findings in this report have been formed on the above basis.
+Executive Summary
+In Cambodia, Community Fishery (CFi) organizations were created to
+give the fishery sector and its related ecosystems (e.g., mangrove
+forests) community-oriented management. Today, community members
+have become agents of mangrove forest conservation and restoration.
+However, despite having the rights and the capability to manage
+resources, weak CFi tenure arrangements pose significant challenges.
+These arrangements are characterized by unclear boundary
+demarcation, lack of coordination, and limited control and protection for
+resource extraction and land use changes. As a result, they jeopardize
+the long-term management and sustainable development of CFis.
+
+Through its Coastal Livelihoods and Mangroves Project, and a multi-
+stakeholder collaboration, Landesa is strengthening CFi tenure security
+in South and Southeast Asia as a mechanism to sustain coastal
+communities’ livelihoods, protect mangrove forests, and mitigate climate
+change. In Cambodia, Landesa is working through its local partners in
+two pilot sites: Koh Kresna Lok Community Fishery (CFi) and Prek
+Kampong Smach Marine Fishery Management Area (MFMA).
+
+Strengthening tenure security and resource co-management in coastal
+CFis in Cambodia is a strategic approach to conserve and sustainably
+use coastal and marine ecosystems, directly contributing to mitigate
+climate change. Landesa has estimated that mangrove reforestation
+and avoidance of mangrove forest and seagrass conversion under
+strong CFi tenure and resource co-management in 8 out of 41 coastal
+CFis can contribute ca. 46,506 tCO2e annually. This factor becomes
+relevant when considering Cambodia’s Nationally Determined
+Contribution (NDC) target of reducing 50% of historical emissions from
+the Forestry and other Land Use sector by 2030 (average 21.54
+MtCO2e/year). Therefore, successful conservation and restoration under
+government-scaled secure tenure and resource co-management in
+coastal CFis represents an opportunity for mitigation in support of
+Cambodia’s ambitious NDC targets.
+
+This report describes the findings of carbon assessments conducted in
+two pilot sites which support the critical scaling of this land tenure-based
+approach to all coastal CFis as an additional component of Cambodia’s
+carbon mitigation leadership through its NDC.
+
+
+
+
+                                                                          3
+Table of Contents
+Executive Summary ............................................................................... 3
+
+Introduction ........................................................................................... 5
+
+  Cambodia & Community Fisheries ..................................................... 5
+
+  Landesa’s Coastal Livelihoods and Mangroves Project ...................... 6
+
+Objective.................................................................................................8
+
+Methodology ..........................................................................................8
+
+Blue Carbon and Cambodia’s NDC ........................................................ 9
+
+  Blue Carbon in Cambodia ................................................................... 9
+
+  Cambodia’s Forestry and other Land Use NDC Scenario ................. 10
+
+Blue Carbon in Koh Kresna Lok CFi .....................................................11
+
+  Blue Carbon Balance Assessment ..................................................... 12
+
+  Blue Carbon Balance Results ............................................................ 13
+
+Blue Carbon in Prek Kampong Smach MFMA .................................... 14
+
+  Blue Carbon Balance Assessment ..................................................... 15
+
+  Blue Carbon Balance Results ............................................................ 16
+
+Conclusions .......................................................................................... 17
+
+References ............................................................................................ 18
+
+Annex 1 ................................................................................................. 19
+
+
+
+
+                                                                                                          4
+                                                                               © Landesa
+
+
+
+
+Introduction
+Cambodia & Community                          Figure 1. Mangrove net change in Cambodia
+                                              (hectares).
+Fisheries
+Cambodia was considered to be one of the
+mangrove deforestation hotspots within
+Southeast Asia, with the highest rate of
+mangrove forest loss during the 1900s and
+2000s (ArcGIS, 2021) (Bijeesh & Ngo,
+2019) (See Figure 1). CFi organizations
+were created to respond to an ambitious
+program implemented since 2000 by the
+Royal Government of Cambodia to give the      Note: The extent of mangroves in Cambodia
+fishery sector, and its related ecosystems    has decreased by 1,963.9 ha between 1996 and
+(i.e., mangrove forests), a more community-   2020 (GMW, 2024). Reforestation, banning
+oriented focus. Implemented by the            illegal charcoal production, and deactivation of
+Fisheries Administration (FiA) under the      non-profitable aquaculture ponds are some of
+Ministry of Agriculture, Forestry and         the key factors that are believed to have caused
+Fisheries (MAFF), the main objective of CFi   a reduction in mangrove loss in recent years
+                                              (Bijeesh & Ngo, 2019).
+establishment is to manage fisheries and
+related resources in a sustainable and        Source: (GMW, 2024).
+equitable manner to improve standards of
+living and reduce poverty.
+
+                                                                                             5
+The CFi model provides its members with           have triggered a cycle in which remaining
+the right to organize, cooperate, and defend      resources for CFi members are not enough
+fishing activities, while allowing them to use    to cover costs of patrolling, resource
+and manage all fishery resources in               protection, and initiative development.
+accordance with the CFi agreement and             Furthermore, mangrove forest degradation
+plan. As a restricted use right, the CFi          and climate change has limited women CFi
+community does not have the right to sell         members’ livelihood opportunities in
+any land, grant use rights outside the            particular. Overall, fewer livelihood
+community, or erect any structure without         opportunities in sustainable mangrove forest
+the prior permission of FiA. The CFi cannot       management are driving younger
+partition or establish any type of private        generations to seek employment
+ownership of the area and cannot enter into       opportunities in other sectors (Landesa,
+any agreement with any person or entity           2023).
+(FAO, 2017).
+                                                  Landesa’s Coastal Livelihoods
+Today, although CFi members play an               and Mangroves Project
+important role in planting mangrove
+trees and protecting coastal ecosystems,          Landesa, through its Coastal Livelihoods
+their efforts are threatened by non-CFi           and Mangroves Project1, is strengthening
+members and new development projects              coastal land tenure rights in the Bay of
+(Landesa, 2023). According to the Asian           Bengal (Bangladesh and India) and
+Development Bank, seagrass habitats are           Southeast Asia (Myanmar, Thailand,
+considered to be declining in extent by           Cambodia, and Indonesia). This ambitious
+7% annually, while mangroves are                  project aims to sustain livelihoods, protect
+declining between 3% to 5% annually,              mangrove forests, and mitigate climate
+with major coastal developments                   change through context-specific and gender
+threatening extensive areas of mangrove           equality and social inclusion (GESI)
+forests and seagrass in Cambodia (ADB,            responsive activities in each country. These
+2022).                                            include policy advising, legislative support,
+                                                  community assessments, forest cover
+The unclear demarcation and zoning of             mapping, and locally led climate adaptation
+CFi boundaries, insufficient multi-               and mitigation.
+stakeholder coordination, and limited
+resources for control and protection              In Cambodia, Landesa is working through
+have resulted in illegal activities that          its local partners in two pilot sites: Koh
+adversely affect CFi member livelihoods           Kresna Lok Community Fishery (CFi)
+and hinder the effective implementation           situated in Kampot Province and Prek
+of their CFi management plan. At the              Kampong Smach Marine Fishery
+same time, limited coordination and               Management Area (MFMA) in Preah
+resources have made it difficult to efficiently   Sihanouk Province.
+collaborate in collective initiatives to patrol
+and conserve natural resources. Illegal           Koh Kresna Lok CFi is the combination of
+fishing and extraction of forest resources        Lok CFi (recognized since 2006) and Koh
+
+
+1 https://cdn.landesa.org/wp-
+
+content/uploads/Coastal-Livelihoods-and-
+Mangroves-Project-brochure.pdf
+                                                                                              6
+Kresna CFi (recognized since 2013). Since     Land and resource tenure
+2019, the Kampot Fishery Cantonment,
+                                              security
+together with non-governmental
+organizations, began assisting Koh Kresna     • Conducting CFi Land and Water Use
+Lok CFi to re-elect a new Community             Remapping to clearly classify zones
+Fishery Committee, re-define the new            within the CFi boundaries and strengthen
+boundary of the combined CFi, and identify      the CFi plan to respond to environmental
+the members of the CFi.                         and development interests. Remapping
+                                                efforts are being accompanied by clear
+On the other hand, Prek Kampong Smach           demarcation of CFi boundaries approved
+MFMA was established and formally               by MAFF.
+recognized on December 26th, 2023             • Complementing the CFi plan with an
+(Proclaim No. 504). Its main purpose is to      integrated resource monitoring and
+manage marine fisheries, improve coastal        patrol plan for law enforcement. The
+ecology, promote eco-tourism, safeguard         strategic approach behind this plan lays
+the livelihoods of local communities, and       on the need to synergize the efforts of CFi
+enhance their resilience to climate change.     members, provincial FiA, and local police
+The seven CFis located in Prek Kampong          units to patrol and report against illegal
+Smach MFMA were all established by 2004         activities.
+and were either recognized or in the
+process of obtaining recognition from MAFF    Governance enhancements
+by 2010.
+                                              and initiatives
+As interest in mangrove conservation
+and sustainable resource management           • Developing inclusive communication
+grows among CFis and the government,            platforms where provincial, subnational,
+Landesa is engaged in a multi-                  and CFi members and representatives
+stakeholder collaborative effort to             can participate in the planning and
+strengthen tenure rights for CFis.              implementation of the CFi plan.
+Through enhanced CFi tenure security and      • Strengthening CFi members capacity
+co-management, local communities in             and skills for sustainable mangrove
+collaboration with the government will help     forest management, resource monitoring,
+support and sustain the continued health of     development of sustainable economic
+mangrove ecosystems while benefiting from       activities, and communication.
+natural resource-based livelihood security.   • Bolstering capacity development
+This dual objective not only fosters            programs that will support CFi’s needs,
+community resilience but also contributes       aiming to close the loop of limited
+significantly to climate change mitigation      resources to support covering
+efforts. For this, Landesa’s work through       conservation expenses.
+local partners consists of:
+                                              All of the above activities seek to
+                                              meaningfully engage women, men, and
+                                              youth, while carefully considering the
+                                              impacts of local gender norms in the
+                                              communities.
+
+
+
+
+                                                                                          7
+Objective
+The main objective of this report is to describe the
+influence of mangrove and seagrass conservation and
+mangrove plantation initiatives on greenhouse gas
+mitigation. These efforts are bolstered by strengthening
+tenure security and fostering natural resource co-
+management, achieved through collaborative endeavors
+between coastal Community Fisheries and the
+government. By assessing the mitigation potential, this
+report aims to underscore the significance and
+pertinence of coastal Community Fisheries in advancing
+Cambodia’s aspirations for climate change mitigation as
+articulated in its updated Nationally Determined
+Contribution (NDC).
+
+
+
+                               Methodology
+                               For estimating the carbon mitigation potential of mangrove and
+                               seagrass conservation and mangrove plantation activities, this
+                               report has employed the Ex-Ante Carbon Balance Tool v9.4 (EX-
+                               ACT) developed by the Food and Agriculture Organization of the
+                               United Nations (FAO). The application of this tool responds to its
+                               use for developing the NDC scenarios for the Forestry and other
+                               Land Use (FOLU) sector for Cambodia’s updated NDC (2020).
+
+                               Primary data required for proceeding with a Tier 12 assessment
+                               approach was collected through multiple interactions with
+                               Community Fisheries and government offices at local and regional
+                               levels. To achieve a more tailored assessment, Tier 23 coefficients
+                               were adjusted to reflect Cambodia’s total ecosystem carbon stocks
+                               for mangrove forests according to Sharma S., et al. (2020) (See
+                               Annex 1). In June 2024, Landesa conducted field visits and held
+                               two consultative meetings for data verification with provincial
+                               authorities and CFi Committee members. In October 2024,
+                               Landesa and the Fisheries Action Coalition Team (FACT) held a
+                               workshop to validate the report findings with key government
+                               representatives.
+
+
+2 International Panel for Climate Change (IPCC) default values and other peer-reviewed literature data.
+3 Region-specific carbon stock values and emission coefficients.
+
+
+
+                                                                                                          8
+Blue Carbon and Cambodia’s NDC
+Blue Carbon in Cambodia                               Figure 3. Mangrove blue carbon in Cambodia
+                                                      (2016) (amount and density of carbon stored in
+Coastal and marine ecosystems such as                 mangrove biomass and soil).
+mangrove forests, salt marshes, and
+seagrass beds are efficient at sequestering
+and storing atmospheric carbon dioxide
+(CO2). Blue carbon refers to carbon
+stored in coastal and marine
+ecosystems, which can store up to 5 times
+as much carbon as upland forests (See
+Figure 2) (TNC, 2024).
+Figure 2. Annual carbon sequestration                 Source: (GMW, 2024).
+comparison.
+                                                      When it comes to mitigation, the greatest
+                                                      emission mitigation potential per hectare
+                                                      in forested areas in the country is
+                                                      estimated to come from reducing
+                                                      mangrove loss (1,344.33 tCO2e/ha) and
+                                                      mangrove restoration (632.22 tCO2e/ha),
+                                                      especially when compared to other
+                                                      interventions in other forested areas6 (See
+                                                      Figure 4) (GMW, 2024).
+Note: tCO2 by hectare and by year between
+blue carbon ecosystems (seagrass, mangroves,          Figure 4. Mangrove emissions mitigation in
+and salt marsh) and tropical forest.                  Cambodia (2016) (estimates of emission
+Source: (Mcleod & et al., 2011).                      mitigation potential).
+
+According to the Global Mangrove Watch
+(GMW), the total organic carbon stored in
+mangroves in Cambodia is estimated at
+76.21 MtCO2e4, with 10.53 MtCO2e stored
+in above-ground biomass and 65.68
+MtCO2e stored in the upper 1 m of soil (See
+Figure 3). In 2020, Sharma S., et al.,
+estimated that the mean total ecosystem
+carbon stocks in mangrove forests in
+Cambodia was 784.7 ± 30.1 Mg C/ha5,
+which is within the range (355-1,385 Mg
+C/ha) reported in the mangrove literature.
+                                                      Source: (GMW, 2024).
+
+4 Million metric tons of carbon dioxide equivalent.   agriculture, bioenergy, or demand-side measures
+5 Megagrams of carbon per hectare.                    (e.g., food waste).
+6 Forests and other ecosystems (e.g., grasslands,
+
+peatlands).   It   excludes   values   related   to
+
+                                                                                                       9
+                                                   MtCO2e/year. Under this scenario9, the
+Cambodia’s Forestry and                            FOLU sector is expected to provide the
+other Land Use NDC Scenario                        major share, when compared to other
+Cambodia’s updated NDC (2020) has set              sectors, of 59.1% emission reduction by
+an ambitious target for the Forestry7 and          2030.
+Land Use (FOLU) sector to halve the                Figure 5. BAU GHG emissions in 2030 -
+deforestation rate by 2030, in line with           including the FOLU sector.
+Cambodia’s REDD+8 strategy. The updated
+NDC also pays particular attention to
+gender and vulnerable groups, ensuring that
+adaptation and mitigation actions contribute
+to a more inclusive society (KoC, 2020).
+
+According to the Business-as-Usual (BAU)
+emission scenario for the country, overall
+emissions in 2030 without the FOLU sector
+are expected to rise by up to 79
+MtCO2e/year, while overall GHG emissions
+with the FOLU sector are expected to
+increase to 155 MtCO2e/year. The FOLU
+sector will generate the highest overall
+BAU emissions (49.2%) in 2030, followed
+by the energy sector (22.2%), the                  Source: (KoC, 2020).
+agricultural sector (17.5%), Industry (9.0%),
+and waste sector (2.1%) (See Figure 5)             For achieving this target, the government is
+(KoC, 2020).                                       committed to improve the management and
+Responding to this, Cambodia’s updated             monitoring of forest resources and forest
+NDC has set a target of reducing 50% of            land use; strengthen the implementation of
+historical emissions from the forest               sustainable forest management; and reduce
+sector by 2030. This represents an                 deforestation, build capacity, and engage
+average annual reduction of 21.54                  stakeholders10 (KoC, 2020).
+
+
+
+
+7 Cambodia’s mangroves are considered forest.      2030; Scenario 2: Reducing 50% of historical
+8 Reducing Emissions from Deforestation and        emission by 2030; and Scenario 3: INDC
+forest Degradation, conservation of forest         emission reduction. Scenario 2 is presented in
+carbon stocks, sustainable management of           the NDC as part of the mitigation targets
+forests, and enhancement of forest carbon          considering that this approach will have a better
+stocks.                                            resilience to failure in mitigation activities.
+9 There is only one NDC scenario for all sectors   10 Based on Ministerial submissions and REDD+
+
+except FOLU. The FOLU sector has three NDC         Technical Secretariat. The lead ministry is the
+scenarios - Scenario 1: 60% forest cover by        REDD+ Technical Secretariat.
+
+                                                                                                 10
+                                                                              © Landesa
+
+
+
+
+Blue Carbon in Koh Kresna Lok
+CFi
+Koh Kresna Lok CFi is situated in Kampot        Figure 6. Koh Kresna Lok CFi map.
+Province, in the south coast of Cambodia
+along the Gulf of Thailand. The CFi covers a
+total area of 593 ha, including approximately
+89 ha of mangrove forest and ca. 92 ha
+of seagrass in shallow and deep water
+(See Figure 6). The area is characterized by
+an average elevation of 2.26 m above sea
+level with mangrove forests along the coast
+(FAO, 2024). The area is also characterized
+by a gleysol soil type (wetland soils)
+(FAO, 2024), with a tropical climate with a
+mean annual temperature of 27.6°C and
+mean annual precipitation of 1,840.34
+mm (FAO, 2024).                                 Source: FiA.
+
+                                                                                          11
+According to GMW11, in 2020, the mean                 8. Forest Extent & Status: ca. 89 ha of
+aboveground biomass density of                            Low to Moderate13 degraded mangrove
+mangroves within the CFi was                              forest14.
+approximately 74 tons per hectare, which              9. Land Use Threat: The following areas
+accounts for about 70% of Cambodia's                      of mangrove forest within the CFi are
+average mangrove aboveground biomass                      threatened by:
+density of 105.59 tons per hectare. The                   a. Land use change – ca. 21 ha of
+mean maximum canopy height of                                  mangrove forest – Potential use of
+mangroves within the CFi in 2020 was                           fire NO
+around 4.6 meters, representing                           b. Land degradation – ca. 68 ha of
+approximately 55% of Cambodia's average                        mangrove forest due to pollution and
+mangrove maximum canopy height in the                          illegal activities, especially at the
+same year, which was 8.48 meters.                              borders of the CFi.
+                                                      10. Assumptions: To assess the potential
+Blue Carbon Balance                                       impact of the project, the following
+Assessment                                                assumptions have been considered,
+Following the EX-ACT data considerations,                 building on the activities and
+the following settings have been used for                 approaches proposed by Landesa and
+the blue carbon balance assessment:                       its local partners for collaborative work
+                                                          in the CFi:
+1. Climate: Tropical                                      a. The project, through mapping,
+2. Moisture: Moist                                             demarcation, community
+3. Soil Type: Wetland soils                                    empowerment, and capacity
+4. Total Duration of Accounting: 20                            development support, leads to
+   years12                                                     successfully protect and avoid
+5. Implementation Phase: 4 years (2023-                        mangrove forest land conversion
+   2026 – Project Implementation Period)                       and degradation within the CFi.
+6. Capitalization Phase: 16 years (16                     b. Strengthening CFi tenure and FiA’s
+   years have been set for a total duration                    implementation of the Plan for the
+   of accounting of 20 years, which is the                     Sustainable Management of
+   period for achieving a new equilibrium                      Seagrass Area (2024-2028) leads to
+   after any land intervention)                                avoid seagrass destruction.
+7. Forest Type: Mangrove Forest                           c. The project, through secured CFi
+                                                               tenure, leads to incentivize
+
+
+11 Data based on the global extent of mangroves       period for reaching a new equilibrium after an
+for select years from 1996 to 2016 (Bunting et        intervention).
+al. 2018) combined with the canopy height and         13 Forest degradation levels: None to very low
+
+allometric relationships of Simard et al.             (0% to 10% biomass lost); Low (around 20% of
+12 The total duration of a project is typically       biomass lost); Moderate (around 40% of
+assumed to be equal to 20 years following the         biomass lost); and Large to extreme (more than
+International Panel for Climate Change                60% of biomass lost).
+recommendations (IPCC, 2006). These 20 years          14 Degradation level based on comparative
+
+are the sum of two phases, the implementation         status of biomass density and canopy height
+phase of the project (i.e., the active phase of the   against Cambodia’s average.
+project) and a capitalization phase (i.e., a
+
+                                                                                                  12
+        mangrove forest plantation of 22 ha          emissions from mangrove reforestation
+        assigned for restoration within the          (1,636 tCO2e) (See Figure 7).
+        CFi15.
+                                                     Figure 7. Net fluxes, in tCO2e.
+Blue Carbon Balance Results
+If CFi tenure is strengthened and its
+members, together with the government,
+are collaboratively successful in avoiding
+mangrove forest land and seagrass
+conversion and degradation, as well as
+conducting mangrove reforestation, the
+total net mitigation potential estimated is
+66,785 tCO2e16 (considering a total duration
+of accounting of 20 years). This represents          Considering Cambodia’s NDC target for the
+an average annual mitigation potential of            FOLU sector by 2030, the mitigation
+3,339 tCO2e or 18.7 tCO2e per hectare.               potential from strengthening Koh Kresna
+The total mitigation potential (balance) is          Lok CFi’s tenure and resource co-
+the result of avoided emissions from land            management can contribute 0.016% of the
+and seagrass conversion and degradation              aimed average annual reduction (21.54 Mt
+(65,148 tCO2e), as well as sequestered               CO2e/year) from the FOLU sector.
+
+
+
+
+15 Survival rate reported with current restoration   16 Metric tons of carbon dioxide equivalent.
+
+efforts ~40%.
+
+                                                                                                    13
+                                                                           © Landesa
+
+
+
+
+Blue Carbon in Prek Kampong
+Smach MFMA
+Prek Kampong Smach MFMA is situated in         According to GMW, in 2020, the mean
+Prey Nop district in Preah Sihanouk            aboveground biomass density of
+Province, coast of Cambodia. The MFMA          mangroves within MFMA was
+covers a total area of 10,923 ha, including    approximately 99 tons per hectare, which
+ca. 2,876 ha of mangrove forests and 2         accounts for about 94% of Cambodia's
+ha of seagrass along the Veal Rinh Bay         average mangrove aboveground biomass
+(See Figure 8). The area is characterized by   density of 105.59 tons per hectare. The
+an average elevation of 1.55 m above sea       mean maximum canopy height of
+level (FAO, 2024). The area is also            mangroves within MFMA in 2020 was
+characterized by a gleysol soil type           around 7.8 meters, representing
+(wetland soils) (FAO, 2024) and a tropical     approximately 92% of Cambodia's average
+climate with a mean annual temperature of      mangrove maximum canopy height in the
+25.5°C and mean annual precipitation of        same year, which was 8.48 meters.
+2,611.3 mm (FAO, 2024).
+
+                                                                                       14
+Figure 8. Prek Kampong Smach MFMA map.                4. Implementation Phase: 4 years (2023-
+                                                         2026 – Project Implementation Period)
+                                                      5. Capitalization Phase: 16 years (16
+                                                         years have been set for a total duration
+                                                         of accounting of 20 years, which is the
+                                                         period for achieving a new equilibrium
+                                                         after any land intervention).
+                                                      6. Forest Type: Mangrove Forest
+                                                      7. Forest Extent & Status: ca. 2,876 ha of
+                                                         Very Low18 degraded mangrove
+                                                         forest19.
+                                                      8. Land Use Threat: The following
+                                                         estimated percentages of mangrove
+                                                         forest were identified as threatened
+                                                         without the establishment of the MFMA:
+                                                         a. Land degradation – ca. 38% of
+                                                              mangrove forest now assigned as
+                                                              core and buffer zones in the MFMA .
+                                                         b. Land use change and degradation –
+                                                              ca. 29% of mangrove forest
+                                                              threatened by aquaculture activities
+                                                              (mostly crab farming).
+                                                      9. Assumptions: To assess the potential
+Source: MAFF.                                            impact of the project, the following
+                                                         assumptions have been considered,
+Blue Carbon Balance                                      building on the activities and
+Assessment                                               approaches proposed by Landesa and
+Following the EX-ACT data considerations,                its local partners for collaborative work
+the following settings have been used for                in MFMA:
+the blue carbon balance assessment:                      a. The project, through mapping,
+                                                              demarcation, community
+1. Climate: Tropical                                          empowerment, and capacity
+2. Moisture: Moist                                            development support, leads to
+3. Soil Type: Wetland soils                                   successfully protect and avoid
+   Total Duration of Accounting: 20                           mangrove forest land conversion
+   years17                                                    and degradation within MFMA.
+
+17 The total duration of a project is typically       18 Forest degradation levels: None to very low
+
+assumed to be equal to 20 years following the         (0% to 10% biomass lost); Low (around 20% of
+International Panel for Climate Change                biomass lost); Moderate (around 40% of
+recommendations (IPCC, 2006). These 20 years          biomass lost); and Large to extreme (more than
+are the sum of two phases, the implementation         60% of biomass lost).
+phase of the project (i.e., the active phase of the   19 Degradation level based on comparative
+
+project) and a capitalization phase (i.e., a          status of biomass density and canopy height
+period for reaching a new equilibrium after an        against Cambodia’s average.
+intervention).
+
+                                                                                                   15
+    b. Strengthening CFi tenure and MFMA             emissions from land conversion and
+       resource co-management lead to                degradation (859,160 tCO2e), as well as
+       avoid seagrass destruction.                   sequestered emissions from mangrove
+    c. The project, through secured CFi              reforestation in suitable areas (4,183
+       tenure, leads to incentivize                  tCO2e) (See Figure 9).
+       mangrove forest plantation over
+                                                     Figure 9. Net fluxes, in tCO2e.
+       ca. 7.5 ha per year, suitable for
+       mangrove restoration20 during the
+       duration of the project21.
+
+Blue Carbon Balance Results
+If CFi tenure in MFMA is strengthened and
+its members, together with the government,
+are collaboratively successful in avoiding
+mangrove forest land and seagrass
+conversion and degradation, as well as
+                                                     Considering Cambodia’s NDC target for the
+conducting mangrove reforestation, the
+                                                     FOLU sector by 2030, the mitigation
+total net mitigation potential estimated is
+                                                     potential from strengthening CFi tenure and
+863,344 tCO2e22, considering a total
+                                                     resource co-management in MFMA can
+duration of accounting of 20 years. This
+                                                     contribute 0.20% of the aimed average
+represents an average annual mitigation
+                                                     annual reduction (21.54 Mt CO2e/year) from
+potential of 43,167 tCO2e or 10.8 tCO2e
+                                                     the FOLU sector.
+per hectare. The total mitigation potential
+(balance) is the result of avoided
+
+
+
+
+20 Survival rate reported with current restoration   include other project-based restoration efforts
+efforts ~80%.                                        conducted by the government and/or other
+21 Mangrove restoration efforts only reflect CFis’   organizations.
+plans for mangrove plantation. This does not         22 Metric tons of carbon dioxide equivalent.
+
+
+
+                                                                                                       16
+Conclusions
+Along the coastlines of Southeast Asia, where coastal communities have been empowered
+and given legal rights and authority to manage mangrove forests, this approach has proven
+to be effective in improving the use of mangrove goods and services (Friess, Thompson, &
+et al., 2016) (Arifanti, Sidik, & et al., 2022). Furthermore, collaborative mangrove
+management has increased the efficiency of mangrove governance by reducing the costs
+of managing public goods and by increasing the benefits shared between local resource
+users. However, evidence shows that granting rural coastal communities’ control over
+resources does not necessarily ensure effective management, especially when there are
+external threats imposed by powerful stakeholders or that require legal enforcement
+(Friess, Thompson, & et al., 2016).
+
+In Koh Kresna Lok and MFMA CFis, community members have shifted from cutting down
+mangrove trees to planting and protecting them according to their management plans.
+Unfortunately, non-CFi members and new development projects threaten mangrove forests
+and seagrass. External threats take advantage of unclear demarcation of boundaries and
+zones, lack of coordination, and limited control and protection for resource extraction and
+land use change. While CFis possess the rights and capabilities to manage resources in
+alignment with CFi agreements and plans, there remains a critical necessity to bolster CFi
+tenure security and resource co-management. This can be achieved through collaboration
+between CFis and the government. Such collaboration is essential for CFis to not only
+sustain their livelihoods but also to effectively conserve mangrove forests and seagrass
+habitats.
+
+Besides increasing the efficiency of mangrove and seagrass governance, strengthening
+tenure and resource co-management in CFis represents an opportunity for emissions
+mitigation potential, especially taking into account blue carbon and Cambodia’s NDC.
+Considering the average annual reduction target of 21.54 MtCO2e/year for the FOLU
+sector, mangrove reforestation and avoiding mangrove forest and seagrass conversion
+under strong CFi tenure can contribute to this target. For instance, it is estimated that
+strengthening tenure in Koh Kresna Lok and MFMA CFis (8 out of 41 coastal CFis in total in
+Cambodia by 2024) can contribute ca. 0.22% of the FOLU sector target annually. Effective
+conservation and restoration efforts, facilitated by robust CFi tenure systems and co-
+management arrangements across the 41 coastal Community Fisheries can serve as a
+model for complementing mitigation strategies listed in the NDC. Overall, it is
+recommended to consider the contribution of the fishery sector in Cambodia (mangrove,
+seagrass, flooded forests, and fishery conservation areas), particularly in the context of the
+next round of Nationally Determined Contributions in 2025 23. This approach will support
+Cambodia’s ambitious mitigation targets for the FOLU sector.
+
+
+
+23 Refer to ‘Blue Carbon and Nationally Determined Contributions – Guidelines on Enhanced Action
+
+(2023)’ for a suggested guide on how to include blue carbon in the NDC considering the 2025 NDC
+update cycle and beyond.
+
+                                                                                                   17
+References
+ADB. (2022). Cambodia: Sustainable Coastal and Marine Fisheries Project. -: Asian
+       Development Bank.
+
+ArcGIS. (2021, April 3). Mapping Mangroves in Cambodia. Retrieved from Evaluating mangrove
+      forest land cover changes in Kampong Som Bay, Cambodia:
+      https://storymaps.arcgis.com/stories/7949763f7c804cc88100d4237badd777
+
+Arifanti, V., Sidik, F., & et al. (2022). Challenges and Strategies for Sustaianble Mangrove
+         Management in Indonesia. -: Forests.
+
+Bijeesh, K., & Ngo, X. (2019). Mangrove forests of Cambodia: Recent changes and future
+       threats. -: Ocean & Coastal Management (Volume 181).
+
+FAO. (2017). Community Fisheries Organizations of Cambodia. Food and Agriculture
+       Organization of the United Nations.
+
+FAO. (2024). EARTH MAP. Retrieved from Cambodia: https://earthmap.org/
+
+FAO. (2024). Food and Agriculture Organization of the United Nations. Retrieved from
+       Economic and Policy Analysis of Climate Change - The EX-Ante Carbon-balance Tool
+       (EX-ACT): https://www.fao.org/in-action/epic/ex-act-tool/suite-of-tools/ex-act/en/
+
+FAO. (2024). GAEZ Data Portal. Retrieved from Harmonized World Soils Database:
+       https://gaez.fao.org/pages/hwsd
+
+Friess, D., Thompson, B., & et al. (2016). Policy challenges and approaches for the
+        conservation of mangrove forests in Shoutheast Asia. -: Conservation Biology, 933-949.
+
+GMW. (2024). Global Mangrove Watch. Retrieved from Cambodia:
+      https://www.globalmangrovewatch.org/country/KHM
+
+KoC. (2020). Cambodia's Updated Nationally Determined Contribution. Kingdom of Cambodia.
+
+Landesa. (2023). Assessment for Pilot Site Selection and Project Recommendations.
+
+Mcleod, E., & et al. (2011). A blueprint for blue carbon: toward an improved understanding of the
+      role of vegetated coastal habitats in sequestering CO2. Front. Ecol. Environ.
+
+Sharma, S., & et al. (2020). The impacts of degradation, deforestation and restoration on
+      mangrove ecosystem carbon stocks across Cambodia. Science of the Total
+      Environment, 706.
+
+TNC. (2024). The Nature Conservancy. Retrieved from Blue Carbon: https://www.nature.org/
+
+
+
+
+                                                                                               18
+Annex 1
+Table 1. Carbon stocks in measured mangrove ecosystem components in Cambodia (2020).
+
+               Land use      Carbon stocks in various ecosystem compartments (Mg C ha -1)
+  Region      land cover                    Downed                                      Total
+                 type          Trees                       Root           Soil
+                                             wood                                     ecosystem
+ Northern
+              Mean + SE      51.3 ± 6.9    13.0 ± 2.3   35.4 ± 3.7    840.1 ± 31.9   957.2 ± 32.8
+ Cambodia
+
+ Central
+              Mean + SE      44.3 ± 10.5    7.0 ± 1.7   22.3 ± 5.5    481.6 ± 30.9   628.9 ± 33.1
+ Cambodia
+
+ Southern
+              Mean + SE      20.5 ± 5.8    12.1 ± 6.0   16.0 ± 4.3    302.9 ± 17.1   386.2 ± 19.1
+ Cambodia
+
+              Pristine +
+                             65.6 ± 9.3    14.4 ± 2.4   40.6 ± 17.7   688.5 ± 49.9   809.2 ± 52.8
+              SE
+              Degraded +
+ Cambodia                    61.9 ± 9.3    20.2 ± 5.3   42.1 ± 19.0   497.4 ± 81.1   621.7 ± 89.3
+              SE
+              Deforested
+                                 0               0          0         326.7 ± 45.3   326.7 ± 45.3
+              + SE
+ Source: Extracted from Sharma & et al. (2020)
+
+
+
+
+                                                                                               19
+MEMBER OF
+
+THE GLOBAL MANGROVE ALLIANCE
+
+                               20
+

@@ -1,0 +1,215 @@
+                                                                                                Second Forest Reference Level             Cambodia, 2021
+
+
+
+6 FRL RESULT
+The Second FRL of Cambodia is calculated as the average of annual emissions during the reference period:
+60,257,501 t CO2eq/year ±11.07%.
+
+The combination of AD and EF allow estimating annual emissions summarized in Table 13 and Figure 10
+Table 13. Forest Reference Emission Level by option in Ton CO2eq year
+                                                            YEAR          Emissions by               Uncertainty
+                                                                          Deforestation                 (%)
+                                                                            (t CO2e)
+                                                            2011           71,840,311                  9.40%
+                                                            2012           71,840,311                  9.40%
+                                                            2013           71,840,311                  9.40%
+                                                            2014           71,840,311                  9.40%
+                                                            2015           56,818,352                  12.14%
+                                                            2016           56,818,352                  12.14%
+                                                            2017           40,531,030                  15.51%
+                                                            2018           40,531,030                  15.51%
+                                                            FREL           60,257,501                  11.07%
+
+
+
+                                                                    Second FRL - Cambodia
+                             90
+
+                             80
+
+
+
+
+  CO2 EMISSIONS (Mt CO2eq)
+                             70
+
+                             60
+
+                             50
+
+                             40
+
+                             30
+
+                             20
+
+                             10
+
+                              0
+                                  2011   2012   2013    2014    2015    2016      2017        2018    2019     2020    2021    2022    2023     2024
+
+                                                                                          Year
+                                           Emissions by Deforestation                                        Emissions Uncertainty (interval)
+                                           FRL                                                               FRL Uncertainty (interval)
+
+                                          Figure 10. Comparison of historical emissions and FRL by option in Ton CO2eq year
+
+
+
+
+                                                                               32 | P a g e
+                                                                               Second Forest Reference Level            Cambodia, 2021
+
+
+
+
+Table 14. Second FRL results and uncertainty.
+
+
+            PERIOD 2010-2014                    AD         Û AD          EF           Û EF    EMISSIONS        Û combined    Contrib.
+                                             ha year-1      %         CO2e ha -1       %      CO2e year -1         %        Variance %
+ Deforestation Evergreen forest               102,253     11.3%         314.30        5.0%     32,138,212         12.4%          30.75
+
+ Deforestation Semievergreen forest             43,971    20.1%              341.70   19.0%    15,024,929         27.7%          33.49
+
+ Deforestation Deciduous forest                142,493    11.5%              146.55   10.0%    20,882,676         15.2%          19.61
+
+ Deforestation Other forest                     25,056    31.9%              151.44   25.0%     3,794,494         40.5%           4.58
+
+ TOTAL EMISSIONS                               313,773        7.4%                             71,840,311         95.8%          88.43
+
+ * Enhancement of Forest Carbon Stock            2,313    94.4%                                     Total Uncertainty           9.40%
+
+
+            PERIOD 2014-16                     AD         Û AD           EF            Û EF   EMISSIONS        Û combined    Contrib.
+                                            ha year-1      %          CO2e ha -1        %     CO2e year -1         %        Variance %
+ Deforestation Evergreen forest               70,249      15.9%         314.30         5.0%    22,079,389         16.6%          41.86
+ Deforestation Semievergreen forest            40,547     24.3%              341.70   19.0%    13,855,060         30.9%          56.64
+ Deforestation Deciduous forest              124,831      17.6%              146.55   10.0%    18,294,298         20.3%          42.61
+ Deforestation Other forest                    17,100     48.8%              151.44   25.0%     2,589,605         54.8%           6.25
+ TOTAL EMISSIONS                             252,727      11.0%                                56,818,352                       147.35
+ *Enhancement of Forest Carbon Stock            2,339    165.0%                                     Total Uncertainty          12.14%
+
+
+            PERIOD 2016-2018                    AD         Û AD          EF           Û EF    EMISSIONS        Û combined    Contrib.
+                                             ha year-1      %         CO2e ha -1       %      CO2e year -1         %        Variance %
+ Deforestation Evergreen forest                45,840     26.6%         314.30        5.0%     14,407,732         27.1%          92.77
+
+ Deforestation Semievergreen forest             21,229    37.7%              341.70   19.0%     7,254,041         42.2%          57.06
+
+ Deforestation Deciduous forest                101,333    19.9%              146.55   10.0%    14,850,604         22.3%          66.47
+
+ Deforestation Other forest                     26,536    42.8%              151.44   25.0%     4,018,652         49.6%          24.18
+
+ TOTAL EMISSIONS                               194,939    14.0%                                40,531,030                      240.47
+
+ *Enhancement of Forest Carbon Stock             2,313        94%                                   Total Uncertainty          15.51%
+* This activity is excluded in the modified FRL submission.
+
+
+Results demonstrate that deforestation has declined during 2014-2018 in Cambodia since a peak in
+deforestation was estimated during 2010-2014. The results are based on the enhancement of both the
+accuracy and improvement of the national data through improved methods and new data compared with
+first FREL, for AD and EF estimates. The decline in deforestation during 2014-2018 could relate to the
+development and implementation of policies and strategies undertaken by Cambodia as described in the
+NRS.
+
+The low increment of the uncertainty from the period 2010-2014 to the periods 2014-2016 and 2016-
+2018 is related to the changes in deforestation estimates. As explained above, in the sampling design of
+the reference data section, while in period 2010-2014 the rate was 1 plot per 2,381 ha deforested, in the
+later periods the rate was 1 plot per 601 ha (2014-2016) and 644 ha (2016-2018) deforested, respectively.
+
+
+
+                                                              33 | P a g e
+                                                               Second Forest Reference Level   Cambodia, 2021
+
+
+
+Thus, the probability to find an error and, therefore, the uncertainty was lower in the period 2010-2014.
+In future submissions, Cambodia plans to improve uncertainty estimates.
+
+
+7 SUMMARY RESULTS
+ MAIN FEATURES OF THE FRL
+ Proposed FRL                       60,257,501 tCO2eq/year
+ Period                             2011 – 2018
+ Uncertainty (%)                    11.07 %
+ Type and duration of FRL           FRL based on historical average emissions from 2011 to 2018
+
+ Adjustment for national            No
+ circumstances
+ Scope                              National FRL for the entire national territory
+ Activities included                Deforestation
+
+ Pools included                     Above-ground biomass (AGB) and below-ground biomass (BGB).
+                                    Litter, deadwood, and soil organic carbon are excluded due to the
+                                    lack of data.
+ Gases included                     CO2
+ Activity Data                      Stratify Area Estimator method is applied.
+
+ Emission Factors                   Estimated by several existing forest inventories in the country. EF by
+                                    forest types were:
+                                        • Evergreen forest: 314.30
+                                        • Semi-evergreen forest: 341.70
+                                        • Deciduous forest: 146.55
+                                        • Other forests: 151.43
+
+
+
+
+                                                34 | P a g e
+                                                              Second Forest Reference Level   Cambodia, 2021
+
+
+
+8 AREAS OF IMPROVEMENT
+This National FRL has included several improvements compared with the National FRL submitted in 2017:
+
+   •   The activity data method has been modified to include in the report the best existing information
+       in the country and to provide the information required to timely report uncertainty. The first FRL
+       was constructed based on the pixel count method which provided a single area estimate for each
+       land cover class without an estimate of confidence interval. In the construction of the second FRL,
+       the SAE approach was used to estimate the area of each class, providing information on
+       confidence intervals. The SAE approach helped to estimate the global accuracy of the second FRL
+       that was not possible to do during the first submission.
+
+   •   EF´s have been refined and analyzed with greater rigor to avoid, as far as possible, the over or
+       underestimation of emissions.
+
+           o   Calculation and protocols have been updated, and new data has been integrated.
+
+           o   Biomass models for flooded forest and upland forest (multi-species models for deciduous
+               forest) were developed.
+
+           o   Two technical reports on developing emission and removal factors for flooded forest in
+               the Tonle Sap region and upland forest were created.
+
+   •   Uncertainty analysis, including the uncertainty propagation and the description of sources of
+       systematic error, has been included.
+
+However, some areas for further technical improvement identified in the FRL Technical Assessment
+Report from 2017 has not been addressed yet:
+
+   •   The country has not implemented the NFI to improve the national EFs.
+
+   •   New data, methods and protocols need to be implemented and developed to report excluded
+       REDD+ activities.
+
+   •   The country needs to collect data on litter, deadwood, and soil organic carbon pools to be
+       included in the next FRL.
+
+   •   Non-CO2 gases have not been included in the Second FRL. Currently, Cambodia is working on the
+       Fire Alert System which will analyze the current and historic alerts of wildfires. This will allow
+       Cambodia to include Non-CO2 gases in the next FRL.
+
+As priority considerations in the next FRL, the Government of Cambodia has plans to add two more REDD+
+activities - forest degradation and enhancement (conversion from non-forest to forest) and has plans to
+improve the estimates of EFs.
+
+
+
+
+                                               35 | P a g e
+

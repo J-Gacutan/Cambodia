@@ -1,0 +1,201 @@
+5. Cambodia’s Safeguard Information System (SIS)
+5.1 Scope and objectives of the SIS
+
+The development of a SIS is one of the three safeguard-related requirements316 outlined by the
+UNFCCC and is linked to the delivery of RBPs317 from REDD+ PaMs.
+
+From a UNFCCC perspective, the objective of an SIS is to provide accessible information to all relevant
+stakeholders. This demonstrates that the seven Cancun safeguards are being addressed and respected
+throughout REDD+ implementation.
+
+The UNFCCC requires countries to submit the most recent SoI on how all the Cancun safeguards are
+being addressed and respected.318 Cambodia intends to use the information compiled and managed
+by the SIS as the basis for preparing its future summaries for the UNFCCC. Additionally, noting that
+Cambodia seeks access to GCF RBPs, this information will also be used for reporting to the GCF.
+
+An initial design and website for the SIS were developed in 2019.319 However, the system was not
+operational or not used to gather regular information on REDD+ implementation from government
+agencies and partners. In 2025, updates are being made to address these issues. The Cambodia SIS
+website is accessible at: https://cambodia-redd-safeguards.org/
+
+The SIS is structured around the Cancun safeguards and sub-elements, based on Cambodia’s national
+interpretation outlined in Section 3. Safeguard reporting will be conducted using the indicators listed
+in Annex 1, which must be regularly completed by government agencies and partners implementing
+REDD+ activities. To facilitate this process, the SIS platform offers detailed guidance for each indicator,
+including suggested means of verification (MoVs) and monitoring and reporting arrangements.
+Importantly, the UNFCCC recognizes a country’s NFMS320 as a relevant information source for the SIS
+and encourages synergies between the two systems. Accordingly, Cambodia will consider using its
+NFMS to provide quantitative data for the SIS, particularly for safeguards E, F, and G.
+
+5.2 Institutional arrangements and functions on the SIS
+
+The institutional arrangements for the SIS in Cambodia are based on the structure of the REDD+
+programme (see section 2.4). The Safeguard Unit/RTS will host and operationalize the SIS, with
+implementers of REDD+ interventions reporting information directly to the RTS at the national level.
+
+The core functions of the SIS in Cambodia are described below.
+
+1. Collection of information. This function refers to the process of collecting information/raw data
+   on the ground and is linked to the monitoring and reporting responsibilities under the
+   implementation of REDD+ PaMs. It was determined that the collection of information is to be
+   carried out by the REDD+ implementers as a component of their monitoring and reporting
+   responsibilities under the implementation of REDD+ PaMs.
+
+
+
+316 The other two being: 1) ensuring consistency of the REDD+ PAMs with the Cancun safeguards throughout the implementation of REDD+,
+
+and 2) the provision of a summary of information demonstrating how the safeguards have been addressed and respected to the UNFCCC.
+317 UNFCC Decision 2/CP. 17, paragraph 64
+318 UNFCC Decision 12/CP.17, paragraph 3 and Decision 9/CP.19, paragraph 4
+319 Cambodia’s ﬁrst SoI, 2019. hSps://redd.unfccc.int/media/6._cambodia_1st_summary_of_informaCon_on_safeguards-ﬁnal-oct-2019.pdf
+320 UNFCC Decision 11/CP.19 paragraph 5
+
+
+
+                                                                                                                                  70
+     To be able to collect the necessary information for purposes of the SIS, REDD+ implementers will
+     be required to log-in to the SIS database and report on each of the REDD+ safeguard indicators.321
+     Information will be collected and reported every 12 months, allowing the NRS to analyse it and
+     prepare a national annual report.
+
+     REDD+ implementers will collect information directly from their existing reports or activities. The
+     database is organised per safeguard and sub-element (according to Cambodia’s national
+     interpretation outlined in section 3), with specific reporting indicators. Implementers will be
+     required to explain results (qualitative reporting), provide statistics (quantitative), and upload
+     means of verification.
+
+2. Aggregation and repository of information. This function refers to the process of aggregating the
+   information from all PaMs at the national level through the SIS central database, with the purpose
+   of being able to report on the application of the safeguards at the national level. The SIS database
+   will provide options to compile information per implementer, per safeguard, per PaMs, which will
+   facilitate the processing of information for the NRS.
+
+     The Safeguard Unit/RTS will be responsible for the aggregation of the information. This will involve
+     a process of verification of data/quality assurance that has been collected and requesting any
+     missing information from implementers.
+
+3. Analysis of information. The function of analysis aims to offer a qualitative and quantitative
+   assessment of the information in order to determine to what extent the safeguards are being
+   addressed and respected at the national level. The Safeguard Unit/RTS will analyse all information
+   collected through the SIS database. The updated IT system will provide functionalities to process
+   and organise information in various forms and structures.
+
+     Then, this function will consist in generating yearly reports on safeguard implementation. This
+     yearly compiled data will then form the basis for the preparation of future SOIs, and/or reports to
+     specific donors.
+
+4. Dissemination of information. This function refers to the process of disseminating the
+   information through the SIS. Although UNFCCC guidance is not detailed in relation to this function,
+   it requested that the SIS should: "provide transparent and consistent information that is accessible
+   by all relevant stakeholders." For Cambodia, this means that there is an expectation that SIS
+   information will be disseminated both internally (national level and sub-national) and externally
+   (international reporting) through appropriate means (e.g., website, etc.).
+
+     At the national level, once the RTF/RTS endorses the final report, it will be published as a final
+     version on the SIS website. Information and updates on the SIS website will be done frequently,
+     and a national report will be published every year. The report will also be sent to the National
+     Council for Sustainable Development (NCSD) to trigger the reporting to the UNFCCC for the
+     preparation of the summary of information.
+
+Cambodia has put in place appropriate institutional arrangements linked to each of these functions.
+Once the updated SIS is operational, the RTF/RTS, government agencies, and partners will be trained
+to access and use the database, to ensure relevant information is collected annually. Further
+information on the SIS will be made available on the SIS website.
+
+
+
+321Cambodia SIS website: hSps://cambodia-redd-safeguards.org
+
+
+
+                                                                                                      71
+Diagram 1. Cambodia’s SIS information flow
+
+
+
+
+                                             72
+6. Conclusion
+This Second Summary of Information has presented Cambodia's progress in addressing and respecting
+the Cancun Safeguards in the implementation of REDD+ interventions from 2018 to 2022. During this
+period, the government has demonstrated a commitment to integrating safeguards into its REDD+
+policies, measures, and projects, while identifying areas that require continued attention and
+improvement.
+
+One of the key developments has been the strengthening of Cambodia’s policy and legal framework
+for REDD+. The adoption of the National REDD+ Strategy, its accompanying Action and Investment
+Plan, along with improvements to other REDD+ Warsaw Framework components and innovative tools
+such as the Guidelines on REDD+ Greenhouse Gas Mechanisms, has laid a solid foundation for
+integrating safeguard requirements into the national climate policy framework. These instruments
+provide both the strategic vision and practical guidance needed to embed safeguards into REDD+
+implementation at all levels.
+
+In parallel, the government has made meaningful progress in recognizing and formalizing community
+rights. The number of Community Protected Areas (CPAs) and Community Forests (CFs) has grown,
+contributing to increased legal recognition of local and Indigenous peoples’ rights to manage forest
+resources. Local communities and Indigenous peoples have been actively engaged in REDD+ planning,
+implementation, and monitoring, reflecting a commitment to participatory governance. Progress in
+recognizing Indigenous Communal Land Titles (ICLTs) and in supporting initiatives that integrate
+traditional practices and knowledge into conservation work further reflects the government’s
+commitment to safeguarding rights while strengthening forest stewardship.
+
+At the same time, Cambodia has also piloted and refined several benefit-sharing mechanisms, tailoring
+approaches to the needs and capacities of different REDD+ sites. These include performance-based
+systems like those in Keo Seima, community-based financing models, and schemes that reinvest
+carbon revenues into locally identified development priorities. Collectively, these approaches are
+helping to ensure fair distribution of REDD+ benefits, contributing not only to climate mitigation but
+also to inclusive and sustainable development.
+
+Progress is also evident in gender equality. Women now comprise nearly half of all members involved
+in Community-Based Natural Resource Management (CBNRM) structures and occupy roughly 30% of
+leadership positions in community forest governance bodies. This growing participation signals a
+positive shift toward more inclusive decision-making and benefit-sharing.
+
+From a conservation perspective, REDD+ has supported the protection of Cambodia’s natural forests
+and biodiversity. Monitoring data from REDD+ project sites show lower rates of deforestation
+compared to areas outside the REDD+ framework, suggesting that these initiatives are contributing to
+improved forest stewardship and ecological integrity.
+
+Despite these achievements, Cambodia continues to face important challenges. Institutional capacity,
+particularly at subnational levels, remains a limiting factor, with insufficient technical expertise and
+financial resources hampering the effective implementation and monitoring of safeguards. The pace
+of formalizing land tenure—especially communal land titles for Indigenous communities—has been
+slow, leaving many communities without the legal security needed to engage in and benefit from
+REDD+ fully. Coordination among ministries and between national and subnational actors also
+requires improvement to ensure that safeguards are consistently applied.
+
+Another important gap during the reported period is the full operationalization of the Safeguards
+
+                                                                                                     73
+Information System (SIS). A functioning SIS is essential for tracking progress, reporting to stakeholders,
+and ensuring transparency in how safeguards are being addressed. In addition, inconsistencies in how
+safeguards are applied across REDD+ projects—particularly in the areas of Free, Prior and Informed
+Consent (FPIC) and grievance mechanisms—underscore the need for more standardized and
+harmonized approaches.
+
+Looking ahead, Cambodia is focused on consolidating and expanding these achievements. Priority
+actions include fully operationalizing the SIS by 2025, enhancing monitoring and reporting, and
+strengthening the national grievance redress mechanism with clearer, standardized procedures across
+all REDD+ initiatives. Accelerating the Indigenous Communal Land Titling process while expanding the
+Community-based Forest Management, will be critical to ensuring tenure security, improving
+livelihood and equitable participation in REDD+.
+
+Improved inter-ministerial coordination, ongoing capacity-building for government staff and local
+stakeholders, and further development of benefit-sharing mechanisms will also be central to the next
+phase of safeguard implementation. At the same time, the government aims to deepen the integration
+of gender considerations across all aspects of REDD+ planning and execution.
+
+Through these efforts, the Royal Government of Cambodia reaffirms its commitment to implementing
+REDD+ in a manner that aligns with the Cancun Safeguards—protecting rights, promoting equity, and
+enhancing environmental integrity. Importantly, Cambodia intends to build on this progress by
+pursuing Results-Based Payments (RBP) from the GCF. By demonstrating that safeguards are not only
+being addressed but also strengthened, the country seeks to translate REDD+ achievements into
+tangible climate finance that will reinforce national climate action, sustain biodiversity, and improve
+the livelihoods of forest-dependent communities.
+
+
+
+
+                                                                                                       74
+

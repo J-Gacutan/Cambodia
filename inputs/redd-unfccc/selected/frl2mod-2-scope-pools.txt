@@ -1,0 +1,50 @@
+                                                              Second Forest Reference Level    Cambodia, 2021
+
+
+
+2 FOREST DEFINITION, SCOPE AND REFERENCE PERIOD
+2.1 Forest Definition
+The forest definition adopted by Cambodia for REDD+ follows the National Forest Programme definition
+for forest and is consistent with the FAO FRA definition but differs in the fact that rubber plantations, oil
+palm plantations and perennial crops are not reported as forests.
+
+To implement the Cambodia REDD+ programme, the forest definition has been re-defined as follows:
+
+Forest under the REDD+ programme refers to a unit of an ecosystem in the form of wetland and dry land
+covered by natural or planted vegetation a height of at least 5 meters on an area of at least 0.5 hectares,
+and canopy crown cover of more than 10%. Areas also included in the REDD+ programme are forest
+regrowth and areas under afforestation or reforestation. Rubber, oil palm plantations and perennial crops
+are excluded from this definition (RGC, 2016).
+
+It is important to clarify that for the Forest Reference Level and for the implementation of REDD+
+activities, the practical interpretation of the Forest Definition of Cambodia targets forest with trees with
+the potential to reach 5 meters height, on an area of at least 0.5 hectares, and canopy crown cover of
+more than 10%.
+
+To complement the forest definition, Annex 2 includes a description of the interpretation of the land use
+classification system.
+
+2.2 Activities, Pools and Gases
+The Cambodia Second FRL includes the REDD+ activities “reduce emission from deforestation” (forest land
+converted to other land types).
+
+Cambodia defines deforestation as forest land converted to other land use categories due to loss of tree
+cover through various anthropogenic activities. Post deforestation carbon stocks are assumed to be zero;
+this assumption is made in absence of reliable estimates of remaining biomass stock in newly deforested
+areas other land uses (or non-forest).
+
+Following the principles of a stepwise approach, Cambodia has a plan to include an estimate of carbon-
+stock in the areas under post-deforestation in the next FRL and GHG inventories. Cambodia has already
+started discussions with stakeholders on possible mechanisms to address the carbon stock in deforested
+areas, and there is a plan to improve the AD for non-forest, including agriculture land and other land use.
+
+The four other the REDD+ activities, “reduce emission from forest degradation”, “enhancements of forest
+carbon stock”, “forest conservation”, and “sustainable forest management” are excluded from this
+submission. Until now, Cambodia has not developed or applied methods to accurately estimate emissions
+or removal related to the excluded activities.
+
+The original Second FRL submission included a removal estimation form “enhancements of forest carbon
+stock”. However, during the FRL Technical Assessment (TA) Process, the methodology and emission factor
+
+                                                  9|P a g e
+

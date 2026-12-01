@@ -1,0 +1,1503 @@
+
+##### PDF pages 1-2 #####
+   MANGROVE AFFORESTATION AND
+REFORESTATION PROJECT IN CAMBODIA
+
+
+
+
+           Project title   Mangrove Afforestation and Reforestation Project in Cambodia
+
+            Project ID     trendtech
+
+      Crediting period     01-07-2025 to 30-06-2065
+
+ Original date of issue    12.06.2024
+
+   Most recent date of
+                           N/A
+                issue
+
+               Version     1.0
+
+VCS Standard Version 4.7
+
+          Prepared by      Project Team ATR Inc
+CONTENTS
+1          PROJECT DETAILS................................................................................................. 4
+    1.1       Summary Description of the Project ................................................................................ 4
+    1.2       Audit History......................................................................................................................... 5
+    1.3       Sectoral Scope and Project Type .................................................................................... 5
+    1.4       Project Eligibility .................................................................................................................. 5
+    1.5       Project Design ..................................................................................................................... 6
+    1.6       Project Proponent .............................................................................................................. 6
+    1.7       Other Entities Involved in the Project ............................................................................... 7
+    1.8       Ownership............................................................................................................................ 7
+    1.9       Project Start Date ............................................................................................................... 7
+    1.10      Project Crediting Period .................................................................................................... 8
+    1.11      Project Scale and Estimated GHG Emission Reductions or Removals ........................ 8
+    1.12      Description of the Project Activity .................................................................................. 10
+    1.13      Project Location ............................................................................................................... 10
+    1.14      Conditions Prior to Project Initiation ............................................................................... 15
+    1.15      Compliance with Laws, Statutes and Other Regulatory Frameworks ....................... 15
+    1.16      Double Counting and Participation under Other GHG Programs ............................ 16
+    1.17      Double Claiming, Other Forms of Credit, and Scope 3 Emissions.............................. 17
+    1.18      Sustainable Development Contributions ...................................................................... 17
+    1.19      Additional Information Relevant to the Project ........................................................... 19
+
+2          SAFEGUARDS AND STAKEHOLDER ENGAGEMENT .......................................... 19
+    2.1       Stakeholder Engagement and Consultation................................................................ 19
+    2.2       Risks to Stakeholders and the Environment................................................................... 24
+    2.3       Respect for Human Rights and Equity ........................................................................... 25
+    2.4       Ecosystem Health ............................................................................................................. 28
+
+3          APPLICATION OF METHODOLOGY................................................................... 33
+    3.1       Title and Reference of Methodology ............................................................................ 33
+    3.2       Applicability of Methodology ......................................................................................... 34
+    3.3       Project Boundary .............................................................................................................. 39
+    3.4       Baseline Scenario ............................................................................................................. 43
+
+##### PDF pages 4-8 #####
+                                                          VCS Project Description Template, v4.4
+
+
+
+1 PROJECT DETAILS
+1.1   Summary Description of the Project
+
+      Mangrove forests are critical agents for climate mitigation, coastal area protection, ecosystem
+      services and socioeconomic functions. As climate crisis has become an international topic,
+      carbon absorption and storage effects of mangrove forests have been spotlighted because
+      mangrove trees store five times as much organic carbon as terrestrial upland forests. Although
+      the Kingdom of Cambodia is one of the richest countries in mangrove forests, overall loss of
+      mangrove forests is estimated as 42% between 1989 and 2017 in the four coastal provinces of
+      Cambodia (Kampot, Kep, Preah Sihanoukville, and Koh Kong) mainly due to the human activities
+      such as salt farming, charcoal production, and shrimp farming. This result shows that the
+      mangrove loss in Cambodia is enormous. Taking these results into account, the mangrove
+      occupancy within Cambodia is expected to decline unless afforestation and reforestation of
+      mangroves is not implemented.
+
+      Therefore, this grouped project is for mangrove afforestation and reforestation, located in four
+      main coastal areas, Kampot, Kep, Preah Sihanoukville, and Kho Kong, and the inland areas
+      where mangroves grow in Cambodia. This project aims to improve the ecological environment of
+      the Cambodian coastal areas and inlands where mangroves grow, the living environment of local
+      residents through the afforestation and reforestation of mangroves forests covering 3,000ha.
+
+      To prevent the loss of mangrove forest in Cambodian coastal provinces, new mangrove
+      afforestation will be conducted alongside existing mangrove areas in four different coastal
+      regions where new afforestation of mangrove is available. Seedlings for afforestation are planted
+      by collecting propagules from existing parent mangroves and breed them in the nursery to a size
+      favorable for survival. Such method increases the environmental adaptability of seedlings, which
+      has a positive effect on seedling survival and growth rate. Seedlings grown to a size suitable for
+      survival are transplanted to the area and a monitoring team will be operated to manage the area
+      steadily. Also, reforestation will be conducted in degraded mangrove forests. Degraded mangrove
+      areas are identified by GIS surveys or information from local residents. Degraded mangrove areas
+      revealed through the investigation are restored by improving management plans, replanting,
+      patrolling and monitoring, and introducing management regulations.
+
+      For the first instance of this grouped project, 100ha new mangrove afforestation is carried out in
+      the bare lands located in the inter-tidal zones of Kampot and Kep province. At the same time as
+      performing the first instance of project for 100ha afforestation, research is conducted on areas
+      where afforestation and reforestation is possible throughout Cambodia. Based on the
+      investigation results, project will be scaled up to 3,000 ha by carrying out afforestation and
+      reforestation in the area.
+
+      As the first instance of this grouped project, the 100ha afforestation of mangroves in Kampot
+      and Kep will be generating carbon dioxide removal by extracting carbon dioxide from atmosphere
+      and storing the organic carbon to the mangroves. It is planned for a duration of 40 years and the
+
+
+
+                                                                                                      4
+                                                            VCS Project Description Template, v4.4
+
+
+       total 949,248t/Co2e is expected to be removed during the monitoring period, considering the
+       amount of annual average GHG removal (23,731t/Co2e). Additionally, for continued conservation
+       of mangrove forests, the project longevity can be extended up to 100 years. This long-term project
+       can be expected to have the effect of not only storing greenhouse gases due to increased
+       mangrove forest area, but also promoting biodiversity in the community and increasing the
+       income of community members.
+
+       The project is jointly owned by ATR Inc. (referred to hereinafter as ATR) and Trend Tech CO., LTD
+       (referred to hereinafter as TT), who are the main proponents. While the Cambodian government
+       holds the legal ownership of the land, ATR and TT have been granted the authority for
+       afforestation through the land leasing contract and the development of relevant laws and
+       regulations. Additionally, all parties involved have entered into a Cooperation Agreement (CA) to
+       facilitate the execution of this project.
+
+
+1.2    Audit History
+       The section is not applicable since the Project is under development.
+
+
+1.3    Sectoral Scope and Project Type
+       Sectoral scope                  14 (Agriculture, forestry and other land use (AFOLU))
+       AFOLU project category 1        Afforestation, Reforestation and Revegetation (ARR)
+       Project activity type           Grouped project
+
+
+1.4    Project Eligibility
+
+       General eligibility
+
+       The project activities are aligned with the verified VCM Methodology- VM0033, titled
+       "Methodology for Tidal Wetland and Seagrass Restoration (version 2.1.)". Detailed explanations
+       of the project's compliance with this methodology are outlined in Section 3.
+
+       This project focuses on mangrove plantation in tidal wetlands, categorizing it under Afforestation,
+       Reforestation, and Revegetation (ARR) and Wetland Restoration and Conservation (WRC). By
+       planting mangroves in the intertidal zone, the project transcends beyond the mere benefit of
+       afforestation. It plays a significant role in enhancing marine ecosystems and improving water
+       quality, thereby contributing to both terrestrial and aquatic environmental health.
+
+       AFOLU project eligibility
+
+       The project's activities involve the establishment and expansion of mangrove vegetation cover,
+       aimed at enhancing carbon sequestration and reducing greenhouse gas (GHG) emissions. As
+
+
+1 See Appendix 1 of the VCS Standard
+
+
+
+
+                                                                                                        5
+                                                            VCS Project Description Template, v4.4
+
+
+      such, the project aligns with the criteria for the Afforestation, Reforestation, and Revegetation
+      (ARR) category within the Agriculture, Forestry, and Other Land Use (AFOLU) sectors.
+
+      For this specific ARR project, the project area has remained untouched, with no clearing or
+      conversion in the 10 years preceding the project's initiation. Additionally, no other activities, such
+      as land clearance, drainage, or degradation, have been undertaken to generate GHG credits.
+      Comprehensive details and supporting evidence of these assertions are thoroughly documented
+      in Section 2.4.3.
+
+      Transfer project eligibility
+
+      Not applicable. This project is not a transfer project.
+
+
+1.5   Project Design
+      Indicate if the project has been designed as:
+
+      ☐ Single location or installation
+
+      ☐ Multiple locations or project activity instances (but not a grouped project)
+
+      ☒ Grouped project
+
+      Grouped project design
+
+      This project, designated as a grouped initiative, encompasses activities across four coastal zones
+      in Cambodia, the host country. It is structured to incorporate multiple project activity instances,
+      each located within the collective boundary of these coastal regions in Cambodia.
+
+      The first instance of the project involves commencing mangrove afforestation over an area of
+      100 hectares in Kampot and Kep, Cambodia. Subsequently, the project will extend into additional
+      coastal zones, specifically in Preah Sihanouk, and Koh Kong Provinces, hence the entire project’s
+      area is 3,000ha. Following the commencement of afforestation activities in Kampot and Kep,
+      subsequent phases will be rolled out in the other designated coastal areas - Preah Sihanouk, and
+      Koh Kong.
+
+      For each geographical area involved, baseline scenarios and additionality assessments are
+      meticulously conducted using modules and tools tailored to their specific characteristics.
+      Moreover, all regulatory requirements and applicability conditions of the chosen methodology are
+      meticulously applied, taking into account the unique geographical, institutional, and business
+      contexts of each project activity instance.
+
+
+1.6   Project Proponent
+       Organization name       Trend Tech Co., LTD
+
+
+
+
+                                                                                                          6
+                                                          VCS Project Description Template, v4.4
+
+
+       Contact person        Yonghyun Park
+
+       Title                 Vice President
+
+       Address               20, Teheran-ro 25-gil, Gangnam-gu, Seoul, Republic of Korea
+
+       Telephone             +82-70-4070-4000
+
+       Email                 yh.park@trendtechcorp.com
+
+
+
+
+       Organization name     Project Team ATR Inc.
+
+       Contact person        Jaeyoung Chang
+
+       Title                 Chief Executive Officer
+
+       Address               1107, 60, Centum buk-daero, Haeundae-gu, Busan, Republic of Korea
+
+       Telephone             +82-51-742-7616
+
+       Email                 remy_chang@atr-pt.com
+
+
+
+1.7   Other Entities Involved in the Project
+      The other entities are not involved in this project.
+
+
+1.8   Ownership
+      The project ownership is with the Project Team ATR Inc. and Trend Tech CO.,LTD the project
+      proponents. The legal land ownership of the project area is with the Cambodian government.
+      However, the Cambodian government has delegated management authority over land to each
+      Community Fishery, and community land title registration is in progress. Therefore, to
+      accelerate community land title registration and secure land ownership in areas for
+      afforestation and reforestation, project proponents signed a Cooperation Agreement (CA) with
+      FiA, a national government agency that manages community fisheries throughout Cambodia,
+      and also signed Implementation Agreements with the provincial governments of the four
+      regions where the project will be carried out. Land ownership for afforestation was clearly
+      secured through contracts with communities with direct authority over land management, and
+      agreements with the government that could enforce their rights to ownership of the land.
+
+
+1.9   Project Start Date
+
+      Project start date            01-07-2025
+
+
+
+                                                                                                     7
+                                                           VCS Project Description Template, v4.4
+
+
+
+     Justification                   This project initiates the pipeline listing process within three
+                                     years of the project start date.
+
+                                     Validation process will be completed within eight years of the
+                                     project start date.
+
+
+1.10 Project Crediting Period
+
+     Crediting period           The project crediting period is from 01-07-2025 to 30-06-2065, the
+                                length is 40 years, and it can be extended up to 100 years. This
+                                project crediting period meets the requirements of the AFOLU
+                                project in VCS standard, a total project crediting period not to
+                                exceed 100 years.
+
+     Start and end date of      First crediting period: 01-07-2025 – 30-06-2065 (40 years)
+     first or fixed crediting
+     period
+
+
+
+
+1.11 Project Scale and Estimated GHG Emission Reductions or Removals
+     Indicate the estimated annual GHG emission reductions/removals (ERRs) of the project:
+
+     ☒ < 300,000 tCO2e/year (project)
+     ☐ ≥ 300,000 tCO2e/year (large project)
+
+     Complete the table below for the first (if renewable) or fixed crediting period:
+
+
+      Calendar year of crediting period     Estimated GHG emission reductions or removals
+                                            (tCO2e) 1st Instance
+
+      2026                                  1,023
+
+      2027                                  953
+
+      2028                                  1,327
+
+      2029                                  4,416
+
+      2030                                  6,832
+
+      2031                                  16,218
+
+      2032                                  26,003
+
+      2033                                  35,060
+
+
+
+
+                                                                                                        8
+
+##### PDF pages 10-28 #####
+                                                         VCS Project Description Template, v4.4
+
+
+      2062                                    7,083
+
+      2063                                    9,272
+
+      2064                                    7,080
+
+      2065                                    11,582
+
+      Total estimated ERRs during the first   949,248 t CO2e
+      or fixed crediting period
+
+      Total number of years                   40 years
+
+      Average annual ERRs                     23,731t CO2e
+
+
+
+1.12 Description of the Project Activity
+     Project Activity of the first instance (100ha afforestation in Kampot and Kep)
+
+     The afforestation activities are implemented on the coast where nothing was planted. Project
+     area where the new afforestation will take place is adjacent to the area where mangrove forests
+     are dense. Because the good growth of existing mangroves is the best indicator that mangrove
+     forests are good conditions for growth. By planting mangroves in these project areas, carbon
+     storage and fixation are carried out. This project is composed of three stages: 1) preparation, 2)
+     Implementation, 3) patrolling and monitoring. All activities are controlled by project
+     management unit composed of FiA of Cambodia government and local team in Community
+     Fisheries. Local team for implementation of activities is trained by skilled experts.
+
+
+
+
+                                  Figure 1. Process of Planting mangroves
+
+     Preparation Stage
+
+     The first of preparation stage is collection of the propagules from matured mangroves.
+     Propagules collected from matured mangroves near the planned afforestation area are likely to
+     adapt well to the local environment genetically when planted. The collected propagules are not
+     planted directly in the planned afforestation area but grown to size of 0.8 to 1m in a high-
+     quality breeding nursery. Breeding nurseries are managed by skilled local teams for 5 to 6
+     months. The preparation process for supplying seedlings necessary for afforestation is
+     completed through the process of selecting seedlings with excellent growth conditions among
+     seedlings grown up in breeding nurseries.
+
+     Implementation Stage
+
+
+
+
+                                                                                                    10
+                                                      VCS Project Description Template, v4.4
+
+
+After growing seedlings for afforestation in breeding nursery, seedlings are transplanted from
+the nursery to the planned afforestation area. The initial number of planted seedlings is 7,000
+unit/ha, and the final remaining number after 40 years is 4,200 trees/ha. Also, the
+afforestation is carried out between July and October, the season when the tide level is the
+lowest in a year. It helps the early growth of mangrove seedlings by preventing them from being
+affected by waves or over-inundated by seawater. Planting seedlings at each location for
+afforestation be conducted by local team in each Community Fishery. One local team consists
+of ten local people and one supervisor. The duration of planting seedlings in 100ha is about 1
+month and afforestation is implemented at a time.
+
+Patrolling and monitoring Stage
+
+Managing planting areas is the most important than any other procedures of planting. In fact,
+the main factor among the many failure cases of mangrove afforestation was the lack of
+management after planting. Therefore, this project established periodic monitoring as an
+important activity for the successful development of mangrove plantation. One patrolling team
+consists of five residents and one supervisor, and one team covers 25ha of plantation. The
+patrolling cycle is once a week, and it is mandatory to report the result of the patrol to project
+proponents periodically. Patrolling team mainly does the following: 1) Controlling illegal
+activities in afforestation area (illegal harvest, illegal fishing etc.), 2) Managing and monitoring
+of seedlings that are undergrown or unadapted seedlings in the wild environment, 3) Removing
+seaweed or trash stuck to mangrove seedlings 4) Removing dead seedlings and replenishing
+new seedlings.
+
+Monitoring for calculation of carbon storage is a technically important to reduce errors caused
+by measurements. Monitoring method for this project is the representative plot survey method
+and monitoring surveys are conducted using appropriate tools verified by CDM. First, establish
+a representative plot that can represent the mixing rate of species, survival rate, and growth
+rate. And then, data related to growth of trees including DBH, survival rate, tree height, and age
+are collected within the representative plot. The team for monitoring carbon storage
+calculations will be trained by research experts. Technical training will ensure teams to conduct
+the survey accurately.
+
+Calculation of Carbon storage
+
+The amount of carbon storage is calculated by using allometric equation. It would be most
+accurate to use the allometric equation developed for the same species within the same region.
+However, there’s no allometric equation developed for mangroves in Cambodian coastal zone.
+Therefore, this project used allometric equation developed for mangroves in Indonesia, which is
+adjacent to Cambodia. When the DBH value measured directly as a dependent variable is
+inserted into the allometric equation, the amount of carbon storage per tree can be calculated.
+Then, the amount of carbon storage per ha is calculated by multiplying carbon storage per tree
+by the number of remaining trees. And total carbon storage is calculated by multiplying the
+
+
+
+
+                                                                                                  11
+                                                          VCS Project Description Template, v4.4
+
+
+     carbon storage per ha by the total project area. All factors used to calculate carbon storage will
+     be measured based on methodology and appropriate tools.
+
+     Project Scale-up Strategy
+
+     Expansion of new afforestation areas
+
+     With the implementation of the first instance of this grouped project, GIS analysis and on field
+     investigation will be conducted to seek inter-tidal areas where new mangrove afforestation is
+     possible. The new afforestation areas found through the survey will be conducted by dividing
+     instances in units of 100ha, and government cooperation in afforestation activities in the area
+     will be continuously requested. The experience of the first instance can set a good precedent
+     for future afforestation activities.
+
+     Reforestation, restoration, and management
+
+     GIS analysis is conducted on areas where mangroves have been lost in Cambodia, which has
+     been revealed through national reports and various studies. After then, on-site visit will be
+     conducted in areas where mangroves have been lost and analyse the cause of the
+     deforestation and degradation of mangroves. According to the type of damage and cause of the
+     deforestation and degradation, management methods is established such as reforestation,
+     restoration, and improvement of management practices. By evaluating the management
+     activities performed by appropriate monitoring procedures, the conserved mangroves are
+     quantitatively and qualitatively evaluated against baseline scenarios.
+
+     Scope of grouped project
+
+     Consequently, this project includes all new mangrove afforestation, reforestation, and
+     restoration activities, and aims to scale up to 3,000 ha of mangrove forestation and
+     management in Cambodia, starting with 100ha of afforestation as first instance of grouped
+     project. Other instances of the grouped project will be updated periodically within this Project
+     Description.
+
+
+1.13 Project Location
+    The project area includes four main coastal zones, Kampot, Kep, Preah Sihanouk, and KhoKong
+    and the inland areas where mangroves grow in Cambodia. The four coastal zones where the
+    project will be mainly carried out have multiple Community Fisheries (Cfi), and within these Cfi
+    boundaries include existing mangrove areas. Also, in the case of Inland areas where mangroves
+    grow have multiple Community Forestry (CF) to manage the mangrove forest. However, many Cfis
+    and CFs with mangroves are expriencing a decrease in mangrove forests and most Cfis still have
+    coastal areas where further expansion of mangrove forests is possible. Also, CFs with mangroves
+    have degraded mangrove areas that need reforestation or management.
+
+    As the first instance of grouped project, it covers 100 ha of afforestation areas that are
+    expandable within the Cfi area of Kampot and Kep province. Both are coastal provinces located
+
+
+                                                                                                        12
+                                                       VCS Project Description Template, v4.4
+
+
+in southern Cambodia with thirteen Community Fisheries; Kampot:8, Kep:5. Community
+Fisheries in Kampot are Trapeang Ropov, Preak Tnaot, Changhaon, Kep Thmei, Toteung Tngai,
+Trapeang Sangkae, Kampong Samaki, Kaoh Kruesna Lork. Community Fisheries in Kep are Ou
+krasar, Kampong tralach, Phum thmei, Kep, Angkaol.
+
+The area of the afforestation for each Cfi is calculated through GIS analysis. The selection and
+calculation of the area that meets the afforestation requirements were carried out by conducting
+interviews with residents and getting information from Fisheries Cantonment (FiC), a local
+stakeholder. The requirements for the afforestation selection are as follows. 1) The lands or
+coastal area where the tide flows in 2) The lands with mangroves that exist around area 3) The
+lands without investment or development plans 4) The lands where soil conditions are muddy
+not sandy or rocky 5) The lands where the area is exposed during the low tide season to plant
+mangroves 6) The lands where natural disasters are less frequent 7) Other lands that can be
+judged as areas in need of afforestation in the experience of local residents.
+
+In addition, the project area is divided into existing mangrove areas, seagrass areas, fishing
+zone areas, and private land to prevent conversion of existing land use due to afforestation. The
+map of the Cfis and project boundaries in Kampot and Kep provinces where this project being
+implemented can be seen in the figure 2. and figure 3. below. An afforestation plan optimized
+for mangrove afforestation in the project boundary is prepared through soil analysis and tree
+species investigation for afforestation areas selected within the project boundary map below.
+The coordinates and area of the afforestation will finally be updated according to the new
+afforestation plan within this Project Description. In addition, stratification is carried out based
+on this afforestation plan to enable accurate GHG emission reduction calculations.
+
+For another instances, other bare lands for afforestation and degraded mangrove areas for
+reforestation will be identified by conducting GIS analysis and on-site visit. After then, the project
+targeted area is determined through the same process as the first instance. Therefore, the area
+to be scaled up in this grouped project will be updated to Project Description periodically.
+
+
+
+
+                                                                                                   13
+                                VCS Project Description Template, v4.4
+
+
+
+
+    Figure 2. 1ST Instance Project Location (Kampot)
+
+
+
+
+      Figure 3. 1st Instance Project Location (Kep)
+
+.
+
+
+                                                                   14
+                                                            VCS Project Description Template, v4.4
+
+
+1.14 Conditions Prior to Project Initiation
+      Ecosystem type
+
+      The major type of ecosystem in the project area is located in tropical and subtropical zones which
+      are mainly comprised of mangrove forests. Mangrove forests are the main habitat for costal
+      aquatic and terrestrial lives and protect the coastline, acting as a buffer zone against climatic
+      threats and erosion.
+
+      Current and historical land-use
+
+      The project regions, previously utilized for fish and salt farming along with charcoal production,
+      were significantly impacted by the ongoing degradation resulting from these human activities.
+      Recognizing the urgent need to protect vital ecosystems, such as mangrove forests and seagrass
+      sanctuaries, the Community Fisheries (CFis) implemented stringent restrictions on certain
+      harmful practices. To foster sustainable practices within these newly established boundaries,
+      CFis proactively involved the local community in diverse initiatives. These included eco-tourism
+      tailored to the community, dedicated efforts towards conservation, and focused development
+      programs, all aimed at balancing environmental protection with socio-economic growth.
+
+      Present and prior environmental conditions of the project area
+
+      The project area experiences a tropical monsoon climate, characterized by a distinct dry season
+      from November to April and a wet season extending from May to November. During the dry season,
+      temperatures peak in April, while February is typically the coldest month. The area's temperature
+      range varies from a minimum of 17°C to a maximum of 35°C, with an average around 26°C
+      (CDC, 2014).
+
+      The project region is marked by its unique wetlands, where a seamless transition occurs between
+      the freshwater from the river and the saline waters of the ocean. This distinctive ecological
+      feature is a direct consequence of the annual flooding cycle, significantly influenced by the
+      varying flow rates of upstream water. This dynamic interplay between freshwater and saltwater
+      creates a rich and diverse habitat, integral to the ecological balance of the area. Soil in this area
+      exhibits a diverse composition, primarily consisting of clay, acid-sulfate peat, and nutrient-rich
+      alluvial soils (WWT, 2023). This unique combination of hydrological and soil conditions creates
+      an ideal environment for mangrove ecosystems. Prominent among the mangrove species thriving
+      here are Rhizophora mucronata and Rhizophora apiculata. Both species are exceptionally
+      adapted to waterlogged environments; however, Rhizophora apiculata is 90% dominant within
+      the project area, has strong viability, and the remaining 10% is occupied by Rhizophora
+      mucronata and other vegetations.
+
+
+1.15 Compliance with Laws, Statutes and Other Regulatory Frameworks
+      The Project is organized voluntarily by its proponents, with the support of the Cambodian
+      Government. It's important to note that, in the context of local laws, statutes, and regulatory
+
+
+
+                                                                                                        15
+                                                          VCS Project Description Template, v4.4
+
+
+     frameworks specific to mangrove projects, there are no laws or policies currently in place. The
+     mangrove project operates independently of the impact of various legal documents, including:
+
+     •    Fisheries Law (FiA), issued by the Ministry of Agriculture, Forestry, and Fisheries, (2006)
+
+     •    Sub-Decree on the Implementation of the Law on the Amendment to the Law on Investment
+          of the Kingdom of Cambodia, (No 111 ANK/BK dated September 27, 2005)
+
+     •    Circular on Development of Cambodia Coastal Areas, (2012)
+
+     •    Law of Environment Protection, (1997)
+
+     •    Law on Natural Protected Areas, (2008)
+
+     •    Land Law, (2001)
+
+      Regarding land tenure, residents near mangrove areas have customary rights, but there is no
+     specific law formalizing this. The Project actively seeks consent from local communities for
+     project activities in mangrove areas. Furthermore, community land developed for ecotourism falls
+     under the jurisdiction of the Ministry of Environment. However, there are no specific laws
+     governing this, only guidelines for ecotourism development in these areas.
+
+     In summary, the Project is dedicated to adhering to existing legal and regulatory frameworks,
+     ensuring stakeholder consent through consultations, and working in cooperation with the
+     Cambodian government's legal framework
+
+
+1.16 Double Counting and Participation under Other GHG Programs
+
+     No Double Issuance
+
+     Is the project receiving or seeking credit for reductions and removals from a project activity
+     under another GHG program?
+              ☐ Yes                           ☒ No
+
+     Registration in Other GHG Programs
+
+     Has the project registered under any other GHG programs?
+              ☐ Yes                           ☒ No
+
+     Is the project active under the other program?
+              ☐ Yes                           ☒ No
+
+     Projects Rejected by Other GHG Programs
+
+     Has the project been rejected by any other GHG programs?
+
+
+
+
+                                                                                                        16
+                                                          VCS Project Description Template, v4.4
+
+
+              ☐ Yes                            ☒ No
+
+
+1.17 Double Claiming, Other Forms of Credit, and Scope 3 Emissions
+
+     No Double Claiming with Emissions Trading Programs or Binding Emission Limits
+
+     Are project reductions and removals or project activities also included in an emissions trading
+     program or binding emission limit? See the VCS Program Definitions for definitions of
+     emissions trading program and binding emission limit.
+
+             ☐ Yes                    ☒ No
+
+     No Double Claiming with Other Forms of Environmental Credit
+
+     Has the project activity sought, received, or is planning to receive credit from another GHG-
+     related environmental credit system? See the VCS Program Definitions for definition of GHG-
+     related environmental credit system.
+
+             ☐ Yes                    ☒ No
+
+     Supply Chain (Scope 3) Emissions
+
+     Do the project activities specified in Section 1.12 affect the emissions footprint of any
+     product(s) (goods or services) that are part of a supply chain?
+
+             ☐ Yes                    ☒ No
+
+     Is the project proponent(s) or authorized representative a buyer or seller of the product(s)
+     (goods or services) that are part of a supply chain?
+
+             ☐ Yes                    ☒ No
+
+     Has the project proponent(s) or authorized representative posted a public statement on their
+     website saying, “Carbon credits may be issued through Verified Carbon Standard project
+     [project ID] for the greenhouse gas emission reductions or removals associated with [project
+     proponent or authorized representative organization name(s)] [name of product(s) whose
+     emissions footprint is changed by the project activities].”
+
+             ☐ Yes                    ☒ No
+
+
+1.18 Sustainable Development Contributions
+
+     The project activities contribute to the sustainable development of the host country in
+     accordance with the nationally stated sustainable development priorities by achieving the
+     following benefits:
+
+
+
+
+                                                                                                     17
+                                                                VCS Project Description Template, v4.4
+
+
+       1. Environmental Development
+
+              -   Mangrove forests have 50 times the carbon capacity of terrestrial ecosystems. By
+                  making new mangrove plantations a significant amount of atmospheric carbon can be
+                  stored in mangrove forests.
+
+              -   100 hectares of new mangrove afforestation in Cambodian coastal zone can store
+                  949,248 tCo2e for 40 years.
+
+              -   In addition, the creation of mangrove forests promotes coastal ecosystem
+                  environmental diversity especially shrimp and crab.
+
+       2. Social Development
+
+              -   Local teams for project implementation ensure gender equality for residents by
+                  including some female participants.
+
+       3. Economic Development
+
+              -   This project enables 40 years of steady job creation for the implementation of
+                  afforestation. It can create a steady source of income for residents.
+
+              -   In addition, due to the Increase in biodiversity local resident’s extra income sources
+                  such as shrimp and crabs will increase.
+
+Table 1: Sustainable Development Contributions
+
+  Sustainable Development Goals                   Description                  Project Contributions
+
+
+    Goal 1.       No Poverty            End poverty in all its forms      Increasing extra income
+                                        everywhere                        sources through eco-tourism
+                                                                          etc.
+
+    Goal 2.       Zero Hunger           End hunger, achieve food          increasing food resources due
+                                        security and improved             to promoting environmental
+                                        nutrition and promote             diversity.
+                                        sustainable agriculture
+
+    Goal 5.       Gender Equality       Achieve gender equality and       Creating employment
+                                        empower all women and girls       opportunities without
+                                                                          discrimination between men
+                                                                          and women.
+
+   Goal 13.       Climate Action        Take urgent action to combat      The project activity is a climate
+                                        climate change and its            change mitigation action by
+                                        impacts                           planting mangroves. 100 ha of
+
+
+
+                                                                                                           18
+                                                         VCS Project Description Template, v4.4
+
+
+                                                                    mangrove afforestation area
+                                                                    has the potential to reduce
+                                                                    573,067 tCo2e for 20 years.
+
+  Goal 14.   Life below water      Conserve and sustainably use     The circulation of marine
+                                   the oceans, seas, and marine     resources and the use of
+                                   resources for sustainable        sustainable marine resources
+                                   development                      are possible through the
+                                                                    improvement of marine
+                                                                    ecosystem and marine water
+                                                                    quality.
+
+  Goal 15.   Life on Land          Protect, restore, and promote    Afforestation activities cause an
+                                   sustainable use of terrestrial   increase in biodiversity, and the
+                                   ecosystems, sustainably          project activities involve
+                                   manage forests, combat           restoring degraded mangrove
+                                   desertification, and halt and    forests.
+                                   reverse land degradation and
+                                   halt biodiversity loss
+
+
+1.19 Additional Information Relevant to the Project
+
+      Leakage Management
+     This project, which meets the applicability conditions specified in VM0033 methodology, was
+     found to have no impact on activity-shifting leakage, market leakage and ecological leakage.
+     Therefore, leakage management is not applied. More detailed information is provided in section
+     4.3 leakage emissions.
+
+      Commercially Sensitive Information
+
+      No commercially sensitive information has been excluded from the public version of the project
+      description.
+
+      Further Information
+     N/A
+
+
+
+
+2 SAFEGUARDS AND STAKEHOLDER
+  ENGAGEMENT
+
+
+                                                                                                   19
+                                                        VCS Project Description Template, v4.4
+
+
+2.1   Stakeholder Engagement and Consultation
+
+      Stakeholder Identification
+
+      Stakeholder             This project will be implemented within Community Fisheries
+      Identification          boundary of four coastal zones and inland areas where mangroves
+                              grow in Cambodia. Each community has a committee, which
+                              consists of one representative, one or two deputy representatives,
+                              and members. Committee of Communities mainly manage the
+                              community and participate in various activities for the growth and
+                              protection of their community.
+
+                              Stakeholder consultations are targeted at committees of each
+                              community, and during the consultation, the project details,
+                              objectives, benefits and expected outcomes will be explained.
+                              Stakeholder Consultations will be held not only for the committee,
+                              but also for residents engaged in fishing, local governments and
+                              related local government agencies involved in community
+                              management and coastal development.
+
+      Legal or customary      The coastal zones and inland areas where mangroves are planted
+      tenure/access rights    are owned by Cambodian government and land title is being
+                              developed. However, Cambodian government has delegated
+                              community management authority to each Community. In addition,
+                              for implementation of this project in each Community, authority of
+                              development for afforestation is delegated to project proponents.
+                              Also, land leasing contract is signed for long-term afforestation
+                              implementation.
+
+      Stakeholder diversity   As afforestation project is a long-term project, there may be
+      and changes over time   changes in the stakeholders of the project. To solve this issue, the
+                              project proponents plan to constantly communicate with
+                              stakeholders by forming Project Management Unit led by
+                              government agencies (FiA). Project Management Unit will manage
+                              all relevant stakeholders of our project.
+
+      Expected changes in     This afforestation project increases biodiversity by improving the
+      well-being              water quality of the coast within the community. It causes income
+                              growth for community members who earn income from fishing and
+                              crab fishing, etc. In addition, the creation of new mangrove forests
+                              protects communities from natural disasters such as tsunamis.
+                              Long term project can create constant work opportunity. It enables
+
+
+
+
+                                                                                                     20
+                                                 VCS Project Description Template, v4.4
+
+
+                        continuous creation of job security and employment opportunities.
+                        Also, realize gender equality by employing female workforce.
+
+Location of             The first instance of the grouped project specifically targets the
+stakeholders            Community Fisheries in Kampot and Kep province. After first
+                        instance in Kampot and Kep, afforestation and reforestation area
+                        will be expanded across Cambodia. Therefore, local stakeholders in
+                        project areas and relevant stakeholders are widespread and
+                        dispersed throughout Cambodia.
+
+Location of resources   The land resources needed for afforestation are owned by the
+                        Cambodian government. Nurseries for breeding seedlings in each
+                        community are owned by each community. Consultation on the
+                        authority to use breeding nurseries and seedlings will take place
+                        with each Community Fisheries.
+
+
+
+Stakeholder Consultation and Ongoing Communication
+
+Date of stakeholder     08-13-2023
+consultation
+
+Stakeholder             Meeting with relevant stakeholders, committee of Community
+engagement process      Fisheries (Cfi), and Fisheries Cantonment (FiC) in project target
+                        province was arranged by Fisheries Administrative (FiA) which is
+                        national level of Cambodian government. Project proponents have
+                        held meetings with committees of all Community Fisheries and
+                        provincial government department where mangrove afforestation
+                        is to be implemented.
+
+Consultation outcome    During initial consultation with FiA and FiC, Cfi opinions on the
+                        implementation of the mangrove afforestation project were heard.
+
+                        Cambodian government places importance on restoring and
+                        replanting, expanding mangrove areas that have been degraded in
+                        recent years. FiA is a department that manages not only the
+                        Cambodian coast and ocean but also mangroves planted along the
+                        coast. FiA is considering restoring mangroves in Cambodia as a
+                        priority and has shown a very positive intention to pursue this
+                        project.
+
+                        FiC in Kampot province also interested in this project. However,
+                        since the mangrove afforestation project is a 40-years long-term
+                        project, FiC were concerned about the securing long term land use
+
+
+
+
+                                                                                            21
+                                              VCS Project Description Template, v4.4
+
+
+                    rights. To solve this problem, project proponents plan to ask the
+                    Cambodian government to add long-term land use right for
+                    afforestation through land leasing contract.
+
+                    Cfi needed an understanding of the business and an explanation
+                    of the benefits they could receive. As a result of consultation, no
+                    negative feedback was received from any relevant stakeholders
+                    during the consultation.
+
+Ongoing             For ongoing communication with stakeholders, project proponents
+communication       will receive regular reports on issues in the progress of the project
+                    implementation. Risks and issues in the project will be managed
+                    through continuous communication with relevant stakeholders. All
+                    relevant stakeholders of this project can communicate directly with
+                    Project Management Unit. Also, regular meeting will be held every
+                    year to ensure continuous communication.
+
+Stakeholder input   During the consultation, stakeholders expressed concerns about
+                    the project’s long-term land use and impact on local access to
+                    trees for firewood. To address these issues, land leasing contract
+                    will be signed through mutual agreement between project
+                    proponents and Cambodian governments. Also, provisions for long-
+                    term land use will be incorporate into a sub-decree, and specific
+                    security measures for the project area will be implemented
+                    throughout the project’s duration. These stakeholder concerns will
+                    be addressed and resolved before the commencement of the
+                    project in the designated area, eliminating the need for further
+                    updates.
+
+
+
+
+                                                                                            22
+                                                 VCS Project Description Template, v4.4
+
+
+
+
+              Figure 4. Consultation with Kampot Provincial Government
+
+Free Prior and Informed Consent
+
+Obtaining consent       During local stakeholder consultation, the information specified in
+                        VCS Standard 3.18.8 will be notified in advance. Afforestation
+                        projects are implemented only in areas other than fishing zones or
+                        private estates for specific purposes. Therefore, this project does
+                        not affect property rights or forced migration of residents.
+
+Outcome of FPIC         The project has not encroached on land, relocated people without
+                        consent, and forced physical or economic displacement.
+
+Grievance Redress Procedure
+
+Development process     At the commencement of the project, local stakeholders voiced
+                        concerns regarding potential developments in the project area
+                        throughout its duration. They also stressed the significance of
+                        maintaining the project site and the mangrove trees planted there.
+                        This point was particularly accentuated by mentioning a previous
+                        mangrove reforestation project by an NGO, which faltered due to
+                        neglect of maintenance.
+
+Grievance redress       To address the grievances raised by stakeholders, the project
+procedure               proponents intend to conclude the land leasing contract with the
+                        Cambodian government, ensuring exclusive use of the project area
+                        for this initiative, and prohibiting any other developments.
+
+
+
+                                                                                              23
+                                                           VCS Project Description Template, v4.4
+
+
+                                 Furthermore, to ensure the project’s success, the area will be
+                                 subject to ongoing patrolling and monitoring for effective
+                                 maintenance.
+
+      Public Comments
+
+      No public comments were submitted until now. Any future comments with public posting of the
+      document will be incorporated.
+
+
+2.2   Risks to Stakeholders and the Environment
+
+      Management Experience
+      Although the management team lacks direct experience in implementing similar project
+      activities, strong partnerships have been established with local organizations such as CFi and
+      FiA to support the project. These local partners will support ensuring effective community
+      engagement.
+      Additionally, collaboration with both local and international NGOs with proven track records of
+      successful community engagement and project implementation has been instrumental. By
+      referencing their operational frameworks and following their advice, the approach aims to fill the
+      identified gaps and to mitigate any potential risks to stakeholders and the environment.
+      Also, project management will be carried out through a Project Management Unit (PMU)
+      composed of stakeholders at each stage. The PMU is responsible for checking the
+      implementation of the project and solving issues in the implementation of the project. Also, the
+      PMU holds regular meetings to share information on the project implementation. These regular
+      meetings enable the sharing of management experience.
+
+
+
+      Risk Assessment
+
+                               Risks identified                      Mitigation or preventative
+                                                                         measure(s) taken
+      Natural and human-      No risk identified                    No risk identified
+      induced risks to
+      stakeholders’
+      wellbeing
+      Risks to stakeholder    Disagreements on the project          Deliver accurate information on
+      participation           implementation from                   the benefits, positive and
+                              stakeholders who is pursuing          negative effects, and risks of the
+                              fishing, timber harvesting or other   project and explain the expected
+                              development plans                     status after the project crediting
+                                                                    period.
+
+
+
+
+                                                                                                         24
+                                                               VCS Project Description Template, v4.4
+
+
+        Working conditions        A lack of professional knowledge      Adequate pre-training from
+                                  of afforestation.                     experts.
+                                  Safety issues of workers in           Conduct pre-safety training and
+                                  afforestation and nursery             supervision.
+                                  construction.
+        Safety of women and       No risk identified                    No risk identified
+        girls
+        Safety of minority        No risk identified                    No risk identified
+        and marginalized
+        groups, including
+        children
+        Pollutants (air, noise,   Pollution(waste) can come from        Monitor and deal with pollutants
+        discharges to water,      people living along the coastal       harmful to afforestation through
+        generation of waste,      zone and some come from               the operation of patrolling teams.
+        and release of            visitors that visiting community.
+        hazardous materials
+        and chemical
+        pesticides and
+        fertilizers)
+
+
+2.3     Respect for Human Rights and Equity
+
+        Labor and Work
+
+                                  Risks identified 2                    Mitigation or preventative
+                                                                            measure(s) taken
+        Discrimination            Bias in hiring can lead to unequal    Regular education on
+                                  opportunities for certain groups      discrimination is provided to
+                                  based on gender, age, or other        project members at all levels.
+                                  factors.
+        Sexual harassment         Sexual harassment, creating a         Regular education on sexual
+                                  hostile and unsafe atmosphere         harassment is provided to project
+                                  for employees may occur,              members at all levels.
+                                  particularly affecting women.
+        Equal pay for equal       Disparities in pay for the same job   The payment process will be
+        work                      roles can occur, with women and       monitored by the project
+                                  younger generations may be            management unit and regular
+
+
+2 The identified risks and commensurate mitigation or preventative measure(s) for forced labor, child
+
+labor, and human trafficking, must be inclusive of staff and contracted workers employed by third
+parties.
+
+
+
+                                                                                                          25
+                                                    VCS Project Description Template, v4.4
+
+
+                       receiving lower wages than their      education is provided to project
+                       counterparts.                         members at all levels.
+Gender equity in       Gender inequity can manifest in       In organizing a local team for
+labor and work         the form of unequal access to         project implementation, more
+                       training, resources, and              than a certain percentage of
+                       leadership positions, limiting the    female workers contribute to the
+                       professional growth and               creation of women’s jobs. This
+                       contribution of women in the          enables gender equality in
+                       workplace.                            granting work opportunities.
+Forced labor           No risk identified                    A local organized team is formed
+Child labor                                                  only for those who wish to
+Human trafficking                                            participate our project. There is
+                                                             no forced exploitation of labor or
+                                                             exploitation of child labor in any
+                                                             work necessary for the project.
+
+Human Rights
+
+Risks identified                               Mitigation or preventative measure(s) taken
+
+Human rights violations, such as              The human rights of those who participate in
+exploitation, forced labor, and lack of       all activities of this project are guaranteed in
+access to legal protections, infringing on    accordance with the Cambodian Human Right
+individuals' dignity and fundamental rights   Law. Those who participate in the project are
+may occur under no protection and             equal under human rights, prohibit
+regulation.                                   discrimination for any reason, and guarantee
+                                              human freedom.
+
+Indigenous Peoples and Cultural Heritage
+
+Risks identified                              Mitigation(s) or preventative measure taken
+
+No risk identified                            This project does not have any negative impact
+                                              on the indigenous peoples. The afforestation
+                                              area of this project thoroughly excludes land
+                                              used for commercial activities or other
+                                              purposes. In addition, there is no artificial
+                                              activity in the project area except for
+                                              afforestation, so there is no inflow of external
+                                              culture. Therefore, it has no effect on the
+                                              indigenous people and their indigenous culture.
+
+
+
+
+                                                                                                  26
+                                                   VCS Project Description Template, v4.4
+
+
+Property Rights
+
+Risks identified                               Mitigation or preventative measure(s) taken
+
+Rights to territories and resources           The community holds rights to territories and
+                                              resources within its land, subject to adherence
+                                              to government laws and regulations. This
+                                              includes compliance with legal frameworks,
+                                              agreements, and Prakas concerning the
+                                              registration of community fisheries with the
+                                              Ministry of Agriculture, Forestry, and Fisheries
+                                              (MAFF) & Ministry of Environment (MoE).
+                                              Furthermore, in cases where the community
+                                              engages in ecotourism activities, it is required
+                                              to adhere to guidelines and directives issued
+                                              by the Ministry of Tourism (MOT).
+Respect for property rights                   Under Order 01, all land within the Project area
+                                              has been officially titled, with property
+                                              boundaries precisely defined. Consequently,
+                                              the project collaborates with communities to
+                                              clarify property areas and establish clear
+                                              demarcations between different types of
+                                              property. This activity is crucial to the project
+                                              as it helps to prevent land tenure disputes.
+
+
+
+Benefit Sharing
+
+Process used to       The project is structured to ensure that the benefits are shared with
+design the benefit    stakeholders, specifically the members of the local community.
+sharing plan          Throughout the project's duration, community members will have the
+                      opportunity to actively participate in various project activities.
+
+Summary of the        With a duration of 40 years, the project offers long-term sustainable
+benefit sharing       benefits to stakeholders. The approach to benefit sharing involves
+plan                  engaging stakeholders directly in project activities. Throughout the
+                      project, local community members will be employed to assist with
+                      planting mangrove trees and patrolling the project area, ensuring their
+                      active involvement and investment in the project's success.
+
+Approval and          When the project was presented to the local communities, a mutual
+dissemination of      agreement to proceed with was reached between the proponent and
+                      the stakeholders. The project's introduction detailed aspects such as
+
+
+
+                                                                                                 27
+                                                             VCS Project Description Template, v4.4
+
+
+       benefit sharing         land use and the benefits it would bring to stakeholders. Throughout
+       plan                    the project's execution, the sharing of benefits with stakeholders will
+                               be conducted in a manner that is both agreed upon by the proponent
+                               and stakeholders and culturally respectful.
+
+
+2.4    Ecosystem Health
+                                      Risks identified              Mitigation or preventative
+                                                                    measure(s) taken
+
+       Impacts on biodiversity        No risk identified            This project is anticipated to
+       and ecosystems                                               enhance biodiversity and
+                                                                    strengthen the resilience of the
+                                                                    ecosystem.
+       Soil degradation and soil      No risk identified            Mangrove trees bolster their
+       erosion                                                      resilience against soil degradation
+                                                                    and erosion through the thickening
+                                                                    and stabilization of sediment.
+       Water consumption and          No risk identified            This project is designed to operate
+       stress                                                       without consuming extra water and
+                                                                    will not contribute to water
+                                                                    pollution.
+       Usage of fertilizers            No risk identified           No fertilizers will be applied
+
+       Rare, Threatened, and Endangered Species
+       Is the project located in or adjacent to habitats for rare, threatened, or endangered species?
+
+                 ☒ Yes                            ☐ No
+
+
+       Species and habitat 3                                  Impact of the project
+
+       Cinnamomum cambodianum / Tropical Forest               Our project involves the introduction of
+                                                              mangrove trees into wetlands previously
+       Aquilaria crassna / Tropical Forest
+                                                              devoid of forested areas. Anticipated
+       Carcharias taurus / Marine                             outcomes of the initiative include
+                                                              significant ecological enhancement of
+       Carcharhinus longimanus / Marine
+                                                              the region, fostering a thriving habitat
+       Sphyrna lewini / Marine                                that will support the diverse species
+
+       Sphyrna mokarran / Marine
+
+
+3 https://www.iucnredlist.org/en
+
+
+
+
+                                                                                                         28
+
+##### PDF pages 39-43 #####
+                                                           VCS Project Description Template, v4.4
+
+
+
+      Methodology ID    Applicability condition                        Justification of compliance
+
+      VMD0004           This module is applicable to non-organic       Our project, focusing on
+                        soils under all forest types and age classes   mangrove afforestation in
+                                                                       non-organic soil areas, aligns
+                                                                       with the module's
+                                                                       applicability condition, which
+                                                                       covers all forest types and
+                                                                       age classes in non-organic
+                                                                       soils.
+
+
+      Applicability condition of AFOLU Non-Permanence Risk Tool (v4.2)
+
+
+      Methodology ID    Applicability condition                        Justification of compliance
+
+      AFOLU Non-        This tool is versatile and can be utilized     This project focuses on the
+      Permanence        across all Verified Carbon Standard (VCS)      afforestation of mangrove
+      Risk Tool         Agriculture, Forestry, and Other Land Use      trees in wetland areas. In
+                        (AFOLU) projects.                              line with the definitions set
+                                                                       forth by the Verified Carbon
+                                                                       Standard (VCS), this initiative
+                                                                       clearly falls within the
+                                                                       Agriculture, Forestry, and
+                                                                       Other Land Use (AFOLU)
+                                                                       sector's domain.
+
+
+      Methodologies having no applicable conditions
+
+
+      Methodology ID    Applicability condition                        Justification of compliance
+
+      VMD0019           This tool has no internal applicability        N/A
+                        conditions
+      AR-TOOL03
+
+      AR-TOOL14
+
+
+3.3   Project Boundary
+      GHG Sources Included in or Excluded from the Project Boundary
+
+
+
+
+                                                                                                         39
+                                                        VCS Project Description Template, v4.4
+
+
+Source                                      Gas    Included?   Justification/Explanation
+
+            Above-ground tree               CO2       No       No vegetation exists within the
+            biomass                                            baseline scenario.
+
+            Above-ground non-tree           CO2       No       No vegetation exists within the
+            biomass                                            baseline scenario.
+
+                                            CO2       No       No vegetation exists within the
+            Below-ground biomass
+                                                               baseline scenario.
+
+                                            CO2       No       No vegetation exists within the
+            Dead wood and litter
+                                                               baseline scenario.
+
+                                            CO2       Yes      SOC is accounted for within the
+            Soil organic carbon (SOC)                          bare strata in the baseline
+                                                               scenario.
+
+
+ Baseline
+                                            CO2       No       There is no expectation of any
+                                                               burning events occurring in the
+            Burning of woody biomass        CH4       No       baseline scenario.
+
+                                            N 2O      No
+
+                                            CO2       No       There is no use of fossil fuel in the
+                                                               baseline scenario.
+            Fossil fuel use                 CH4       No
+
+                                            N 2O      No
+
+                                            CO2       No       There are no wood harvesting
+            Wood products
+                                                               activities in the baseline scenario.
+
+            The production of               CH4       No       Conservatively excluded
+            methane by microbes
+
+            Denitrification/nitrification   N 2O      No       Conservatively excluded
+
+            Above-ground tree               CO2       Yes      Above-ground tree biomass in
+            biomass                                            included in the project scenario.
+
+            Above-ground non-tree           CO2       No       Above-ground non-tree biomass is
+            biomass                                            not included in the project scenario.
+
+
+ Project
+                                            CO2       Yes      Below-ground biomass is included
+            Below-ground biomass
+                                                               in the project scenario.
+
+                                            CO2       No       This pool is optional for WRC
+            Dead wood and litter
+                                                               methodologies.
+
+                                            CO2       Yes      SOC is expected to increase in the
+            Soil organic carbon (SOC)
+                                                               project scenario.
+
+
+
+
+                                                                                                       40
+                                                        VCS Project Description Template, v4.4
+
+
+ Source                                   Gas    Included?      Justification/Explanation
+
+                                          CO2         No        There is no expectation of any
+                                                                burning events occurring in the
+          Burning of woody biomass                              project scenario.
+
+
+                                          N 2O        No        There is no use of fossil fuel in the
+                                                                project scenario.
+          Fossil fuel use                 CO2         No
+
+                                          CH4         No
+
+                                          CO2         No        There are no wood harvesting
+          Wood products
+                                                                activities in the project scenario.
+
+          The production of               CH4         No        Conservatively excluded
+          methane by microbes
+
+          Denitrification/nitrification   N 2O        No        Conservatively excluded
+
+Temporal boundaries
+
+The project site excludes peatlands, thus eliminating the need for calculating Peat Depletion
+Time (PDT). Also, the project does not quantify reductions of baseline emissions. Hence,
+estimating Soil organic carbon Depletion Time (SDT) is not necessary.
+
+Geographic boundaries
+
+1) General
+
+The grouped project encompasses a vast area of 3,000 ha, dedicated to reducing atmospheric
+greenhouse gases (GHG) and bolstering ecosystem health by planting mangrove trees in four
+Cambodian coastal regions: Kampot, Kep, Preah Sihanoukville, and Koh Kong as well as inland
+areas conducive to mangrove growth. Initially, we will conduct the first phase of the project in
+Kampot and Kep, covering 100 ha. This phase will act as a foundational model for the future
+expansion and replication of our efforts in the remaining designated areas.
+
+2) Stratification
+
+Stratification in baseline scenario
+
+Prior to initiating the project, the designated area was devoid of vegetation. It is characterized by
+an interchange of brackish water from the ocean and freshwater from inland sources. Despite
+this, the area does not exhibit notable hydrological variations. Although the soil in the project
+area is rich in organic content, it lacks significant variation in soil type. Thus, due to the uniformity
+in hydrological and soil characteristics, stratification is not applied in the baseline scenario.
+
+Stratification in project scenario
+
+
+
+                                                                                                        41
+                                                    VCS Project Description Template, v4.4
+
+
+In the absence of stratification in the baseline scenario, the selection of mangrove species
+becomes the primary basis for stratifying the project scenario. Given the sea level and soil
+composition of the project area, two mangrove species, Rhizophora mucronata and Rhizophora
+apiculata, have been chosen for implementation. These species are well-adapted to the typical
+mangrove habitats of intertidal zones, where the tides saturate anaerobic, muddy soils rich in
+organic matter, creating waterlogged and saline conditions.
+
+Rhizophora mucronata typically thrives in areas with moderate to high tidal influence and
+prefers nutrient-rich, muddy, clayey soils, whereas Rhizophora apiculata is more commonly
+found in lower intertidal zones characterized by frequent or prolonged flooding and softer, silty
+soils. This distinction in environmental preferences of the two species leads to the creation of
+two distinct strata within the project: one for areas suitable for Rhizophora mucronata and
+another for those conducive to Rhizophora apiculata. This strategic stratification is designed to
+optimize the ecological benefits and adaptability of the mangrove species to their respective
+environments.
+
+3) Project boundary and sea level rise
+
+Utilizing NASA’s IPCC AR6 Sea Level Projection Tool (available on the NASA Sea Level Change
+Portal), we have projected sea level rise scenarios for our project area (latitude 10, longitude
+103). These scenarios, including SSP1-1.9, SSP1-2.6, SSP2-4.5, SSP3-7.0, and SSP5-8.5,
+suggest an increase ranging from 0.19m to 0.23m by 2050 (Figure 5).
+
+
+
+
+       Figure 5. Result of sea level rise modelling for the coastal region of Cambodia
+
+
+                                                                                               42
+                                                             VCS Project Description Template, v4.4
+
+
+      In this project, we lack specific in-situ measurements for soil accretion rates. However, in the
+      Cambodian coastal floodplain and lower Mekong River area, sediment load rates are estimated
+      at approximately 270mg/L during the dry season and 340mg/L in the wet season. These rates
+      align well with the necessary balance to counteract sea level rise as per IPCC scenarios.
+      Nonetheless, it is important to note the impact of dam construction on the Mekong River, which
+      has resulted in a reduced sediment load in the region, as reported by Chua and Lu (2022).
+      Despite this reduction, the Gulf of Thailand's distinct ecosystem dynamics suggest that these
+      alterations in the lower Mekong River's sediment load will not markedly affect our project site.
+      Consequently, we expect the sediment load rate in our project area to remain consistent over the
+      course of the project.
+
+      Therefore, given the projected scope of sea level rise in our project location and the stable
+      sediment load, we anticipate that the increase in sea level will not be substantial enough to
+      threaten the mangrove trees in the project area. Moreover, the erosion linked to the dam
+      construction on the Mekong River is not expected to have an adverse impact on our project's
+      success.
+
+      4) Ineligible wetland areas
+      For our mangrove afforestation project, it is crucial to note that areas failing to demonstrate a
+      significant reduction in cumulative carbon loss (a minimum of 5%) over 100 years from the
+      project's commencement will not qualify for carbon credits based on reduced baseline emissions.
+      These specific areas will require detailed mapping to ensure clarity and compliance.
+
+      In our project's context, we are not claiming credits for avoided emissions stemming from soil
+      changes due to our restoration activities. Consequently, the need to assess the difference in Soil
+      Organic Carbon (SOC) stocks between the baseline and project scenarios at the 100-year mark
+      is not applicable. Our focus will instead be on the direct carbon sequestration benefits provided
+      by the newly established mangrove forests, aligning with our project's environmental objectives
+      and compliance requirements.
+
+
+3.4   Baseline Scenario
+      The baseline scenario must be determined using the latest version of CDM tool AR-Tool02
+      Combined tool to identify the baseline scenario and demonstrate additionality for A/R CDM
+      project activities.
+
+      STEP 0. Preliminary screening based on the starting date of the A/R project activity.
+
+      The start date of this project is after 31 December 1999.
+
+      STEP 1. Identification of alternative scenarios
+
+             Sub-step 1a. Identify credible alternative land use scenarios to the proposed project
+              activity
+
+          -      Expansion of natural mangrove afforestation within the project boundary
+
+
+                                                                                                      43
+

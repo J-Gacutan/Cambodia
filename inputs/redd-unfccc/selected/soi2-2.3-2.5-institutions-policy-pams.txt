@@ -1,0 +1,809 @@
+Against this backdrop, the application of REDD+ safeguards is crucial to ensure that the rights and
+livelihoods of Indigenous Peoples and other marginalized groups, such as rural communities, women,
+and youth, are protected and promoted. Cambodia’s Safeguards Information System (SIS), soon to be
+operational, is intended to monitor how REDD+ implementation addresses these socio-economic
+dynamics, with a focus on promoting equitable benefit-sharing, securing land and resource rights,
+strengthening community participation, and avoiding or mitigating adverse impacts on local
+communities.
+
+2.3 REDD+ institutional framework
+
+Cambodia’s REDD+ implementation is guided by a multi-agency approach that supports coordination,
+oversight, and alignment with national policies and international commitments. Forest management
+responsibilities are shared between the Ministry of Environment (MoE) and the Forestry
+Administration (FA), and the Fisheries Administration (FiA) under the Ministry of Agriculture, Forestry
+and Fisheries (MAFF). Beginning in 2016, Cambodia’s deliberate expansion of the PA system
+transferred greater responsibility for land stewardship towards conservation-driven management to
+MoE. It became the primary authority for PAs and biodiversity conservation, while the FiA retains
+responsibility for on flooded and mangrove forests, and FA on production forests and tree plantations
+outside of the protected area system.
+
+The REDD+ Taskforce (RTF), chaired by the MoE and comprising representatives from key ministries
+and agencies, serves as the central coordination body for the development and implementation of
+Cambodia’s REDD+ programme. The Taskforce is supported by a REDD+ Secretariat (hosted in MoE)
+and a number of specialized technical working groups, which were active during the period (2014-
+2022) supported through the Forest Carbon Partnership Facility (FCPF) but have largely been inactive
+recently as Cambodia is transitioning from REDD+ readiness to the implementation phase. This
+institutional structure is meant to facilitate inter-ministerial coordination and field execution
+oversight, ensuring that REDD+ implementation is aligned with Cambodia’s NDC, relevant national
+policies and broader sustainable development goals.
+
+The REDD+ Taskforce also works in close collaboration with non-governmental organisations (NGOs),
+REDD+ project developers, and development partners (see further below) to enhance the design,
+financing, and implementation of REDD+ interventions. Specialized Technical Teams were set up to
+provide expert advice and support on various aspects of REDD+, such as Measurement, Reporting, and
+Verification (MRV), safeguards, gender, benefit-sharing, demonstration, and the REDD+ Consultation
+Group. These teams and groups are meant to contribute to the development of technical guidelines
+and tools necessary for effective REDD+ implementation.
+
+A national REDD+ Consultation Group was also created, comprised of representatives from civil
+society, indigenous peoples, international and local NGOs, academia, and the private sector.23 It was
+designed to serve as a platform for stakeholder engagement, ensuring that diverse perspectives are
+considered in REDD+ decision-making processes.
+
+A REDD+ Gender Group was also established in 2013,24 responsible for raising awareness on gender
+and women’s empowerment issues among members of the REDD+ Taskforce, Consultation Group,
+and technical teams. Additionally, the group was created to provide feedback during policy
+
+
+
+23 InformaCon from Cambodia REDD+ website: hSps://cambodia-redd.org/governance/consultaCon-group.html
+
+IPLC: IP-rep, CF, CPA, and CFi Civil Society OrganizaCon: InternaConal NGO, Local NGO (naConal NGO, Local NGO/CSO) Academia:
+UniversiCes Private Sector
+24 Cambodia REDD+ website: hSps://cambodia-redd.org/governance/gender-group.html
+
+
+
+                                                                                                                               7
+deliberations to ensure that gender concerns are incorporated and that women actively participate in
+designing and implementing the NRS.
+
+At the subnational level, decision-making authority and REDD+ coordination are vested in provincial
+and district administrations. REDD+ policies and measures are implemented at jurisdictional scales
+(i.e., province and district) by a variety of implementing partners (e.g., line ministries, NGOs, local
+communities, etc.), as well as by (and in coordination with) REDD+ projects aiming at generating GHG
+emission reductions at project scale. At the sub-national level, REDD+ interventions are integrated
+into existing forest management structures, including Community Forests (CFs), Community Protected
+Areas (CPAs), Community Fisheries (CFi), Fishery Conservation (FiC), and Protected Areas (PAs). Local
+authorities and communities are involved in planning and implementing REDD+ projects, fostering
+ownership and sustainability. Capacity-building initiatives are conducted to enhance local
+stakeholders’ abilities to contribute to and monitor REDD+ interventions effectively.
+
+In addition, between 2019 and 2021, sub-national initiatives, such as community-based forest
+management and sub-national REDD+ projects in provinces like Seim Reap and Pursat, played a key
+role in piloting safeguard implementation and benefit-sharing mechanisms. The institutional
+framework is designed to emphasize stakeholder engagement, with platforms for civil society, local
+communities and gender focal points to contribute to REDD+ planning and monitoring processes.
+
+Together, these experiences and institutional arrangements form the backbone of Cambodia’s
+approach to REDD+ safeguards, intending that REDD+ implementation is environmentally effective,
+socially inclusive, and aligned with both national development priorities and international obligations
+under the UNFCCC.
+
+Institutional arrangements for REDD+ implementation25
+
+
+
+
+Key international development partners that have supported the development and implementation
+of Cambodia’s REDD+ interventions and its overall natural resource management approach over the
+years, through readiness funds, technical assistance, and relevant projects. This includes the United
+
+
+
+25 Cambodia REDD+ AIP, 2020
+
+
+
+                                                                                                     8
+Nations Development Programme (UNDP), the Food and Agriculture Organization (FAO) through the
+UN-REDD Programme, mainly, the World Bank’s Forest Carbon Partnership Facility (FCPF), the Asian
+Development Bank (ADB), and the Global Environmental Fund (GEF). Bilateral donors have also
+supported REDD+ in Cambodia, including the United States Agency for International Development
+(USAID), the Japan International Cooperation Agency (JICA), the European Union (EU), Korea
+International Cooperation Agency (KOICA), Deutsche Gesellschaft für Internationale Zusammenarbeit
+(GIZ), the Canadian International Development Agency (now part of Global Affairs Canada), Danish
+International Development Agency (DANIDA), Swedish International Development Cooperation
+Agency (SIDA).
+
+These partners have historically supported a wide range of priorities, including protected areas
+management, indigenous communal land titling (CLT), and the development of CFs, CFis, and CPAs.
+More recently, their support has been central to advancing REDD+ readiness as well as the
+development of Cambodia’s REDD+ Strategy, SIS, NFMS, and FREL.
+
+NGOs also play an important role, either as REDD+ project developers or implementers of REDD+
+interventions. Project developers (including WCS, CI, Wildlife Alliance, along with other organisations
+such as FFI, Rising Phoenix and Our Future Organization all in various stages of preparing REDD+ VCM
+projects) play a critical role in financing, implementing, and monitoring subnational REDD+ initiatives,
+thereby contributing valuable experiences to the overall REDD+ Programme. Their involvement largely
+arises from their respective historic roles as managing conservation projects in specific protected
+areas under cooperative agreement with the government that have now evolved into REDD+ projects.
+These developers are particularly relevant in the country’s move toward operationalizing a nested
+approach, which seeks to explore alternatives to integrate subnational (project-level) efforts within
+the national framework.
+
+Other actors, including international NGOs such as WWF, IUCN, RECOFTC, and NatureLife, as well as
+government-UN collaborations like the Small Grants Programme, the MoE/CSLEP, and MAFF/ASPIRE
+RT on micro-loans, along with numerous local NGOs, have played a crucial role in supporting
+Cambodia’s REDD+ implementation. These organizations focus on local interventions with indigenous
+peoples and local communities, addressing a broad range of forest-related issues such as sustainable
+land use planning (e.g., MLUP Baitang), CF, CPA, CFi, PA, Fishery Conservation (FiC), biodiversity
+conservation, and livelihood improvement. Groups like the NGO Forum, Action for Development
+Organization (AFD), or North-Eastern Cottage Organization (NECO) have been instrumental in
+facilitating participatory approaches, capacity building, and policy advocacy to strengthen forest
+governance under REDD+ Strategy. Their efforts have been vital in helping the government implement
+REDD+ AIP on the ground, ensuring that forest conservation is closely linked with the social and
+economic well-being of Cambodia’s rural populations, who depend heavily on forest resources for
+their livelihoods.
+
+All governmental and non-governmental entities implementing REDD+ interventions are referred to
+as ‘REDD+ implementers’ in this report.
+
+2.4 REDD+ policy framework
+
+Cambodia has been actively developing and implementing its national REDD+ framework since
+becoming a participant country under the UN-REDD Programme (2010-214) and the FCPF (2014-
+2022). The country’s REDD+ approach is grounded in national policy priorities and international
+climate commitments, aiming to contribute to emission reductions, improve forest governance, and
+deliver environmental and social co-benefits.
+
+
+                                                                                                      9
+National REDD+ Strategy (NRS)
+
+The National REDD+ Strategy (2017–2026) provides the overarching policy framework for Cambodia’s
+efforts to reduce emissions from deforestation and forest degradation, conserve forest carbon stocks,
+sustainably manage forests, and enhance forest carbon stocks, to access RBPs. The NRS aligns closely
+with the broader environmental policy framework, including the National Forest Programme (NFP),
+the National Protected Area Strategic Management Plan (NPSMP), the Strategic Planning Framework
+for Fisheries (SPFF), and the Rectangular Strategy for growth, employment, equity, and efficiency.
+Also, the NRS and its AIP pathway to achieve the forest sector mitigation targets outlined in the NDC,
+LTS4CN, and the Green Pillar of the CSE. Together, these frameworks support the national
+commitments to reducing deforestation and forest degradation while promoting sustainable forest
+management and climate resilience.
+
+The NRS sets out three strategic objectives:
+
+     o     Strategic Objective 1: Improve management and monitoring of forest resources and forest
+           land use
+     o     Strategic Objective 2: Strengthen implementation of sustainable forest management
+     o     Strategic Objective 3: Mainstream approaches to reduce deforestation, build capacity, and
+           engage stakeholders
+
+Importantly, the strategy recognizes the need to safeguard the rights of Indigenous peoples and local
+communities, avoid negative environmental and social impacts, and promote a gender equality and
+social inclusion approach. It calls for the integration of safeguards across REDD+ implementation, with
+emphasis on Free, Prior and Informed Consent (FPIC), equitable benefit sharing, and participatory
+governance.
+
+Action and Investment Plan (AIP)
+
+The Action and Investment Plan (AIP), finalized in April 2020, builds on a series of existing forest-
+related initiatives and intended actions, and translates the strategic vision of the NRS into concrete
+activities and investment priorities. Serving as a roadmap for REDD+ implementation from 2018 to
+2031, the AIP facilitates coordination among government agencies, development partners, and
+stakeholders.
+
+The AIP is organized around thematic areas and includes detailed cost estimates, implementation
+responsibilities, and financing mechanisms. The AIP promotes the NRS’s three strategic objectives
+through the following Strategies and its PaMs.26
+
+ SO1.-Improve management and monitoring of forest resources and forest land use
+
+ Strategy                                      Policy and Measure
+
+ 1.1 Strengthen management of forest           1.1.1   Demarcate and register PAs boundaries
+ conservation areas, such as protected areas   1.1.2   Prepare PAs Management Plans, including zoning
+ and flooded and mangrove conservation                 designations
+ areas                                         1.1.3   Develop and implement Forest Restoration Plans
+                                               1.1.4   Reactivate the National Committee for Conflict
+                                                       Resolution on PA Management to address land use
+                                                       conflicts
+
+
+
+26 As outlined in table 1 of the AIP
+
+
+
+                                                                                                         10
+1.2 Promote forest land tenure security       1.2.1   Identify and demarcate the boundaries of forest
+through forest land classification, zoning,           land areas (outside PAs)
+demarcation, and registration                 1.2.2   Clarify tenure rights in ELCs, CFs, CPAs; develop
+                                                      compliance monitoring procedures
+                                              1.2.3   Extend and link forest areas under protection
+                                                      through demarcation and improved management
+1.3 Strengthen law enforcement activities     1.3.1   Invest in human and material resources for forest
+to address unauthorized logging and                   law enforcement
+encroachment                                  1.3.2   Raise awareness for law enforcement among local
+                                                      authorities and communities
+1.4 Monitor the status of Economic Land       1.4.1   Extend 2012 ELC moratorium
+Concessions (ELCs) and Social Land            1.4.2   Develop guidelines on cancelled ELCs and
+Concessions (SLCs) for compliance with                reallocation to communities/IPs
+regulations and strengthen capacity for       1.4.3   Support community development in ELCs/SLCs
+effective monitoring
+1.5 Support harmonization of legal            1.5.1   Harmonize REDD+ policies with national
+frameworks for effective management of                development documents
+forest resources                              1.5.2   Support the revision of the National Forest
+                                                      Programme
+                                              1.5.3   Update/amend the Law on Forestry and National
+                                                      Forest Programme
+
+1.6 Strengthen regulatory framework and       1.6.1   Support the adoption and publication of the new
+capacity for social and environmental                 Environment and Natural Resources Code
+impact assessment and compliance              1.6.2   1.6.2 Train stakeholders on rights and procedures
+                                                      under the new code
+                                              1.6.3   1.6.3 Create/update regulatory framework for EIA
+                                                      implementation
+1.7     Strengthen capacity for data          1.7.1   Quantify forest by type, location, and extent
+management and establish decision support     1.7.2   Establish Forest Resource Management Information
+systems for the forest and land use sector            System (FRMIS)
+
+
+SO2.- Strengthen implementation of sustainable forest management
+
+2.1 Strengthen and scale up community-        2.1.1   Support and expand CPA, CF, FiA
+based forest management                       2.1.2   Expand livelihood opportunities linked to land use
+                                                      and incentives
+                                              2.1.3   Complete CPA Management Plans
+                                              2.1.4   Provide direct support to CPAs
+                                              2.1.5   Establish and operationalize new CPAs
+                                              2.1.6   Strengthen collaborative management with
+                                                      communities
+
+2.2 Engage and encourage the private          2.2.1   Raise awareness of the private sector on REDD+ and
+sector to implement alternative and                   environmental impacts
+sustainable supply chains from agro-          2.2.2   Develop commodity traceability systems
+industrial plantations, and to reduce         2.2.3   Set up real-time monitoring system linked to NFMS
+emissions
+2.3 Expand afforestation, reforestation and   2.3.1   Develop and implement Forest Restoration Plans
+restoration activities                        2.3.2   Create tree nurseries managed by women and
+                                                      youth
+2.4 Enhance timber supply and wood-based      2.4.1   Establish an institutional framework for
+energy sourced from community-based                   public/private investment
+forest management areas and private           2.4.2   Develop guidelines for planted forest management
+plantations to reduce pressure on forest
+areas
+
+                                                                                                           11
+ 2.5 Promote effective, equitable,             2.5.1Pilot forest land use projects with stakeholder
+ sustainable management and use of forests,         consultation
+ forest lands and non-timber forest         2.5.2   Implement EIAs in ELC forest areas
+ products                                   2.5.3   Develop an ecotourism strategy for PAs
+                                            2.5.4   Strengthen PA funding mechanisms
+                                            2.5.5   Institutionalize management effectiveness
+                                                    evaluations
+                                            2.5.6   Implement forest certification schemes
+                                            2.5.7   Pilot test forest management certification
+ 2.6 Identify and implement alternative and 2.6.1   Enable community exploration of livelihood
+ sustainable livelihood development                 activities
+ programmes for local communities most      2.6.2   Complete valuation of ecosystem services in priority
+ dependent on forest resources                      PAs
+                                            2.6.3   Train stakeholders in participatory tools
+                                            2.6.4   Conduct outreach and awareness for local
+                                                    authorities
+                                            2.6.5   Target CPAs for livelihood enhancement
+                                            2.6.6   Facilitate access to small business and microcredit
+ SO3.- Mainstream approaches to reduce deforestation, build capacity and engage stakeholders.
+ 3.1 Support mechanisms to mainstream          3.1.1   Establish an inter-ministerial group for forest
+ policies and measures that reduce                     coordination (MoE & MAFF)
+ deforestation in relevant government          3.1.2   Ensure coordination for REDD+ monitoring and
+ ministries and agencies                               enforcement
+                                               3.1.3   Clarify roles of MoE, MAFF, FiA
+ 3.2 Strengthen national and subnational       3.2.1   Review/streamline concession land allocation
+ capacity for improved coordination            3.2.2   Update cadastre to include forests
+ mechanisms for national land use policy and   3.2.3   Develop Centres for Capacity Development
+ planning
+ 3.3 Strengthen capacity, knowledge and        3.3.1   Identify and map relevant stakeholders
+ awareness of stakeholders to enhance their    3.3.2   Raise awareness on REDD+, climate change
+ contribution to reducing deforestation and    3.3.3   Build REDD+ capacities of responsible agencies
+ forest degradation
+
+ 3.4 Encourage public engagement,              3.4.1   Implement community land tenure security
+ participation and consultations in forestry   3.4.2   Establish platform for governance dialogue
+ and land use planning, and promote the        3.4.3   Organize local governance structures and build
+ involvement of multiple stakeholders                  capacity
+                                               3.4.4   Set up a national benefit-sharing system
+ 3.5 Strengthen capacity of academic and       3.5.1   Assess training needs and implement capacity
+ research institutions in training, research           development
+ and technology development associated         3.5.2   Support participation in regional/international
+ with forestry and land use                            learning
+                                               3.5.3   Strengthen R&D in government departments
+                                               3.5.4   Deliver technical training for staff
+ 3.6 Establish partnerships with               3.6.1   Improve research, networking and result
+ development partners in building                      dissemination
+ knowledge and human resources related to      3.6.2   Establish an institutional framework for Official
+ forestry, land use, and climate change                Development Assistance alignment with REDD+
+
+It is important to note for the SoI that some of these strategies involve direct interventions–meaning
+that they are specific, often local activities which result in a direct change in the carbon stock. Other
+actions are enabling, meaning that they are aimed at facilitating the implementation of direct
+interventions by putting in place the conditions–institutional or social–that will improve the likelihood
+
+
+
+
+                                                                                                           12
+of success of the direct interventions.27 The SoI will focus on the direct interventions, as they are linked
+to ‘on the ground’ implementation and direct impacts on communities and forests.
+
+The AIP also provides the foundational framework for accessing RBPs, including through the Green
+Climate Fund (GCF) and other climate finance mechanisms. Notably, in 2025, Cambodia is working on
+different fronts and with different financial sources to strengthen and scale up REDD+ readiness
+components. The RGC is actively working to fulfil all requirements under the GCF REDD+ RBP Policy
+approved in 2024. This marks a key milestone in advancing the country’s intention to submit a REDD+
+RBP proposal to access financial incentives for already achieved and verified outcomes.
+
+The preamble of the AIP also notes that AIP implementation will be guided by socially inclusive and
+gender responsive approaches that includes FPIC and Grievance Redress Mechanism (GRM). The
+National REDD+ Gender Group is part of institutional arrangements for AIP implementation and also
+has a seat within its consultative group.
+
+As of the end of the 2018–2022 period, implementation of REDD+ interventions under the AIP was
+ongoing, with a focus on institutional capacity building, community engagement, and piloting activities
+and safeguards application at the sub-national level. Due to the lack of continued funding, the AIP was
+not fully implemented for all activities outlined in the plan. As a result, the government has been
+exploring alternative sources of financing.
+
+Seeking to gain experience in implementing REDD+ components and to explore alternative sources of
+financing, Cambodia implemented some of the world’s first pilot REDD+ projects. The Keo Seima
+Wildlife Sanctuary (KSWS) project (VCS), for example, has evolved to the point of successfully selling
+carbon credits on the Voluntary Carbon Market (VCM).28 Resources raised have financed the
+protection of the Keo Seima Wildlife Sanctuary and supported surrounding communities, including
+developing livelihoods and land use plans and improving forest management. Besides the KSWS
+project, the Southern Cardamom Wildlife Sanctuary (VCS) and Tumring REDD+ projects (VCS) have
+also sold credits on the VCM, while the Prey Lang project is generating income through Japan’s Joint
+Crediting Mechanism (JCM).
+
+These experiences have spurred momentum in preparations for REDD+ and built a repository of
+knowledge in managing unique landscapes, such as flooded forests and mangroves. These are
+important sources of livelihood, food and income for local communities and offer high rates of carbon
+sequestration.
+
+
+REDD+ Nesting System
+
+Cambodia is among the pioneering countries developing a REDD+ “nested” regulatory framework. This
+refers to a regulatory system that applies common rules, management methods and safeguards to
+projects and programs within a jurisdiction to track and count emissions reductions under the
+
+
+
+27 Direct REDD+ intervenCons are acCons that immediately and measurably reduce forest loss or enhance forest carbon stocks. Examples
+
+include establishing protected areas, implemenCng sustainable forest management pracCces, supporCng alternaCve livelihoods that reduce
+pressure on forests, or direct payments for forest conservaCon. These intervenCons have clear, observable outcomes that can be directly
+linked to emission reducCons. Enabling REDD+ intervenCons are those that create the condiCons necessary for eﬀecCve forest conservaCon
+but don't directly prevent deforestaCon themselves. Examples include policy reforms, insCtuConal capacity building, land tenure clariﬁcaCon,
+governance improvements, or developing monitoring systems. While essenCal for long-term success, their impact on emissions is indirect
+and onen delayed.
+
+
+28 Under the VCS and CCB standards
+
+
+
+                                                                                                                                        13
+UNFCCC-led REDD+ mechanism. It aligns measurements across individual projects, areas of the
+country and by the national government. Defining how baselines and reference levels are set ensures
+that starting points are the same. Equal efforts receive equal rewards, and benefits are shared fairly.
+This greater transparency and environmental integrity are intended to send a positive signal to
+communities, local partners, international donors and markets, with high-quality carbon credits
+potentially opening doors to new streams of finance beyond national budgets and donor
+contributions.
+
+With the private sector, civil society and donors increasingly demanding high-integrity carbon, and the
+need to show high-integrity carbon increasing, Cambodia remains committed to achieving a nested
+country program. While progress was made during the reporting period, technical obstacles remain.
+
+RGC started the nesting process in 2018, involving consultations with government officials and
+technical specialists to design the system and develop a draft regulatory framework and other legal
+elements for nesting.29 These define carbon rights, set minimum standards, including social and
+environmental safeguards, and stipulate project general approval procedures as well as establish a
+national registry of projects linked to all emissions initiatives, including those under REDD+.
+
+At present, RGC, with technical assistance from UNDP, is implementing a nesting piloting project with
+technical services by Conservation International, Wildlife Conservation Society and Spatial Informatics
+Group. Key outputs will include an assessment of the current nesting framework, updates to its main
+components, the development of procedures and process handbook, which include safeguard
+components, and an MRV roadmap. These activities will be carried out through a series of
+consultations to disseminate information and collect input from relevant stakeholders.
+
+In the future, this work will guide progress toward fully realizing nesting system, which will be achieved
+as data becomes sufficiently robust and various functions such as registration and reporting on
+safeguards are fully institutionalized. The Prakas (Cambodia legal regulation) for implementing
+Nesting is currently under evaluation for endorsement by the MoE, pending the completion and
+assessment of the ongoing nesting system pilot and analysis of its main findings. Once the nesting
+system is in place, REDD+ projects are expected to routinely monitor and report progress in line with
+the guidelines that will spell out social and environmental safeguards and provisions for sharing
+project benefits, oversight mechanisms, and provisions for public engagement.
+
+2.5 REDD+ Policies and Measures (PaMs) and projects implemented in
+Cambodia between 2018-2022
+
+Cambodia implemented several significant REDD+ PaMs during 2018-2022, contributing to the three
+strategic objectives and strategies outlined in the Action and Investment Plan (AIP). These have been
+implemented through PaMs by government institutions (MoE, MAFF in particular, FA, FiA),
+development partners and NGO activities.
+
+As mentioned previously, for purposes of the SoI, which is meant to report on the implementation of
+REDD+ safeguards ‘on the ground’, the PaMs and projects being highlighted in this section are those
+with direct interventions, meaning with direct impacts on communities and forests.30
+
+
+
+
+29 Cambodia NesCng Report, 2022. hSps://cambodia-redd.org/wp-content/uploads/2022/11/NesCng-Report-Finalized-Report-ENG.pdf
+30 Relevant AIP acCviCes include: 1.1-1.4, 1.7, 2.1-2.6, 3.3
+
+
+
+                                                                                                                              14
+2.5.1 AIP’s strategies and PaMs applicable to 2018-2022
+
+Strategy 1.1: Strengthen management of forest conservation areas, such as protected areas and
+flooded and mangrove conservation areas
+
+The MoE led comprehensive forest conservation efforts by advancing the implementation of the
+National Environmental Strategy and Action Plan (NESAP)31, providing guidelines for delivery partners,
+and conducting natural resource management activities in protected areas. These efforts included
+improved patrolling and biodiversity conservation enforcement.
+
+In REDD+ projects (VCS and JCM), MoE served as the primary project proponent32. Additionally, MoE
+implemented activities to establish and manage new national parks and biodiversity corridors under
+the National Protected Area Strategic Management Plan (NPASMP) (2017). Initially, lands under MAFF
+were transferred to MoE for this purpose.
+
+The MoE also advanced the implementation of the Cambodian Sustainable Landscape Management
+and Ecotourism project (CSLEP) (2019-2027). The project aimed to improve the planning and
+management of PAs and CPAs while promoting ecotourism opportunities and improving Non-Timber
+Forest Product (NTFP) value chains in the Cardamom Mountain and Tonle Sap (CMTS) landscape.
+Furthermore, as a part of a robust information system and decision support mechanism, the
+Cambodian Environmental Management Information System (CEMIS) has been developed.
+
+Meanwhile, FiA/MAFF advanced the implementation of the Fishery Conservation Strategy, by
+providing guidelines and collaborating with development partners to conserve and manage fisheries
+conservation areas. This included efforts to protect and manage flooded and mangrove forests, as well
+as the enforcement of laws 33.
+
+The REDD+ Taskforce Secretariat (RTS) worked closely with FA/MAFF, FiA/MAFF and GDNPA/MoE to
+build sub-national institutions and local communities to implement sub-national REDD+ Pilot
+activities. These activities focused on testing safeguards and gender approach while protecting
+community forest, flooded forest, and protected areas; improving reforestation efforts, enforcing
+laws; and introducing biodigesters34.
+
+Finally, community-based REDD+ initiatives were implemented to empower indigenous peoples and
+forest-dependent local communities. These initiatives facilitated local engagement in forest
+governance, sustainable land use planning, and conservation activities35.
+
+Strategy 1.2: Promote forest land tenure security through forest land classification, zoning,
+demarcation, and registration.
+
+The Government of Cambodia continued the implementation of land classification systems within the
+framework of the National REDD+ Strategy (NRS). Demarcation of forest boundaries and registration
+of user rights in PAs progressed significantly.
+
+
+
+
+31 https://cambodia-redd.org/wp-content/uploads/2025/08/national-environment-strategy-and-action-plan_nesap_2016-2023-1.pdf
+32 See REDD+ project implementaCon partners listed above in secCon 2.3
+33 Development partners and NGOs collaborated with MAFF/FiA in implemenCng ﬁsheries conservaCon strategies across mulCple protected
+
+areas and community ﬁsheries sites.
+34 hSps://cambodia-redd.org/redd-implementaCon/redd-projects-based.html
+35 The UNDP SGP supported community-based REDD+ iniCaCves that empower indigenous peoples and forest-dependent communiCes,
+
+facilitaCng local engagement in forest governance, sustainable land use planning, and conservaCon acCviCes.
+
+                                                                                                                                15
+MoE promoted land demarcation and registry processes for securing land rights through REDD+
+projects, based on the Zoning Guidelines for the Protected Areas in Cambodia.36
+
+Strategy 1.3: Strengthen law enforcement activities to address unauthorized logging and
+encroachment.
+
+One of the key activities that contributed to lowering annual deforestation rates prior to, and
+continuing throughout, this reporting period was the sustained enforcement of the moratorium on
+new forest land encroachments and ELCs. This policy action directly curbed a major historical driver
+of deforestation, helping to reduce annual forest loss compared to baseline trends. In parallel, the
+government reclaimed forestlands from revoked ELCs, with arrangements made for their planning and
+sustainable management, including integration into the Protected Area system or allocation for
+community forestry initiatives. These efforts not only avoided emissions by preventing forest
+clearance but also created opportunities for local communities to gain secure access to forest
+resources under formal management structures, thereby aligning with safeguards on tenure rights
+and inclusive participation.
+
+Complementing these measures, forest patrols and species protection activities were prioritized in
+key biodiversity landscapes. Systematic documentation of enforcement actions—such as the
+prevention of illegal logging, wildlife trafficking, and encroachment—further strengthened monitoring
+and compliance. These combined interventions reduced deforestation pressures, safeguarded high-
+carbon ecosystems, and protected critical habitats, thus delivering significant climate, biodiversity,
+and social co-benefits.37
+
+Strategy 1.4: Monitor the status of Economic Land Concessions (ELCs) and Social Land Concessions
+(SLCs) for compliance with regulations and strengthen capacity for effective monitoring.
+
+Government agencies conducted comprehensive inspections of forest enterprises, compliance
+monitoring, and ELC-related permit regulation, helping to reduce illegal exploitation of natural
+resources while ensuring that access and use were more transparent and accountable. MAFF
+conducted detailed inspections of forest enterprises and enforcement measures against illegal logging
+and ELC boundary encroachment, which not only curbed deforestation pressures but also helped
+protect community access rights and reduce land conflicts. Permits supported regulated access to
+natural resources in protected areas, balancing conservation objectives with the legitimate livelihood
+needs of local and indigenous communities.
+
+MoE, through the Forest Carbon Partnership Facility project, enhanced the government's capacity to
+monitor land concessions at multiple levels and ensure compliance with environmental regulations38.
+
+
+
+
+36 WCS secured ICTs for mulCple villages in the Keo Seima Wildlife Sanctuary. The PaFF supported community forests, community ﬁsheries,
+
+and community protected areas across four provinces. RECOFTC supported the formalizaCon of CFs aligned with Cambodia's NFP. The UNDP
+SGP supported forest-dependent communiCes in PAs through the Community Land Titles process, facilitaCng local engagement with local
+authoriCes.
+37 WA operated the Cardamom Forest ProtecCon Program with joint patrols between NGO staﬀ, the MoE, and Military Police. WCS provided
+
+technical support for the naConal deployment of SMART in Cambodia. CFMCs acCvely reported unauthorized acCviCes to authoriCes.
+RECOFTC and UNDP SGP mainstreamed regular community patrols as part of their core acCvity to target CBFM communiCes that acCvely
+involve women and indigenous people
+38 WWF supported governmental eﬀorts to monitor the impact of ELCs on biodiversity conservaCon in the Eastern Plains Landscape. The
+
+FCPF Phase II project enhanced the government's capacity to monitor land concessions and ensure compliance with environmental
+regulaCons.
+
+                                                                                                                                   16
+Strategy 1.7: Strengthen capacity for data management and establish decision support systems for
+the forest and land use sector
+
+The government improved governance transparency through the rollout of the Financial Management
+Information System (FMIS) (2017) and Non-Tax Revenue Management Information System (NRMIS)
+systems for tracking environmental budgets and outcomes. The National Forest Monitoring System
+(NFMS) was regularly updated with satellite and field data.
+
+The government conducted analysis and early discussion about the implementation of the
+Environmental and Social Fund (ESF) (2016). In 2019, MoE implemented early warning systems in
+REDD+ zones to detect illegal forest clearing. In terms of SMART implementation, MoE provided
+technical oversight, coordination, and institutional support to integrate SMART into national forest
+and biodiversity monitoring frameworks.
+
+The MoE made significant progress in developing the CEMIS and the Information System and Decision
+Support (ISDS). These platforms serve as gateways to environmental data within protected areas,
+offering tools and information to support practitioners and decision-makers in promoting
+environmental protection, sustainable natural resource management, and biodiversity
+conservation39.
+
+Strategy 2.1: Strengthen and scale up community-based forest management
+
+One of the most significant activities that generated emission reductions in 2018 and in preceding
+years—and that continues to be a national priority today—has been the government’s systematic
+promotion of Community-based Forest Management (CBFM) across multiple natural resource sectors.
+Through MAFF implementation of the National Forest Program (2010-2029) was advanced the
+expansion of Community Forests was advanced, while the Strategic Planning Framework for Fisheries
+(SPFF) supported the scaling-up of Community Fisheries. In parallel, the MoE implemented the
+Protected Area Strategic Management Plan to strengthen Community Protected Areas (CPA), ensuring
+that forest-dependent communities became both custodians of natural resources and beneficiaries of
+their sustainable management.
+
+To operationalize these frameworks, government agencies provided guidelines for delivery partners
+to establish and develop these communities in their respective jurisdictional areas. These included
+procedures for community legalization, development of community management plans, and technical
+support for governance structures that empower local people to make forest management decisions.
+From a safeguard’s perspective, these interventions directly enhanced tenure security, improved
+participation of marginalized and indigenous groups, and increased accountability in forest
+governance.
+
+In addition, the Ministry of Land Management, Urban Planning and Construction (MLMUPC)
+implemented the Land Law 2001 targets for the Indigenous People Communal Land Title (IP-CLT).40 By
+
+
+
+39 WCS provided technical support for the development and expansion of the SMART monitoring system, including technical training to PDoE
+
+staﬀ. RECOFTC supported CF/CPA commiSees to use tools like Telegram and Excel for record-keeping and outreach in communiCes engaged
+in monitoring acCviCes. Under the USAID GPL project, communiCes trained by REDD+ submit 50 formal reports about forest crimes per
+month to the MoE using SMART applicaCon.
+40 RECOFTC operated the Community Forestry Credit Scheme providing ﬁnancial support to community forest programs and supported
+
+communiCes to prepare and implement CFMPs. The PaFF iniCaCve supported CBNRM groups and MoE in collaboraCon with Swiss Agency
+for Development and CooperaCon (SDC), Swedish InternaConal Development CooperaCon Agency (Sida), IUCN Netherlands, and German
+Federal Ministry for Economic CooperaCon and Development (BMZ). UNDP SGP and CBR+ provided ﬁnancial support to CSOs (CF, CFi, CPA)
+to prepare and implement community management plans, including demarcaCon and patrolling, reforestaCon, ﬁre prevenCon, promoCng
+renewable energy, and livelihood improvement acCviCes.
+
+                                                                                                                                    17
+formalizing collective rights to ancestral domains, the government not only safeguarded indigenous
+peoples’ cultural and livelihood dimensions but also created strong incentives for sustainable land
+stewardship and long-term forest conservation.
+
+Strategy 2.2: Engage and encourage the private sector to implement alternative and sustainable
+supply chains from agro-industrial plantations and to reduce emissions
+
+The Government launched and implemented Cambodia's Roadmap for Sustainable Consumption and
+Production (2022-2035), which provides guidelines linking sustainable production practices with
+ecotourism activities in protected areas while promoting sustainable non-timber forest product
+production41.
+
+Strategy 2.3: Expand afforestation, reforestation, and restoration activities.
+
+MAFF and MoE developed guidelines and promoted private forest plantations on state land,
+encouraging investment in sustainable timber and fuelwood species to boost forest cover and improve
+livelihoods. In collaboration with FAO, MoE implemented the Forest and Landscape Restoration
+Mechanism (FLRM) through pilot projects, capacity building initiatives, and effective monitoring tools
+for the sustainable restoration of degraded forests and community areas.
+
+The Government supported CBFM, including CF, CFi, and CPA, by expanding local forest management
+rights and increasing the number of community forest sites, empowering communities to manage and
+protect resources. Building on this foundation, Cambodia has prioritized afforestation, reforestation,
+and restoration (ARR) to complement CBFM and address declining forest cover. Additionally,
+government agencies worked closely with international partners like AFoCO and GLURI to promote
+the plantation of native tree species through public-private partnerships, thereby strengthening
+reforestation efforts and enhancing environmental awareness.42
+
+Strategy 2.4: Enhance timber supply and wood-based energy sourced from community-based forest
+management areas and private plantations to reduce pressure on forest areas.
+
+The Government established limits for annual forest harvesting through a bidding process to supply
+domestic timber demand. Multi-actor cooperation by MoE/RGC on sustainable timber activities at the
+community level was conducted through engagement with local stakeholders and key provincial
+partners43.
+
+Strategy 2.5: Promote effective, equitable, sustainable management and use of forests, forest lands,
+and non-timber forest products
+
+Cambodia continued the implementation of its National Biodiversity Strategy and Action Plan (NBSAP)
+2016-2023. Different CBFM models were established, including Community Conservation Forestry and
+
+
+
+
+41 ImplementaCon of the IBIS Rice iniCaCve co-operated by MoE and WCS. Everland represented a porrolio of REDD+ projects in Cambodia
+
+and collaborated with the government to scale conservaCon eﬀorts. WWF promoted sustainable supply chains through its raSan project,
+collaboraCng with agro-industrial stakeholders to promote sustainable sourcing pracCces, reducing pressure on natural forests.
+42 RECOFTC supported silviculture, forest ﬁre control, and reforestaCon in CFs across 10 provinces. Tula worked with RECOFTC to apply a
+
+successive forestry restoraCon model successfully used in Myanmar. CI supported reforestaCon projects in degraded areas, contribuCng to
+carbon sequestraCon and habitat restoraCon. UNDP SGP and RTS supported reforestaCon in CF, CFi, and CPAs across their grantee sites.
+43 RECOFTC implemented the "PiloCng Sustainable Timber HarvesCng in CF" project aimed at strengthening legal, sustainable Cmber use.
+
+Sustainable Cmber harvesCng was piloted in Preah Vihear and Stung Treng (2019-2022), promoCng legal forest use within management
+plans. Community-Based ProducCon Forest pilots combined community forestry with responsible commercial forestry acCviCes. ADB
+provided technical assistance to improve the producCvity of community-managed forests, ensuring sustainable Cmber supply.
+
+                                                                                                                                   18
+Community Protected Areas44.
+
+Strategy 2.6: Identify and implement alternative and sustainable livelihood development
+programmes for local communities most dependent on forest resources
+
+Cambodia's Minister of Environment acknowledged the dependency of many Cambodians on forest
+resources and the need for sustainable alternatives. During 2018-2022, the government promoted
+multiple livelihood alternatives, including ecotourism, NTFP enterprises, and eco-farming.45
+
+Strategy 3.3: Strengthen the capacity, knowledge, and awareness of stakeholders to enhance their
+contribution to reducing deforestation and forest degradation
+
+The Government provided stakeholders with REDD+ information through various communication
+channels, ensuring the inclusion of women and marginalized groups in the management of the REDD+
+readiness process.46 The REDD+ Taskforce Secretariat organized over 100 REDD+ related awareness-
+raising events, training sessions, workshops, and public consultation meetings at both national and
+sub-national levels.47
+
+While all these PaMs contributed to Cambodia’s overall conservation and improved forest
+management, challenges persist in fully integrating and streamlining them consistently within the
+National REDD+ program. Further work is required to assess the impact of these initiatives on curbing
+deforestation and to attribute results effectively. Additionally, reporting on these efforts is not
+currently aligned with a framework compatible with REDD+ safeguards, which will involve addressing
+these challenges during SIS operations. Integrating these programs into the broader National REDD+
+Programme would be a critical step toward establishing a fully functioning national system.
+
+2.5.2. REDD+ Projects
+
+REDD+ pilot projects by MoE and MAFF under FCPF
+
+During 2018-2022, the RTS, through a collaboration between the MoE and the MAFF, also
+implemented three REDD+ pilot projects to test at the community level the REDD+ interventions and
+the national safeguards framework.
+
+•    The REDD+ Pilot Project in Sarsar Sdam Community Fishery, Siem Reap Province. It focused on
+     integrating REDD+ with community-managed fisheries and flooded forest in the Tonle Sap
+     floodplain and aimed to reduce deforestation and degradation of flooded forests surrounding the
+     lake by strengthening community tenure, restoring degraded habitats, enhancing livelihoods
+     through sustainable fishing practices, and supporting renewable energy-efficient biodigester
+
+
+44 UNDP SGP funded projects that developed value chains for non-Cmber forest products, enhancing livelihoods and forest conservaCon.
+
+RECOFTC focused on helping local communiCes and government establish legal community forestry sites and ensure their long-term
+economic viability. PaFF supported communiCes to develop and implement management plans for their respecCve areas. WWF's raSan
+project worked across the Greater Mekong region to promote systems of sustainable raSan harvest and producCon.
+45 The Southern Cardamom REDD+ project constructed water wells with solar energy panels. WA iniCated community-based ecotourism in
+
+the Cardamom Mountains, oﬀering alternaCve incomes and reducing reliance on forest exploitaCon. The Keo Seima REDD+ project showed
+improvements in local livelihood assets including natural, physical, human, ﬁnancial, and social capital. KSWS beneﬁt-sharing iniCaCves
+focused on women's empowerment through scholarships for girls, savings groups, and household training. Community-based alternaCve
+livelihood programs were implemented to provide sustainable income sources. The ADB BCCP provided alternaCve livelihood opCons.
+46 More informaCon provided under safeguard B reporCng.
+47 RECOFTC conducted REDD+ awareness events, including organizing an event on REDD+ SIS with the NGO Forum Cambodia and NaConal
+
+REDD+ Secretariat. In 2010, RECOFTC began a naConal community forestry capacity-building needs assessment. The PaFF iniCaCve-built
+capaciCes among communiCes and government agencies to implement community-based approaches to sustainable resource management.
+Over 600 awareness sessions, training events, and public consultaCons were conducted under BCCP.
+
+                                                                                                                                    19
+     technology. The project supported community capacity building, resource mapping, and piloting
+     co-management agreements.
+•    The REDD+ Pilot Project in Samroang Community Forestry, Pursat Province. Located within a
+     community forestry site managed under MAFF, this project promoted sustainable forest
+     management through community participation. Activities included supporting CF legalization and
+     establishing a management plan, forest patrols, fire prevention, and the development of
+     alternative livelihoods to reduce pressure on forest resources, as well as supporting biodigesters.
+•    The Pilot REDD+ Project in Phnom Kulen National Park, Siem Reap Province. This project
+     operated in a protected area under MoE jurisdiction, aiming to test REDD+ implementation in a
+     national park context. It addresses challenges such as encroachment, illegal land clearing,
+     restoring degraded forest and agricultural expansion, while strengthening park zoning,
+     management plan, and community co-management. The project also supports biodiversity
+     monitoring, environmental education, and community engagement in conservation activities.
+
+REDD+ projects by project developers
+
+Perhaps the most significant development in Cambodia’s REDD+ programming from 2018 to 2022 was
+the government’s decision to promote and support REDD+ projects to gain practical experience. This
+approach addresses forest and land policy frameworks by translating them into concrete actions on
+the ground and enhancing the performance of its leading carbon sequestration projects, all of which
+generated significant benefits and revenue. The focus on VCM pilot REDD+ projects and the bilateral
+offset project (JCM), represents a strategic response by RGC to carry out REDD+ interventions
+effectively on the ground while leveraging financing from the private sector. It is important to note
+that the MoE remains the official owner and overseer of these projects.
+
+•    WCS and Keo Seima: WCS has supported conservation efforts in the Keo Seima Wildlife Sanctuary
+     since 2002, and since 2010 has worked to develop the Sanctuary’s potential as a REDD+ project.
+     In 2016 the project achieved a major milestone, becoming the first REDD+ project in the country
+     to issue carbon credits.48 In total, the project has generated 18,874,423 carbon offset credits
+     through December 2021.49 All of Keo Seima’s credits have been verified by the Verified Carbon
+     Standard and the Climate, Community and Biodiversity Standards.
+
+•    Conservation International and Prey Lang: Managed by Conservation International, the Northern
+     Prey Lang landscape became operational as a REDD+ Project in 2018. Unlike the Keo Seima and
+     Southern Cardamom projects that ostensibly seek buyers on the open market, the Prey Lang
+     project is registered under Japan’s Joint Crediting Mechanism (JCM) and is jointly implemented by
+     Conservation International, the Ministry of Environment, and Mitsui, Ltd. In total, the project has
+     generated 612,525 tons of carbon-dioxide equivalent offset credits through December 202350.
+
+•    Wildlife Alliance and the Southern Cardamom: Building on its longstanding engagement in the
+     Southern Cardamom landscape, in 2015, Wildlife Alliance launched the area’s REDD+ project, with
+     the first credits being sold in December 2018.51 As of June 2023, the Southern Cardamom REDD+
+     Project had issued over 27.6 million carbon credits. All the Southern Cardamom credits have been
+
+
+48 WCS website, 2016.    https://newsroom.wcs.org/News-Releases/articleType/ArticleView/articleId/9125/Cambodias-Keo-Seima-Wildlife-
+Sanctuary-Sells-First-Carbon-
+Credits.aspx#:~:text=Cambodia's%20Keo%20Seima%20Wildlife%20Sanctuary%20Sells%20First%20Carbon%20Credits.&text=Phnom%20Pe
+nh%2C%20Cambodia%20(July%2022%2C%202016)%20–,encompasses%20a%20total%20area%20of%20292%2C690%20hectares
+49 Arbor Day Foundation website. https://www.arborday.org/carbon/projects/keo-seima-wildlife-sanctuary
+50JCM website: https://www.jcm.go.jp/projects/92
+51 Wildlife works website:
+
+https://www.wildlifeworks.com/timeline#:~:text=2015%20*%20FEBRUARY.%20Launched%20Stand%20for%20Trees%2C,forests%20to%2
+0fight%20climate%20change.%20*%20APRIL.
+
+                                                                                                                                 20
+    verified by the Verified Carbon Standard and the Climate, Community and Biodiversity Standards.
+
+•   Wildlife works and Tumring REDD+ Project: Initiated in 2015, is a collaborative effort between
+    the FA and the Korea Forest Service, with technical support from Wildlife Works. Spanning
+    approximately 67,000 hectares in Kampong Thom province, the project aims to reduce emissions
+    from deforestation and forest degradation, protect biodiversity, and support local communities
+    through sustainable land use and alternative livelihoods.
+
+Since 2022 several other REDD+ projects are also in various stages of REDD+ preparedness work.
+
+
+
+
+                                                                                                 21
+

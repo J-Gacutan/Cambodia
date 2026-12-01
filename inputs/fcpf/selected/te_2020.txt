@@ -1,0 +1,1597 @@
+=== PDF PAGE 3 ===
+F     COMPONENT 3: REFERENCE EMISSIONS LEVEL/REFERENCE LEVEL ..................................................................... 26
+      F.1        Sub-component 3a Improved subnational capacity for REDD+ implementation .........................................26
+
+G     COMPONENT 4: MONITORING SYSTEM FOR FOREST AND SAFEGUARDS ........................................................... 27
+      G.1        Sub-component 4a: National Forest Monitoring System ............................................................................27
+      G.2        Sub-component 4b Information System for Multiple Benefits, Other Impacts, Governance, and Safeguards
+                 28
+
+PART 4. CONCLUSIONS, RECOMMENDATIONS AND LESSONS LEARNED ..................................................................... 30
+
+H     Conclusions ........................................................................................................................................................ 31
+
+CONCLUSIONS RELATED TO FCPF-II PROJECT IMPLEMENTATION ................................................................................................ 31
+
+CONCLUSIONS RELATED TO REDD+ READINESS ASSESSMENT (FEEDBACK TO THE RGC) .................................................................... 31
+
+I     LESSONS ............................................................................................................................................................. 34
+
+PART 5. ANNEXES TO THE TERMINAL EVALUATION .................................................................................................... 36
+
+Annex 1.         FCPF Output Status as of June 2020 ....................................................................................................... 45
+
+Annex 2.         Annex 2 Evaluation Criteria Matrix ........................................................................................................ 45
+
+Annex 3.         Draft Extension Proposal ....................................................................................................................... 49
+
+Annex 4.         List of Stakeholders Consulted ............................................................................................................... 53
+
+Annex 5.         List of Documents Reviewed .................................................................................................................. 55
+
+Annex 6.         Code of conduct signed by the evaluator ............................................................................................... 58
+
+
+List of Tables
+Table A-2        Summary Overview of R-PP Progress ............................................................................................. ix
+Table C-1         Detailed Status of Activity Implementation ................................................................................... 8
+Table C-2        Self-Assessment – June 2020......................................................................................................... 14
+
+
+List of Figures
+Figure A-1           Cambodia R-PP Key Achievements ........................................................................................... viii
+Figure C-1           Project Organisational Structure ............................................................................................... 11
+Figure C-2           Budget allocation per activity .................................................................................................... 11
+Figure C-3           Budget vs Expenditure (2017 to 2020) ...................................................................................... 12
+Figure C-4           Original budget against expenditure to date ............................................................................ 12
+Figure D-1           Draft Institutional arrangements for REDD+ implementation phase ........................................ 16
+Figure E-1           Draft Financial Architecture for REDD+ implementation .......................................................... 24
+Figure G-1           Functions of the NFMS .............................................................................................................. 27
+
+
+
+                                                                             11/19/2020
+                                                                                                                                                                                 ii
+=== PDF PAGE 4 ===
+                                      ACRONYMS
+AFOLU      Agriculture, Forestry and Other Land Use
+AIP        Action and Investment Plan
+BUR        Biennial Update Report
+CAM-REDD   The Project for Facilitating the Implementation of REDD+ Strategy and Policy
+CBR+       Community Based REDD+
+CCCA       Cambodia Climate Change Alliance
+CF         Community Forestry
+CFi        Community Fishery
+CG         Consultation Group
+CI         Conservation International
+COP        Conference of the Parties of the UNFCCC
+CPA        Community Protected Area
+CSOs       Civil Society Organizations
+EGR        Environmental Governance Reform
+EIA        Environmental Impact Assessment
+ELCs       Economic Land Concessions
+ESMF       Environmental and Social Management Framework
+FA         Forestry Administration
+FAO        Food and Agriculture Organization of the United Nations
+FCPF       Forest Carbon Partnership Facility
+FGRM       Feedback and Grievance Redress Mechanism
+FiA        Fisheries Administration
+FIP        Forest Investment Programme
+FREL       Forest Reference Emission Level
+FRL        Forest Reference Level
+GCF        Green Climate Fund
+GDANCP     General Department of Administration for Nature Conservation and Protection
+GEF        Global Environment Facility
+GG         Gender Group
+GHG        Greenhouse Gas
+GRM        Grievance Redress Mechanisms
+HACT       Harmonized Approach to Cash Transfer
+IPCC       Intergovernmental Panel on Climate Change
+IPs        Indigenous Peoples
+JICA       Japan International Cooperation Agency
+LDCF       Least Developed Countries Fund
+LULUCF     Land Use, Land-Use Change and Forestry
+MAFF       Ministry of Agriculture, Forestry and Fisheries
+M&E        Monitoring and Evaluation
+
+
+                                           11/19/2020
+                                                                                          iii
+=== PDF PAGE 5 ===
+MoE       Ministry of Environment
+MoWA      Ministry of Women’s Affairs
+MRT       Mid-Term Review
+MRV       Measurement, Reporting and Verification
+NCSD      National Council for Sustainable Development
+NDC       Nationally Determined Contribution
+NFI       National Forest Inventory
+NFMS      National Forest Monitoring System
+NFP       National Forest Programme
+NGO       Non-Governmental Organization
+NPASMP    National Protected Areas Strategic Management Plan
+NRM       Natural Resource Management
+NRS       National REDD+ Strategy
+NRTF      National REDD+ Taskforce
+NSC       National Steering Committee
+NSSF      National Social Security Fund
+PAMs      Policies and Measures
+PEB       Project Executive Board
+PF        Partnership Forestry
+PFSP      Production Forests Strategic Plan
+RBP       Results Based Payments
+RECOFTC   Center for People and Forests
+REDD      Reducing Emissions from Deforestation and Forest Degradation
+REDD+     Reducing Emissions from Deforestation and Forest Degradation plus conservation,
+          sustainable forest management and enhancement of carbon stocks
+REL       Reference Emission Level (also called the REDD+ Baseline or Reference Scenario)
+RGC       Royal Government of Cambodia
+R-PP      Readiness Preparation Proposal
+RTS       REDD+ Taskforce Secretariat
+TE        Terminal Evaluation
+SEA       Strategic Environmental Assessment
+SES       Social and Environmental Standards
+SESA      Strategic Environmental and Social Assessment
+SIS       Safeguards Information System
+SOI       Summary of Information
+SPFCM     Strategic Plan for Fisheries Conservation and Management
+UNDP      United Nations Development Programme
+UNEP      United Nations Environment Programme
+UNFCCC    United Nations Framework Convention on Climate Change
+UN-REDD   United Nations REDD+ Initiative
+USAID     United States Agency for International Development
+WCS       Wildlife Conservation Society
+
+
+                                          11/19/2020
+                                                                                            iv
+=== PDF PAGE 6 ===
+                                  EXECUTIVE SUMMARY
+  i.   This document presents the Terminal Evaluation (TE) findings of the implementation of the
+       World Bank´s Forest Carbon Partnership Facility (FCPF) Readiness Additional Grant (FCPF-II) and
+       an overall assessment of the status of REDD+ in Cambodia. The purpose of the TE is to assess: (i)
+       the performance of the project in terms of its relevance, effectiveness and efficiency (outputs
+       and results); (ii) sustainability and up-scaling of results; and (iii) the actual and potential impact
+       stemming from the project. The TE also assesses the status and progress of the Cambodia´s
+       Readiness Preparation Proposal (R-PP 2011) based on the FCPF Readiness Assessment
+       Framework (2013).
+ ii.   The Royal Government of Cambodia (RGC) officially endorsed REDD+ in 2009 as a crucial strategy
+       to tackle the alarming trend of deforestation and to improve the livelihoods of forest dependent
+       communities. For the last decades, Cambodia has undergone rapid economic development. As a
+       result, its natural resources including forests have been under growing pressure. Cambodia’s
+       forest cover declined from 57% in 2010 to 44% in 2018 (RGC 2017). The main objective of REDD+
+       is to incentivize developing countries to reduce emissions from deforestation and forest
+       degradation; to foster the conservation and sustainable management of forests; and to promote
+       the enhancement of forest carbon stocks.
+iii.   The Cambodia REDD+ process has been guided by a Roadmap approved in September 2010,
+       covering six main components of REDD+ Readiness: 1. Management of National REDD+
+       Readiness, 2. Consultation, stakeholder engagement and awareness raising, 3. Development and
+       selection of REDD+ strategies, 4. Implementation framework (including benefit sharing and
+       safeguards), 5. Development of the Reference Scenario against which performance will be
+       measured, and 6. Development of a monitoring system for the national Measurement, Reporting
+       and Verification (MRV) of emissions reductions.
+iv.    Since 2009, Cambodia’s national REDD+ readiness efforts have been supported by numerous
+       initiatives. These include the UN-REDD Programme, the Readiness Fund of the FCPF, CAM-REDD
+       (Japan), and USAID’s Lowering Emissions from Asia’s Forests (LEAF) programme.
+ v.    The RGC received two grants from the FCPF to support REDD+ Readiness process. The first grant
+       of USD 3.8 million (FCPF-I) started in 2013 and ended in 2017. Following a mid-term review (MTR)
+       of the FCPF-I and a request for additional funding in September 2016, the RGC was granted an
+       additional USD 5 million grant (FCPF II) which was signed in September 2017.
+
+                                  EVALUATION METHODOLOGY
+vi.    The evaluation has two parts. The first part focuses on FCPF-II outputs and assesses: i) the
+       performance of the project in terms of its relevance, effectiveness and efficiency (outputs and
+       results); (ii) sustainability and up-scaling of results; (iii) the actual and potential impact stemming
+       from the project.
+             •    Output 1: Strengthening of REDD+ management arrangements.
+             •    Output 2: Development of NRS Action (or Investment) Plan(s) and other relevant enabling
+                  policy instruments for REDD+.
+             •    Output 3: Enhancement of subnational capacities for REDD+ planning.
+             •    Output 4: Monitoring system designed for REDD+ with capacity for implementation.
+vii.   The assessment was based on data available at the time of the evaluation and on discussed
+       outputs delivered by the project from the time of inception, in July 2017, until the time of closure
+       in December 2020. The assessment involved a documentary review of relevant documents, such
+
+
+                                                   11/19/2020
+                                                                                                                 v
+=== PDF PAGE 7 ===
+        as studies related to the country's context and situation, project documents, progress reports
+        and other evaluation reports and discussions with senior management and staff from the
+        General Department of Administration for Nature Conservation and Protection (GDANCP) of the
+        Ministry of the Environment (MoE); the Forestry Administration (FA); and the Fisheries
+        Administrations (FiA) of the Ministry of Agriculture, Forestry and Fisheries (MAFF); and UNDP as
+        well as semi-structured virtual interviews with key informants, stakeholders and participants
+        included in the Annexes. The evaluation required an in-country mission, but this was not possible
+        due to travel restrictions and border closures due to the COVID-19 pandemic.
+viii.   The second part of the evaluation assesses progress against FCPF Readiness Assessment
+        Framework 2013 progress indicators. This means that the evaluation considers the progress
+        against the R-PP and provides commentary on each of the 34 progress indicators, thus covering
+        both FCPF-I and FCPF-II.
+
+                                              KEY FINDINGS
+ ix.    Project Strategy: The FCPF-II project´s four outputs are highly relevant and were formulated
+        following a comprehensive and consultative MTR, which identified priority gaps in the RGC´s R-
+        PP progress. Strengthening of REDD+ institutional arrangements (Output 1) needed continued
+        support.
+  x.    FCPF-II outputs enabled the RGC to make further progress in implementing its R-PP by continuing
+        to build important components. Firstly, the continued efforts to strengthen the REDD+
+        institutional setting contributes to a long-term capacity for operationalizing the NRS. Secondly,
+        the preparation of the NRS Action and Investment Plan (NRS-AIP) for the implementation of the
+        NRS to 2026 enables the RGC to prioritize and guide resource mobilization to fund and achieve
+        REDD+ objectives and Nationally Determined Contribution (NDC) commitments. Among
+        government institutions, there has been progressive understanding of policy gaps and the need
+        to enhance cross-sectoral policy coherence and coordination, and this is reflected in the NRS-
+        AIP.
+ xi.    The FCPF-II also supported components of the NFMS, conceptualization of the REDD+
+        implementation framework at the subnational level, and the Safeguards Information System
+        (SIS). Work in these thematic areas will continue beyond the FCPF grant, but the grant has been
+        instrumental in initiating the development of important aspects such as rules and procedures for
+        registration of REDD+ projects into a National REDD+ Project Database, phased development of
+        the nesting approach and assessment of the Forest Reference Level (FRL) allocation.
+xii.    The FCPF-II results framework was presented in a clear and concise manner, based on a
+        comprehensive assessment that looked at the RGC´s national economic development priorities,
+        NRS strategic objectives and remaining gaps in the R-PP. It clearly identified the critical risks and
+        assumptions. Important assumptions included government ownership, commitment to facilitate
+        the institutionalization of policies and legal instruments formulated under the project and
+        functional and operational capacity to implement the project. These assumptions remain valid
+        and will continue to be important with regards to the sustainability of outputs supported by the
+        FCPF grant.
+xiii.   Progress Towards Results: Under Output 1, support to the REDD+ Taskforce and technical teams
+        was delivered according to plan. This will continue until December 2020. Under Output 2,
+        significant achievements include the preparation of a draft Action and Investment Plan (AIP) for
+        the implementation of the NRS, the development of an Action Plan for mainstreaming gender
+        considerations during REDD+ implementation as well as the development of the SIS. The design
+        of a Regulatory Framework and Financial Mechanism for REDD+ implementation has been
+        initiated and will continue beyond the project.
+
+
+                                                   11/19/2020
+                                                                                                                vi
+=== PDF PAGE 8 ===
+xiv.    The AIP details the concrete actions and related investments required for the implementation of
+        the NRS, prioritizing the various medium and long-term activities and areas targeted for
+        intervention. The base implementation cost is USD 154 million. Phase I (2017-2021) requires USD
+        73.3 million and Phase II (2022-2026) requires USD 47.5 million. A further USD 33.3 million is
+        required to complete implementation of the National Protected Areas Strategic Management
+        Plan (NPASMP), Production Forests Strategic Plan (PFSP), and Strategic Plan for Fisheries
+        Conservation and Management (SPFCM).
+ xv.    Activities under Output 3 are still ongoing, except support for Community based REDD+ through
+        Community Protected Areas (CPAs) and Community Forests (CFs), and the guideline and manual
+        for the Protect Area Management Plans (PAMP). The ongoing activities include the formulation
+        of the nested system for REDD+ implementation, which was not in the original signed Project
+        Document, but has been subsequently added as a key strategic inclusion to the project.
+        Implemented pilot projects, continuing beyond the FCPF-II project, are expected to be completed
+        by the end of December.
+xvi.    Activities under Output 4 are also partially complete and will continue beyond December 2020.
+
+
+ Output/Outcome and Description of Target                                                                 Status
+ Output 1: Strengthening of REDD+ management arrangements
+ 1.1 Support for National REDD+ readiness coordination mechanisms                                         Ongoing
+ 1.2 Capacity building and training for REDD+ implementation                                              Complete
+ 1.3 Stakeholder engagement and communication                                                             Ongoing
+ Output 2: Development of the NRS Action (or Investment) Plan and enabling policy instruments for REDD+
+ 2.1 Development of NRS Action (or Investment) Plan and policy support for government agencies            Complete
+                                                                                                          Partially
+ 2.2 Development of a Safeguards Information System including Grievance Redress Mechanisms (GRM)          Complete
+ 2.3 Development of elements for the participation in GCF pilot for REDD+ Results-based payments and      Partially
+ other resource mobilization for REDD+ implementation                                                     Complete
+ Output 3: Enhancement of sub-national capacities for integrated NRM planning for REDD+
+ 3.1 Development of subnational management plans for NRM and REDD+
+ (3.1.1 Development of a “Nested System” for REDD+ implementation in Cambodia) – (introduced in           Ongoing
+ 2019).
+ 3.2 Support for Community based REDD+ through CPAs, CFs and collaborative management (financed
+                                                                                                          Complete
+ by the UN-REDD CBR+)
+ Output 4: Monitoring system designed for REDD+ with capacity for implementation
+ 4.1 Strengthening of National MRV Technical Team and national capacity                                   Ongoing
+ 4.2 Support for Nationally derived Activity Data, Emission Factors, GHG estimates for LULUCF/AFOLU       Partially
+ sector improved, and reporting                                                                           Complete
+ 4.3 Capacity building for monitoring impacts of REDD+ interventions                                      Ongoing
+
+                        PROJECT IMPLEMENTATION AND ADAPTIVE MANAGEMENT
+xvii.   FCPF-II project governance arrangements, financial management, and monitoring and evaluation
+        were based on those set up during FCPF-I, which made the implementation simpler and effective
+        and efficient due to the continuity provided by the Program Executive Board, National REDD+
+        Taskforce and Secretariat, the four technical teams (focused on safeguards, benefit sharing,
+
+
+
+                                                    11/19/2020
+                                                                                                                      vii
+=== PDF PAGE 9 ===
+         demonstration and MRV/REL), the Consultation Group (CG), and the Gender Group (GG). All
+         continued their roles from FCPF-I.
+xviii.   The project team prepared annual workplans, internal UNDP Country Office quarterly and annual
+         reports, and UNDP annual progress reports to the FCPF for Cambodia. The RGC prepared annual
+         progress reports submitted to the FCPF. These reports were cited during this evaluation and each
+         report adequately outlined the progress against baseline and targets, including financial
+         expenditure. However, it was observed that the multi-layered delivery arrangements resulted in
+         multiple reports with duplicate information. Hence, there is some overlap and redundancy that
+         could have been avoided. The reports include the UNDP Annual Report, FCPF Grant Report, and
+         UNDP Quarterly Report. There are also additional indicator monitoring reports that the
+         evaluation cited but the purpose of these reports is not entirely clear.
+
+                                       R-PP PROGRESS ASSESSMENT
+ xix.    The purpose of the review is primarily to assess both progress and achievements of REDD+
+         Readiness in the country using the Readiness Assessment Framework 2013, which consists of a
+         set of 34 readiness criteria, distributed under the four main readiness components, and their
+         respective sub-components. This assessment describes a chronology of events, processes and
+         achievements, as well as international aid that has supplemented efforts of the RGC toward
+         REDD+ Readiness.
+
+                                         KEY ACHIEVEMENTS
+  xx.    The RGC´s has achieved key REDD+ Readiness milestones, and this should be recognized. The
+         NRS was formulated and endorsed in 2017, followed by a draft Action and Investment Plan for
+         implementing the NRS. The RGC prepared a Strategic Environmental and Social Assessment
+         (SESA), the Environmental and Social Management Framework (ESMF), a SIS framework, the First
+         Summary of Information (SoI) (submitted to UNFCCC in October 2019), the development of the
+         Action Plan for Mainstreaming Gender into Cambodia’s REDD+ Actions and Investment Plans, a
+         forest reference level (submitted to the UNFCCC in January 2017), the BUR (submitted to
+         UNFCCC in August 2020), and a REDD+ Technical Annex (submitted in September 2020). The
+         timeline graphic below summarizes the key milestones achieved under the Cambodia R-PP to
+         date.
+                       Figure A-1      Cambodia R-PP Key Achievements
+
+
+
+
+                                                  11/19/2020
+                                                                                                            viii
+=== PDF PAGE 10 ===
+ xxi.     The NRS proposed three strategic objectives to address the drivers and underlying causes of
+          deforestation and forest degradation. Strategic Objective 1 focuses on actions to improve the
+          effectiveness of monitoring the utilization of forest resources and land management. Strategic
+          Objective 2 focuses on encouraging the implementation of sustainable forest management
+          activities while Strategic Objective 3 focuses on promoting stakeholder participation, enhancing
+          capacities, knowledge, and awareness to implement the national strategy. These objectives
+          support national economic development strategies and measures to address, mitigate and adapt
+          to the impacts of climate change outlined in the country´s NDC.
+xxii.     The indicators in the table below illustrate the progress made since the MTR in 2016.
+                 Table A-1       Summary Overview of R-PP Progress
+                          R-PP Components, Sub-components, and Progress Indicators        MTR             TE
+
+            1     Readiness Organization and Consultation
+            1a    National REDD+ Management Arrangements
+            1b    Consultation, Participation and Outreach
+            2     REDD+ Strategy Preparation
+            2a    Assessment of Land Use, Land Use Change Drivers, Forest Law, Policy
+                  and Governance
+            2b    REDD+ Strategy Options
+            2c    Implementation Framework
+            2d    Social and Environmental Impacts
+            3     Reference Emissions Level/Reference Level
+            3a    Improved subnational capacity for REDD+ implementation
+            4     Monitoring Systems for Forests and Safeguards
+            4a    National Forest Monitoring System
+            4b    Information System for Multiple Benefits, Other Impacts,
+                  Governance, and Safeguards
+
+         Progress Indicator Key (Traffic Light System)
+                  Significant progress                                      Progressing well, further development
+                                                                            required
+                  Further development required                              Not yet demonstrating progress
+
+xxiii.    Component 1: The RGC has set up necessary institutions for the Readiness process, i.e. National
+          REDD+ Taskforce (NRTF), REDD+ Taskforce Secretariat (RTS), Technical Teams, and Consultation
+          and Gender Groups. With close to a decade of engaging with stakeholders and building capacity
+          and awareness raising, there has been growing interest and increasing participation at both the
+          national and subnational levels. As one of the tools the RGC will use to address climate change
+          mitigation and adaptation, the REDD+ process has also catalyzed sectoral reforms in the natural
+          resource sector. The forestry sector’s institutional and jurisdictional reforms are important
+          developments for the implementation of the NRS. Protected areas in Cambodia total more than
+          7 million hectares, which is close to 40 percent of the country's land area falling under MoE.
+xxiv.     Component 2: Through the NRS formulation process, the RGC has identified the key drivers and
+          underlying causes of deforestation leading to the development of a suite of interventions, such
+          as cost analysis in the NRS-AIP mentioned above. The next step is resource mobilization through
+          both domestic and international sources.
+xxv.      Component 3: To support the implementation of the NRS, the RGC built capacity for generating
+          activity data and submitted its FRL to UNFCCC in 2017, using a combination of country specific
+          and default emission factors. Further work is still required to develop representative country
+          specific emission factors.
+xxvi.     REDD+ pilot projects have been running in Cambodia since 2008 in Oddar Meanchey Community
+          Forests and in Seima Protection Forest since 2009. These pilot projects are amongst the most
+
+
+                                                          11/19/2020
+                                                                                                                    ix
+=== PDF PAGE 11 ===
+         advanced in the Greater Mekong region and will offer important lessons in conceptualizing and
+         formulating the nesting approach that the RGC has elected to follow.
+xxvii.   Component 4: The RGC has reached an advanced stage in developing national monitoring
+         systems, conceptual frameworks, and legal instruments to legitimize carbon emissions
+         transactions under both voluntary schemes and NDC commitments. Cambodia already has
+         advanced components of the National Forest Monitoring of SIS, of FRL as well as of other
+         components, some of which are already being applied to pilot projects. An outstanding matter
+         is whether the RGC will develop a National Forest Inventory (NFI).
+
+
+
+
+                                                11/19/2020
+                                                                                                         x
+=== PDF PAGE 12 ===
+                   CONCLUSIONS AND RECOMMENDATIONS
+Based on the assessment of reports and project documents, interviews with all informants, this evaluation
+makes the following conclusions:
+
+                    CONCLUSIONS RELATED TO FCPF-II PROJECT IMPLEMENTATION
+   1. All four outcomes of the FCPF-II project are highly relevant and have enabled the RGC to build
+      further capacity and strengthen institutional arrangements as the country transitions from REDD+
+      readiness to implementation and results-based payments. Institutional, operational and technical
+      capacities for REDD+ thematic areas such as sectoral coordination, safeguards implementation,
+      monitoring and reporting at the subnational level requires further strengthening and is the area
+      that poses the biggest risk to effectively implementing the NRS.
+
+   2. The project governance was generally efficient since it was a continuation of the previous grant.
+      The evaluation has not detected any major issues with the project’s strategy and results framework.
+      A minor aspect that future project designs could consider is to simplify the monitoring and
+      reporting. It is understandable that each party must prepare progress and financial reports.
+      However, there seems to be some redundancy in the reports as they contain the same information.
+
+   3. On the issues of sustainability, the evaluation observed that the day-to-day project administration
+      relied on UNDP staff comprised of national and international experts with terminal contracts. This
+      heavy reliance on the PMU for daily project administration is a risk to continuity. The RGC should
+      consider addressing this risk by appointing staff to gradually take over and transition the PMU’s
+      work into relevant national institutions.
+
+   4. There are activities in the results framework that are still ongoing and are unlikely to be completed
+      before end 2020. An extension should be considered to enable the completion of these activities. A
+      draft workplan proposal for the extension is presented in Annex 3.
+
+ CONCLUSIONS RELATED TO REDD+ READINESS ASSESSMENT (FEEDBACK TO
+                            THE RGC)
+   5. The progress with the implemented R-PP is encouraging and an important step to transition from
+      REDD+ readiness to implementation and results-based payments. MAFF and MoE have both played
+      significant roles given the focus on the forest sector. However, other sectors such as agriculture,
+      energy, infrastructure, mining, etc. also drive deforestation and contribute to GHG emissions.
+      Therefore, closer intersectoral coordination is imperative. Mainstreaming REDD+ in these sectors is
+      also necessary, and this may require a high-level of political support to make REDD+ a core part of
+      annual plans as opposed to being portrayed as additional work.
+
+   6. The success of REDD+ in the future will largely depend on intersectoral coordination and
+      commitment to policy and regulatory enforcement by all sectors. Likewise, allocation of financial
+      resources for REDD+ implementation in the NRS-AIP also needs to encourage stronger intersectoral
+      commitments, ensuring non-forestry sectors are recognized and allocated financial support from
+      the NRS-AIP, as part of mainstreaming REDD+ implementation.
+
+   7. The success of REDD+ will require access to sustainable finance. The NRS-AIP is a commendable
+      milestone, which provides a clear platform for financial resource mobilization. Finalization
+      (specifically for the financial mechanism) and endorsement of this document should be considered
+
+
+                                               11/19/2020
+                                                                                                              xi
+=== PDF PAGE 13 ===
+    a high priority to build confidence among potential funding providers. Additional prioritization
+    maybe be required as nearly 50% of the activities in the NRS-AIP are ranked as high priority.
+
+8. The issue of land tenure security, governance, and land ownership was raised by several
+   stakeholders during this evaluation, pointing out that perhaps REDD+ is one of the options that can
+   catalyze improvement in land tenure security for indigenous communities. The proposal under the
+   NRS Strategic Objective 3.1, focusing on strengthening national and subnational capacity for an
+   improved coordination mechanism for national land use policy and planning, is important.
+   Clarifying the procedures for land allocation and defining the rights of provincial governments to
+   determine land-use allocations will incentivize local communities to take ownership of
+   interventions that lead to sustainable natural resource management and livelihoods. It is,
+   therefore, necessary to establish a clear coordination mechanism between central and subnational
+   government institutions and ensure adequate funding. REDD+ could leverage the Land Allocation
+   for Social and Economic Development Project III.
+
+9. Safeguards documents such as the SESA and ESMF have been developed but there is now merit in
+   developing project level social and environmental standards and providing relevant capacity
+   building for implementation. There is now sufficient understanding of the REDD+ architecture and
+   strategic priorities in Cambodia hence an effective SIS with clear objectives, information needs,
+   functions, and institutional arrangements can be institutionalized. Some stakeholders expressed
+   concerns that the complexity of safeguards and limited national expertise in the implementation of
+   a nesting system may limit the effectiveness of the REDD+ program in Cambodia. Stakeholders
+   pointed out gaps in technical and operational capacity for implementing social and environmental
+   safeguards at the subnational level. This will require training and preparation of guidelines and an
+   ongoing extension of support services.
+
+10. The absence of an NFI was been pointed out by many stakeholders including development partners.
+    Understandably, NFIs are costly exercises, however, there would be immense benefits in
+    developing a multi-purpose NFI which can provide useful information for economic planning and
+    investment decisions as well as data on biodiversity indicators and forest health. The Monitoring
+    and Evaluation (M&E) Framework for the NRS-AIP mentions NFI as one of the indicators related to
+    forest and land use data management systems, but there is no explicit budget line for the NFI. The
+    NRS-AIP is an opportunity where financing the NFI could be considered.
+
+11. Clear rules and methodologies for carbon accounting, a fair system to share REDD+ benefits among
+    various stakeholders, and a registry or database to keep track of REDD+ emission reductions at
+    multiple spatial scales, the designed “nested” system will build confidence to attract private finance
+    for forest conservation and enable carbon crediting at multiple scales (project, subnational,
+    national). Finalization and endorsement of the Regulatory Framework for REDD+ Projects (Prakas)
+    will be instrumental to unlock private finance for REDD+ actions and should be considered an
+    important priority.
+
+12. The design and endorsement of the Financial Mechanism to channel REDD+ finance and sustain the
+    costs of RTS operations will also be critical for the sustainability of Cambodia’s National REDD+
+    Programme. The RGC is encouraged to expedite the finalization and endorsement of the Financial
+    Mechanism.
+
+13. Endorsement of the reformed Institutional Arrangements for REDD+ implementation: efforts to
+    generate sustainable funding must be coupled with efforts to build a supportive institutional
+    framework. With the creation and staffing of technical units within the RTS, the RGC would invest
+    its own financial and human resources, and therefore, demonstrate a real ambition to achieve
+
+
+
+                                             11/19/2020
+                                                                                                             xii
+=== PDF PAGE 17 ===
+A    Context of the Project
+1.   For decades, Cambodia has undergone rapid economic development. However, like other countries in the
+     region, its natural resources including forests have been under growing pressure. Cambodia’s forest cover
+     declined from 57% in 2010 to 44% in 2018 (RGC 2017). To tackle this alarming trend of deforestation and
+     to improve the livelihoods of forest dependent communities, in 2009, the RGC officially endorsed REDD+
+     as one of its key strategies.
+
+2.   The RGC has therefore been undertaking REDD+ Readiness since 2009 with support from development
+     partners including the FCPF, UN-REDD Programme, CAM-REDD (Japan), and USAID’s Lowering Emissions
+     from Asia’s Forests (LEAF) programme. The REDD+ process has been guided by a Roadmap approved in
+     2010, covering six main components of REDD+ Readiness: 1. Management of National REDD+ Readiness,
+     2. Consultation, stakeholder engagement and awareness raising, 3. Development and selection of REDD+
+     strategies, 4. Implementation framework (including benefit sharing and safeguards), 5. Development of
+     the Reference Scenario against which performance will be measured, and 6. Development of the
+     monitoring system for national Measurement, Reporting and Verification (MRV) of emissions reductions.
+
+3.   The first phase of the FCPF project (FCPF-I) started in 2013 and ended in 2017. In September 2016, a mid-
+     term review (MTR) of the FCPF-I was conducted to review the progress of REDD+ readiness. During the
+     MTR, the RGC demonstrated significant progress but also had some major gaps that needed further
+     financial support. Consequently, the RGC requested for additional funding of USD 5 million (FCPF-II).
+
+4.   During FCPF-I the RGC created enabling institutional frameworks for REDD+ readiness and effective
+     stakeholder engagement. These frameworks include the REDD+ Taskforce, REDD+ Taskforce Secretariat
+     (RTS), four technical teams (focused on safeguards, benefit sharing, demonstration and MRV/REL), a
+     Consultation Group and a Gender Group. Cambodia’s REDD+ Communication strategy was also developed
+     to ensure full access to information related to REDD+.
+
+5.   Since 2013, the RGC embarked upon environmental governance reforms with an overall objective to
+     achieve better protection of natural resources, the environment and sustainable development,
+     considering the growing pressures on them. As part of the reform initiatives, in 2015 the RGC established
+     a new institutional entity, called the “National Council for Sustainable Development (NCSD),” with the
+     mandate to facilitate inter-ministerial political dialogue and decision-making to ensure sustainability
+     across all economic, social and development sectors. The NCSD is an inter-ministerial institutional body
+     hosted within the Ministry of Environment (MoE), composed of high-level decision makers from all the
+     ministries. To facilitate inter-ministerial discussions on REDD+, NCSD has been formally designated as
+     chair of the REDD+ Taskforce.
+
+6.   The RGC made major changes to institutional roles and responsibilities in the interest of accelerating the
+     sustainable management and conservation of its forest and biodiversity resources. In March 2016, the
+     RGC announced the consolidation of conservation areas under the MoE and the unified management of
+     Economic Land Concessions (ELCs) under the Ministry of Agriculture, Forestry and Fishery (MAFF). Rapid
+     implementation of this policy measure by April 2016 led to the transfer of 1.6 million ha of protected
+     forests from the Forestry Administration (FA) to the MoE and the transfer of approximately 450,000 ha of
+     ELCs from the MoE to MAFF. In summary, the governance of the three major forest categories are now as
+     follows.
+
+               •   Permanent Forest Estate is governed by the FA under MAFF;
+               •   Protected areas are governed by the General Department of Administration for Nature
+                   Conservation and Protection (GDANCP) under (MoE); and
+               •   Flooded forests and mangroves are governed by the Fisheries Administration (FiA) under
+                   MAFF.
+
+
+
+                                                  11/19/2020
+                                                                                                                  2
+=== PDF PAGE 18 ===
+7.    The RGC developed an Environment and Natural Resources Code to establish the overarching principles
+      and legal framework to guide the implementation of existing laws to achieve sustainable natural resource
+      management and development. The Code is yet to be legally endorsed but it is recognized as highly
+      relevant for REDD+ because key elements of the Code are in the Environmental Impact Assessment (EIA)
+      and the Strategic Environmental Assessment (SEA), both of which were introduced to avoid, mitigate and
+      minimize adverse social and environmental impacts of development activities and programs.
+
+8.    During FCPF-I, the RGC achieved an important milestone of drafting the National REDD+ Strategy (NRS),
+      which identified the main drivers of deforestation and forest degradation. The draft NRS specified a set
+      of policies and measures (PAMs) to address the drivers. The NRS was formulated in the context of national
+      policy frameworks that guide forest management, such as the National Forest Programme (2010-2030),
+      the National Protected Areas Strategic Management Plan (2017-2030), and the Strategic Planning
+      Framework for Fisheries (2010-2019).
+
+9.    Cambodia is one of the early movers in implementing REDD+ pilot projects, including the Oddar Meanchey
+      community forests from 2008 to 2013 and the Seima Protected Forest since 2009. MoE, FiA and the FA
+      have several years of experience in testing REDD+ approaches at the subnational level with projects in
+      Phnom Kulen National Park in Siem Reap province and Botum Sarkor National Park in Koh Kong province
+      as well as in a mangrove forest in Preahsihanouk province, in flooded forests in Kampong Chunang
+      province, and in a partnership and community forestry in Pursat province.
+
+10.   By 2017, the RGC also prepared the necessary groundwork for a monitoring system for REDD+, the RGC
+      with the design of the NFMS and submission of its initial FREL to the UNFCCC for technical assessment.
+      These achievements are important milestones towards fulfilling the four requirements of UNFCCC for
+      results-based payments: 1) NRS 2) NFMS 3) SIS 4) FREL and to move from the REDD+ readiness phase
+      towards implementation.
+
+11.   Cambodia is also a pilot country for the UN-REDD Programme’s Community Based REDD+ (CBR+)—a
+      partnership between the UN-REDD Programme and the Global Environment Facility (GEF) Small Grants
+      Programme. CBR+ aims to deliver grants directly to Indigenous Peoples and communities to empower
+      them to fully engage in the design, implementation and monitoring of REDD+ readiness activities, and to
+      develop experiences, lessons, and recommendations at the local level that can feed into national REDD+
+      processes. In 2014, Cambodia established a four-member CBR+ National Steering Committee (NSC). The
+      NSC comprises of one representative each from the FA, the MoE, civil society and Indigenous Peoples
+      organizations. A national university was contracted to develop a CBR+ Country Plan through three regional
+      and national multi-stakeholder consultations.
+
+12.   These achievements under FCPF-I were important and created the momentum for Cambodia to transition
+      from the readiness phase to the implementation phase and subsequently to the preparedness phase for
+      results-based payments. The approval for additional funding following the MTR was important because it
+      provided further opportunity for the RGC to continue the readiness phase and address some of the main
+      gaps in its R-PP.
+
+13.   The FCPF-II was officially signed on September 2017 between the GDANCP, MoE and UNDP, an
+      implementing partner of the World Bank. RGC submitted its Nationally Determined Contribution (NDC) in
+      February 2017. Cambodia’s vulnerability is focused on five specific areas: agriculture, infrastructure,
+      forestry, human health and coastal zones. REDD+ is included in the RGC’s NDC with key mitigation and
+      adaptation measures, including actions in energy production, manufacturing industries, transport, waste
+      and renewable energy for irrigation and solar lamps, which shows the importance for the REDD+ process
+      to not only address the forestry sector.
+
+14.   As outlined in the project documents, FCPF-II focused on preparing Cambodia to be ready for
+      implementation of REDD+ under the UNFCCC by 2020. This included further strengthening and
+      development of institutions, policies and capacity. Specifically, the FCPF-II project sought the
+
+
+                                                   11/19/2020
+                                                                                                                  3
+=== PDF PAGE 19 ===
+      endorsement of the National REDD+ Strategy (NRS) and the development of an Action and Investment
+      Plan (AIP) for the implementation of the NRS. FCPF-II was also designed to continue supporting and
+      finalizing the development and operationalization of the RGC’s SIS, the NFMS and FRL; to develop and
+      consult on land use plans and management strategies for different landscapes and forest types; and to
+      clarify the roles and responsibilities of national and subnational governments and enhance their capacities
+      as well as those of local communities in managing natural resources.
+
+15.   The main objective of the FCPF II project was to assist Cambodia to be fully ready for REDD+
+      implementation by 2020. To realize this objective, the project was designed with the following four
+      outputs:
+
+                •   Output 1: strengthening of REDD+ management arrangements;
+                •   Output 2: development of NRS Action Plan(s) and other relevant enabling policy
+                    instruments for REDD+;
+                •   Output 3: enhancement of subnational capacities for REDD+ planning;
+                •   Output 4: monitoring system designed for REDD+ with capacity for implementation.
+
+
+
+
+                                                   11/19/2020
+                                                                                                                    4
+=== PDF PAGE 35 ===
+E     COMPONENT 2: REDD+ STRATEGY PREPARATION
+
+E.1 Sub-component 2a Assessment of Land Use, Land Use Change Drivers, Forest Law, Policy and
+      Governance
+       11) Assessment and analysis of land use and land use change drivers
+       12) Prioritization of direct and indirect drivers/barriers to forest enhancement
+       13) Links between drivers/barriers and REDD+ activities
+       14) Action plans to address natural resource rights, land tenure, governance
+       15) Implications for forest law and policy
+62.   On Criteria 11, 12 and 13, the RGC has prepared a REDD+ Strategy supported by substantive analysis of
+      national land use and land use change for the years 2006, 2010, 2014, 2016 and 2018, using well-
+      established methodological approaches, identifying the drivers of deforestation and forest degradation.
+      Drivers of deforestation and forest degradation identified are listed in the box below.
+
+
+
+       •   Improvements in accessibility to remote forested areas, commercial logging, and infrastructure
+           projects and inadequate government capacity to manage forests in these areas.
+       •   Uncertain land tenure, land speculation, unauthorised encroachment of forest lands.
+       •   Rapid expansion of agriculture into forest lands, grant of large scale agro industrial economic land
+           concessions, and distribution of land titles under social land concessions between 1996-2012.
+       •   Unauthorized logging and unsustainable harvesting of forest and non-timber products.
+       •   Weak forest governance, law enforcement, and monitoring of forest and land use sector.
+       •   Increasing regional and global demand for raw materials such as rubber and sugar.
+       •   Population increase and demand for agricultural land.
+       •   Rural poverty and lack of alternative livelihoods.
+       •   Other drivers include migration into forest areas, weak implementation of land laws, inadequate
+           implementation of environmental and social impact assessment regulations, and a lack of state
+           land registration and forest estate demarcation.
+
+
+
+63.   The underlying causes of deforestation and barriers have been identified and include:
+
+                •   Weaknesses in governance and monitoring capacities in the forest and land use sector.
+                •   Lack of coordination between ministries on land use planning.
+                •   Low levels of stakeholder participation and involvement in the forest and land use sector.
+                •   Lack of long-term finance/ human resources to support the effective implementation of
+                    forest sector plans.
+                •   Insufficient data and evidence to design effective forest crime prevention measures.
+                •   Rural poverty due to lack of alternative livelihood.
+64.   The identification of drivers and underlying causes and barriers, has out of necessity, enabled the RGC to
+      formulate the NRS with a suite of interventions that are included in the AIP. Forest cover change maps for
+      the periods 2006-2010, 2010-2014, 2014-2016 and 2016-2018 were used to provide up-to-date
+
+
+
+
+                                                   11/19/2020
+                                                                                                                   20
+=== PDF PAGE 36 ===
+      information on land use and land use change for the Biennial Update Report (BUR) and technical annex
+      on REDD+.
+
+65.   The NRS outlines three strategic objectives that will form the basis for addressing the above-mentioned
+      drivers. Strategic Objective 1 focuses on actions to improve effectiveness of monitoring on the utilization
+      of forest resources, land and management. Strategic Objective 2 focuses on encouraging implementation
+      of sustainable forest management activities while Strategic Objective 3 focuses on promoting stakeholder
+      participation and enhanced capacities as well as knowledge and awareness to implement the national
+      strategy. It is also important to note that among the target actions, the implementation of pilot projects,
+      such as the Sor Sor Sdom in Siem Reap by FiA, provides important knowledge, experience and capacity for
+      managing unique landscapes, including flooded forests and mangroves. Cambodia has flooded forests in
+      12 provinces, covering 766,440 hectares and mangrove forests in four provinces, covering 78,405
+      hectares. These forests host a diverse array of aquatic species. Fish are not only a vital food source but
+      also an important source of income for communities. Flooded and mangrove forests are also known for
+      their high rates of carbon sequestration, and therefore, play an important role in climate change
+      mitigation.
+
+66.   On Criterion 14, the NRS Strategic Objective 3.1 focuses on strengthening national and subnational
+      capacity for an improved coordination mechanism for national land use policy and planning. This will
+      include reviewing current procedures for land allocation and defining the rights of provincial governments
+      to determine land-use allocations. These are important interventions, and the RGC should consider
+      mobilizing resources to sustain the process until the land tenure and land planning systems are robust.
+
+67.   The establishment of the NCSD has a positive impact on the governance and management of forest
+      resources. Oversight of the allocation of forest land resources for national development plans has been
+      strengthened through a 2012 moratorium on granting contracts for ELCs and the establishment of an
+      inter-ministerial committee to ensure compliance and improved management of ELCs. In addition, the
+      Environmental Code is expected to enshrine standards for social and environmental safeguards and a
+      grievance redress mechanism that will contribute to Cambodia’s REDD+ implementation framework and
+      the country’s ability to meet UNFCCC requirements for results-based payments.
+
+68.   The RTS has also initiated development of a nested system for REDD+ implementation. It will be three-
+      staged approach comprising a “pre-nesting” stage, “early nesting” stage, and a “fully nested” stage. An
+      important implication of the decision to adopt a nested approach is that Cambodia must develop options
+      to allocate the FRL at multiple spatial scales. There is merit in this approach in that it will enable the RGC
+      to clarify carbon rights and further motivate private sector participation and investment in emission
+      reduction initiatives.
+
+69.   Under Criterion 15, the RGC has made progress including a wide range of policy developments, such as
+      gender mainstreaming; the strengthening of production forest management through a revised Production
+      Forest Strategic Plan 2018-2032 and NPASMP 2017-2031. There has also been the establishment of a legal
+      framework for participation in emission reduction programs, underpinned by a sub-decree on rules and
+      procedures for participation in GHG emissions reduction mechanisms and Prakas (resolution) for the
+      REDD+ GHG mechanism. The sub-decree will specifically establish:
+
+                •    A National Authority (NA) for GHG ER Mechanisms;
+                •    Define the roles and responsibilities of the NA;
+                •    Define ownership and transfer of GHG ERs;
+                •    Establish rules and procedures regarding the participation of government agencies at all
+                     levels: private entities, non-governmental organizations, local communities and other
+                     stakeholders in GHG ER Mechanisms in Cambodia.
+
+
+
+                                                     11/19/2020
+                                                                                                                       21
+=== PDF PAGE 37 ===
+70.   The objective of the Prakas is to provide Rules and Procedures for registration into the National REDD+
+      Project Database, including Conditions of Eligibility. It should be noted that the National REDD+ Database
+      will provide functions that would otherwise be provided by a national registry. The Prakas are intended
+      to support the Sub-decree on Rules and Procedures for Participation in GHG ER Mechanisms, which
+      applies to all GHG ER mechanisms (including: (a) those established under the UNFCCC; (b) those
+      established outside the UNFCCC; and (c) Voluntary GHG ER schemes in all sectors (e.g. energy, industry,
+      forest and land use, etc.).
+
+E.2 Sub-component 2b REDD+ Strategy Options
+
+      16) Selection and prioritization of REDD+ strategy options
+      17) Feasibility assessment
+      18) Implications of strategy options on existing sectoral policies
+
+71.   Under criteria 16 and 17, stakeholders expressed that the strategy options are feasible for implementation
+      but conditional on the ability of the RGC to mobilize financial resources, strengthen sectoral coordination,
+      broad mainstreaming of REDD+, and commit to operationalization of polices and measures. The analytical
+      work and lessons from pilot projects have enabled the RGC to identify priority actions that support local
+      livelihoods. For example, the Phnom Kulen pilot project, in Siem Reap province on a plateau covering
+      approximately 37,373 hectares, is an important habitat for native flora and fauna and a source of water
+      for rice production. The park is important as a tourist destination with visitors coming for both its natural
+      beauty and its importance as an Angkorian archaeological site. There is an existing CPA and a privately
+      owned tourist concession. This interplay of actors with limited cooperation remains a challenge both for
+      managing and conserving the biodiversity of the park and in efforts to enforce stricter controls on drivers
+      of deforestation.
+
+72.   The drivers of deforestation study recommended four priority interventions that include land use
+      planning, strengthening community-based forest management, enhancing economic benefits from
+      sustainable management of the protection forests and the restoration of degraded areas. The RGC is also
+      taking actions to better understand land use financing in the country. For example, the FCPF-II project and
+      the European Forest Institute initiated a study on Land-use Finance Mapping to inform policymakers,
+      development partners and other stakeholders interested in sustainable land use.
+
+73.   The AIP provides a strategic framework in which the objectives of the NRS are aligned with those for
+      protected areas, production forestry and sustainable fisheries as well as with national priorities for
+      sustainable development and inclusive economic growth, including those defined under the RGC’s
+      Rectangular Strategy for Growth, Employment, Equity and Efficiency.
+
+74.   The final draft of AIP-NRS and the monitoring and evaluation (M&E) framework details the concrete
+      actions and related investments required for the implementation of the NRS, prioritizing the various
+      medium and long-term activities and areas targeted for intervention. The base implementation cost is
+      USD 154 million. Phase I (2017-2021) requires USD 73.3 million and Phase II (2022-2026) requires USD
+      47.5 million. A further USD 33.3 million is required to complete implementation of the National Protected
+      Area Strategic Management Plan (NPASMP), Production Forests Strategic Plan (PFSP) and Strategic Plan
+      for Fisheries Conservation and Management (SPFCM).
+
+75.   The implications of the NRS options on existing sectoral policies (Criterion 18) should be highly positive
+      on national and subnational institutional capacities, on sectoral coordination and on reducing policy
+      conflicts. The RGC has used the NRS-AIP to undertake economic analysis, which suggests that under a
+      REDD+ strategic path, non-carbon provisioning services, regulating services and cultural services remain
+      at a higher level than under a non-REDD+ development path. As a result, a REDD+ compliant development
+      path ensures the preservation of a greater portion of ecosystem services and carbon and non-carbon
+
+
+                                                    11/19/2020
+                                                                                                                      22
+=== PDF PAGE 38 ===
+      benefits than other alternatives, should the RGC manage to mobilize the necessary resources outlined in
+      the NRS-AIP.
+
+76.   The NRS-AIP provides an analysis of carbon emission reduction benefits under two scenarios: REDD+
+      compliant and ‘business as usual.’ There is an estimated difference of 359.35 Mt CO2e between the two
+      scenarios, which equates to USD 1.8 billion at USD five per ton of CO2e.
+
+E.3 Sub-component 2c Implementation framework
+         19) Adoption and implementation of legislation/regulations
+         20) Guidelines for Implementation 3
+         21) Benefit sharing mechanism
+         22) National REDD+ registry and system for monitoring REDD+ activities
+
+77.   Criterion 19 is already addressed under Criterion 14 and 15. On Criteria 20 and 21, the RGC prepared
+      strategic plans to guide the implementation of the NRS. Key among these plans are an updated NFP, the
+      NPASMP (MoE), the PFSP (FA), Strategic Plan for Mangrove and Flooded Forest (FiA), SIS, and MRV system.
+      The development of knowledge and guidelines for the overall implementation will also continue to evolve
+      as lessons are drawn from the three pilot projects (Kulen and Sor Sor Sdom, Siem Reap and Samroung,
+      Pursat) as well as the CBR+ project.
+
+78.   With regards to benefit sharing, there is currently no benefit sharing legal instrument, but the RGC´s NRS-
+      AIP indicates that the nested approach to REDD+ will encompass benefit sharing approaches and systems
+      that will account for carbon at multiple scales and incorporate “local-scale activities/projects into
+      jurisdictional REDD+ schemes as well as subnational programs.” This suggests that the benefit sharing
+      framework will evolve as the nested approach develops. Benefit sharing is an area that will require
+      strategic consideration to ensure communities are incentivised in their efforts to reduce deforestation
+      and forest degradation.
+
+79.   It is worth noting that the RGC is preparing concept notes to submit to the Green Climate Fund (GCF) and
+      other funding options. This should clarify how projects and programs will benefit local communities and
+      all key players while contributing to emission reductions in a measurable manner. As a REDD+ country,
+      Cambodia is eligible to receive payments based on demonstrated reduced emissions. Such payments may
+      be deposited into a national REDD+ fund, at which point decisions would be made on the allocation of
+      incentives.
+
+80.   For Cambodia, the current focus is to address the upfront costs of implementation as outlined in the NRS-
+      AIP and to establish a financing framework as illustrated in Figure E-1.
+
+
+
+
+3
+    http://www.cambodia-redd.org/technical-report.html - Strategies and technical documents
+
+
+                                                     11/19/2020                                                     23
+=== PDF PAGE 39 ===
+                        Figure E-1       Draft Financial Architecture for REDD+ implementation
+
+
+
+
+81.   With regards to Criterion 22 progress on National REDD+ registry and system for monitoring REDD+
+      activities, the RGC has taken several steps towards establishing inter-connected systems for monitoring
+      REDD+ activities. As part of the formulation of the nested approach, the RGC is also conceptualizing the
+      architecture of the National REDD+ Project Database. There is acknowledgement that this is a relatively
+      complex area that will require continuous technical support from development partners. The
+      conceptualization of the nesting approach is being carried out by international specialist consultants.
+      Some stakeholders raised concerns that national capacity needs to be developed through broader
+      involvement of local experts.
+
+E.4 Sub-component 2d Social and environmental impact
+        23) Analysis of social and environmental safeguard issues
+        24) REDD+ strategy design with respect to impacts
+        25) Environmental and Social Management Framework
+
+82.   Regarding Criterion 23, several reviews of policies and legal frameworks have been completed, gaps and
+      draft principles identified, and criteria and indicators developed, resulting in the formulation of the SESA
+      and ESMF documents, which have been publicly disclosed on the Cambodia REDD+ web portal. A
+      framework for the design of the SIS was prepared in 2018 as the basis for the SIS now in place. Cambodia’s
+      SIS includes appropriate institutional arrangements for the collection, analysis and dissemination of
+      information. The Cambodia SIS website and database can be accessed here: https://cambodia-redd-
+      safeguards.org. There is a comprehensive SIS user manual that adequately explains and clarifies all seven
+      safeguards in line with national circumstances.
+
+83.   The RGC prepared its first Summary of Information (SoI) and officially submitted it to the UNFCCC in 2019.
+      The SoI presents how Cambodia will address and respect Cancun Safeguards during REDD+
+      implementation and identifies key modalities and practical arrangements that will be promoted and are
+      in line with national policies, laws and regulations and relevant to international treaties and conventions.
+
+                                                    11/19/2020
+                                                                                                                     24
+=== PDF PAGE 40 ===
+84.   During this evaluation, stakeholders continually stressed the importance of safeguards and of having a
+      robust SIS with clear objectives, information needs, functions, and institutional arrangements. The RGC is
+      also encouraged to build capacity at all levels for the implementation and observation of safeguards
+      measures. There are concerns that the complexity of safeguards and limited national expertise in
+      implementation of a nesting system may limit the effectiveness of the REDD+ program in Cambodia.
+
+85.   On Criterion 25, the RGC prepared its ESMF document in 2018 outlining applicable safeguard
+      commitments with reference to the UNFCCC and FCPF requirements and UNDP Social and Environmental
+      Standards. The ESMF assessed the social and environmental impacts of both direct and enabling
+      interventions. As required, the ESMF also provided a comprehensive summary of an applicable legal and
+      institutional framework with regards to human rights, gender equality and women’s empowerment, and
+      environmental sustainability.
+
+
+
+
+                                                   11/19/2020
+                                                                                                                   25
+=== PDF PAGE 41 ===
+F     COMPONENT 3: REFERENCE EMISSIONS LEVEL/REFERENCE LEVEL
+
+F.1 Sub-component 3a Improved subnational capacity for REDD+ implementation
+        26) Demonstration of methodology
+        27) Use of historical data, and adjusted for national circumstances
+        28) Technical feasibility of the methodological approach, and consistency with UNFCCC/IPCC guidance
+        and guidelines
+
+86.   Regarding Criterion 26 and 27, the RGC has developed methodological approaches for data collection,
+      generating forest cover change maps, and data analysis. There is also a wide variety of tools that are being
+      used with support from development partners such as FAO, JICA and SERVIR Mekong that should enable
+      the RGC to establish a sustainable and robust system.
+
+87.   An issue that has been raised about the approach in Cambodia is that the country has no NFI. Hence, there
+      is reliance on project-based inventory data. The FREL explains the pitfalls and mitigation measures taken
+      in use of such data to ensure consistency with the UNFCCC and IPCC guidance.
+
+88.   The RGC submitted its initial national Forest Reference Level (FRL) to UNFCCC in 2017 and is currently
+      updating the FRL with plans to resubmit in January 2021. The first FRL is based on a historical average of
+      net emissions from deforestation initially for the period 2006 to 2014, taking into account national
+      circumstances and data availability. The updates to the FRL include the adjustment to the reference period
+      to 2010-2018 and Activity Data (AD) with the Stratified Area Estimator approach being used to estimate
+      AD. The change in reference period is expected to be more representative of deforestation trends. The
+      primary information sources to estimate AD at the national level in Cambodia are the forest cover change
+      maps for the years 2010, 2014, 2016, and 2018, and a collection of sampling plots reference data from
+      2019.
+
+89.   An important development in relation to the FRL is the emerging nesting framework where the RGC is
+      currently developing options to allocate the FRL at multiple spatial scales for REDD+ implementation. For
+      this purpose, the RGC will need to develop country specific emission factors for more accurate emission
+      and removal estimates and offer more informed guidelines for current and future individual projects.
+
+90.   On Criterion 28, the RGC, like other REDD+ countries, has followed UNFCCC guidelines as well as
+      considered frameworks such as the FCPF Methodological Framework 2016, the Verified Carbon Standard,
+      and the Jurisdictional and Nested REDD+ Requirements. The technical assessment of the first FRL
+      submission confirmed the adherence to the IPCC good practice guidance on methodological approaches
+      as well as offered feedback on areas for improvement. Thus, the RGC is applying updates to the FRL and
+      updating the documentation.
+
+
+
+
+                                                    11/19/2020
+                                                                                                                     26
+=== PDF PAGE 42 ===
+G     COMPONENT 4: MONITORING SYSTEM FOR FOREST AND SAFEGUARDS
+
+G.1 Sub-component 4a: National Forest Monitoring System
+        29) Documentation of monitoring approach
+        30) Demonstration of early system implementation
+        31) Institutional arrangements and capacities
+
+91.   For Criterion 29 and 30, the RGC has made important progress in developing an NFMS. The first version
+      of the NFMS was developed in 2015 and presented at the UNFCCC COP21 in Paris in December 2015.
+      Development partners (FCPF, UNDP, UN-REDD, JICA, FAO and others) have been instrumental in
+      advancing the NFMS. The NFMS document describes the design of the NFMS, which is being developed in
+      a phased approach.
+
+
+                        Figure G-1       Functions of the NFMS
+
+
+
+
+92.   The RGC has progressively prepared documentation for both the monitoring and MRV functions. For
+      instance, a national forest definition and land use classification systems are in place and well-documented.
+      Methodological approaches for a Spatial Monitoring Tool have been developed for importing and
+      analysing the global alerts on forest loss. This solution is based on a cloud computer (Google Earth Engine).
+      There has also been collaboration with other projects—including Greening Prey Lang, WCS and
+      Conservation International to establish common methods that can support an early warning system of
+      deforestation in protected areas.
+
+93.   However, as noted, no NFI has been implemented although the methodology and field manual were
+      developed. Investing in an NFI is an important discussion, which is taking place within the RGC and with
+      development partners. Undertaking an NFI is a costly exercise, but there are immense benefits in
+      developing a multi-purpose NFI. The RGC could consider such an investment under the NRS-AIP. The M&E
+      Framework for the NRS-AIP mentions NFI as one of the indicators related to forest and land use data
+      management systems, but there is no explicit budget line for an NFI.
+
+
+                                                    11/19/2020
+                                                                                                                      27
+=== PDF PAGE 43 ===
+94.   The role of the NFMS is important in supporting Cambodia´s Greenhouse Gas Inventory (GHG-I) reporting.
+      As already noted, the RGC has developed time series land use and land cover, and this has contributed to
+      national communication reports and to the preparation of the Technical Annex to the BUR.
+
+95.   The RGC NFMS web portal is live and has viewable land use and land cover data with the 2006, 2010, 2014
+      and 2016 maps, using the IPCC classification. Methodological workflows for generating these maps are
+      also well documented.
+
+96.   During this evaluation, the discussion centered on how the RGC would mainstream REDD+ beyond MAFF
+      and MoE and ensure relevant capacity exists in non-forestry sector institutions in order to address drivers
+      and underlying causes of deforestation and forest degradation. Important in the discussion are issues of
+      data sharing. There are still very strong views from a wide range of stakeholders including other
+      government departments that data sharing continues to be challenging and could be made easier. Some
+      consider the current process for accessing data as bureaucratic. Going forward, it will become increasingly
+      necessary to open up data sharing specifically with respect to the requirements of the Paris Agreement
+      Enhanced Transparency Framework. Observations gathered from other countries’ experiences are listed
+      below.
+              a.   The value of spatial data diminishes when there are access limitations, and this limits the opportunity
+                   for evidence-based policy.
+              b.   When it is difficult to access data, there is often duplication as each organization tries to create its own
+                   data. This can be avoided by identifying the ‘authoritative source’ of data (the Custodian) to eliminate
+                   the need for others to duplicate work, thereby minimizing inefficiencies, eliminating less reliable
+                   decisions, and avoiding project delays and increased costs.
+              c.   Spatial data is big data, which means it can drive additional value through analysis or thorough
+                   integration with other types of data, but it also requires special technology and skills to utilize and
+                   manage.
+              d.   Spatial data and technology infrastructure represent a valuable resource for government, community,
+                   and the private sector. It also represents and requires a major investment on the part of the
+                   government. Therefore, it is important that all spatial products are viewed and managed as important
+                   assets in order to derive the maximum economic, social and environmental benefits.
+
+G.2 Sub-component 4b Information System for Multiple Benefits, Other Impacts, Governance, and
+      Safeguards
+        32) Identification of relevant non-carbon aspects, and social and environmental issues
+        33) Monitoring, reporting and information sharing
+        34) Institutional arrangements and capacities–Multiple Benefits and Safeguards
+
+
+97.   In relation to Criterion 32, the three strategic objectives in the NRS are designed to address the various
+      direct and indirect drivers of deforestation and forest degradation by improving management and
+      monitoring of forest resources and forest land use; by strengthening implementation of sustainable forest
+      management; and by mainstreaming approaches to reduce deforestation, build capacity, and engage
+      stakeholders.
+
+98.   Under Strategic Objective 2 of the AIP-NRS, there are several strategies and actions that aim to address
+      and enhance livelihoods of local forest dependent communities. One action is the implementation of
+      sustainable forest resources management by strengthening and scaling up community-based forest
+      management initiatives. Another action is to identify and implement alternative and sustainable
+      development programs for local communities most dependent on forest resources.
+
+99.   There is further ambition to expand afforestation, reforestation and forest restoration activities as well as
+      engage and encourage the private sector to implement alternative and sustainable supply chains to agro-
+
+
+                                                        11/19/2020
+                                                                                                                                  28
+=== PDF PAGE 44 ===
+      industrial plantations. This is expected to benefit local communities by paying special attention to
+      promoting participation of vulnerable communities, women, youth, and indigenous peoples.
+
+100. The RGC also aims to promote land tenure security through forest land classification, zoning, demarcation
+      and registration. This is particularly important given the concerns raised by various stakeholders. The lack
+      of land tenure security for local communities creates uncertainty and diminishes their ability to effectively
+      secure their own livelihoods. There are other initiatives by the government to address issues of land
+      tenure. REDD+ could leverage the Land Allocation for Social and Economic Development Project III,4 which
+      aims to provide access to land tenure security, agricultural and social services, and selected infrastructure
+      to small farmers and communities in project areas.
+
+101. On the issue of non-carbon benefits, broader analysis in the NRS outlines the overall benefits while the
+      implementation of the three demonstration activity pilot projects is expected to enable better
+      understanding of relevant non-carbon benefits and social and environmental issues and how to resolve
+      such issues.
+
+102. The ESMF and SoI present how Cambodia will address and respect Cancun Safeguards during REDD+
+      implementation and identifies key modalities and practical arrangements that will be promoted and are
+      in line with national policies, laws and regulations and relevant international treaties and conventions.
+      The SoI analyzes the potential social and environmental risks that may be linked to REDD+ implementation
+      and suggests appropriate remedial measures to mitigate those risks. The SoI also provides key indicators
+      for gathering relevant information on how REDD+ safeguards will be addressed and respected throughout
+      the implementation of REDD+ policies and measures.
+
+103. With regards to monitoring,      reporting and information sharing (Criterion 33 and 34), the RGC is
+      establishing an integrated NFMS, a SIS, and a National REDD+ Database as well as a framework for sharing
+      feedback from consultation processes. The work on REDD+ MRV and Enhanced Transparency Framework
+      is also expected to improve information sharing.
+
+
+
+
+4
+    https://projects.worldbank.org/en/projects-operations/project-detail/P171331
+
+
+                                                      11/19/2020                                                      29
+=== PDF PAGE 45 ===
+         PART 4. CONCLUSIONS, RECOMMENDATIONS AND
+                       LESSONS LEARNED
+
+
+
+
+Photo Credit: Cambodia REDD+
+
+
+
+
+                               11/19/2020
+                                                    30
+=== PDF PAGE 46 ===
+H    Conclusions
+Based on the assessment of reports and project documents, interviews with all informants, this evaluation
+makes the following conclusions:
+
+                      CONCLUSIONS RELATED TO FCPF-II PROJECT IMPLEMENTATION
+     15. All four outcomes of the FCPF-II project are highly relevant and have enabled the RGC to build
+         further capacity and strengthen institutional arrangements as the country transitions from REDD+
+         readiness to implementation and results-based payments. Institutional, operational and technical
+         capacities for REDD+ thematic areas such as sectoral coordination, safeguards implementation,
+         monitoring and reporting at the subnational level requires further strengthening and is the area
+         that poses the biggest risk to effectively implementing the NRS.
+
+     16. The project governance was generally efficient since it was a continuation of the previous grant.
+         The evaluation has not detected any major issues with the project’s strategy and results framework.
+         A minor aspect that future project designs could consider is to simplify the monitoring and
+         reporting. It is understandable that each party must prepare progress and financial reports.
+         However, there seems to be some redundancy in the reports as they contain the same information.
+
+     17. On the issues of sustainability, the evaluation observed that the day-to-day project administration
+         relied on UNDP staff, comprising of national and international experts with terminal contracts. This
+         heavy reliance on the PMU for daily project administration is a risk to continuity. The RGC should
+         consider addressing this risk by appointing staff to gradually take over and transition the PMU’s
+         work into relevant national institutions.
+
+     18. There are activities in the results framework that are still ongoing and are unlikely to be completed
+         before the end of 2020. An extension should be considered to enable the completion of these
+         activities. A draft workplan proposal for the extension is presented in Annex 3.
+
+
+
+    CONCLUSIONS RELATED TO REDD+ READINESS ASSESSMENT (FEEDBACK TO
+                               THE RGC)
+     19. The progress with the implemented R-PP is encouraging and an important step to transition from
+         REDD+ readiness to implementation and results-based payments. MAFF and MoE have both played
+         significant roles given the focus on the forest sector. However, other sectors such as agriculture,
+         energy, infrastructure, mining, etc. also drive deforestation and contribute to GHG emissions.
+         Therefore, closer intersectoral coordination is imperative. Mainstreaming REDD+ in these sectors is
+         also necessary, and this may require a high-level of political support to make REDD+ a core part of
+         annual plans as opposed to being portrayed as additional work.
+
+     20. The success of REDD+ in the future will largely depend on intersectoral coordination and
+         commitment to policy and regulatory enforcement by all sectors. Likewise, allocation of financial
+         resources for REDD+ implementation in the NRS-AIP also needs to encourage stronger intersectoral
+         commitments, ensuring non-forestry sectors are recognized and allocated financial support from
+         the NRS-AIP as part of mainstreaming REDD+ implementation.
+
+     21. The success of REDD+ will require access to sustainable finance. The NRS-AIP is a commendable
+         milestone, which provides a clear platform for financial resource mobilization. Finalization
+         (specifically for the financial mechanism) and endorsement of this document should be considered
+
+
+
+                                                  11/19/2020
+                                                                                                                 31
+=== PDF PAGE 47 ===
+    a high priority to build confidence among potential funding providers. Additional prioritization
+    maybe be required as nearly 50% of the activities in the NRS-AIP are ranked as high priority.
+
+22. The issue of land tenure security, governance, and land ownership was raised by several
+    stakeholders during this evaluation, pointing out that perhaps REDD+ is one of the options that can
+    catalyze improvement in land tenure security for indigenous communities. The proposal under the
+    NRS Strategic Objective 3.1, focusing on strengthening national and subnational capacity for an
+    improved coordination mechanism for national land use policy and planning, is important.
+    Clarifying the procedures for land allocation and defining the rights of provincial governments to
+    determine land-use allocations will incentivize local communities to take ownership of
+    interventions that lead to sustainable natural resource management and livelihoods. It is,
+    therefore, necessary to establish a clear coordination mechanism between central and subnational
+    government institutions and ensure adequate funding. REDD+ could leverage the Land Allocation
+    for Social and Economic Development Project III.
+
+23. Safeguards documents such as the ESMF were developed before the NRS-AIP. There is merit in
+    updating these documents to reflect the content of the NRS-AIP. There is now sufficient
+    understanding of the REDD+ architecture and strategic priorities in Cambodia. Therefore, an
+    effective SIS with clear objectives, information needs, functions, and institutional arrangements can
+    be institutionalized. However, there are concerns that the complexity of safeguards and limited
+    national expertise in implementation of a nesting system may limit the effectiveness of the REDD+
+    program in Cambodia. Stakeholders pointed out gaps in technical and operational capacity for
+    implementing social and environmental safeguards at the subnational level. This will require
+    training and preparation of guidelines and an ongoing extension of support services.
+
+24. The absence of an NFI was pointed out by many stakeholders including development partners.
+    Understandably, NFIs are costly exercises. However, there would be immense benefits in
+    developing a multi-purpose NFI, which can provide useful information for economic planning and
+    investment decisions as well as data on biodiversity indicators and forest health. The Monitoring
+    and Evaluation (M&E) Framework for the NRS-AIP mentions NFI as one of the indicators related to
+    forest and land use data management systems, but there is no explicit budget line for the NFI. The
+    NRS-AIP is an opportunity where financing the NFI could be considered.
+
+25. Clear rules and methodologies for carbon accounting, a fair system to share REDD+ benefits among
+    various stakeholders, and a registry or database to keep track of REDD+ emission reductions at
+    multiple spatial scales, and the designed “nested” system will build confidence to attract private
+    finance for forest conservation and enable carbon crediting at multiple scales (project, subnational,
+    national). Finalization and endorsement of the Regulatory Framework for REDD+ Projects (Prakas)
+    will be instrumental to unlock private finance for REDD+ actions and should be considered an
+    important priority.
+
+26. The design and endorsement of the Financial Mechanism to channel REDD+ finance and sustain the
+    costs of RTS operations will also be critical for the sustainability of Cambodia’s National REDD+
+    Programme. The RGC is encouraged to expedite the finalization and endorsement of the Financial
+    Mechanism.
+
+27. Endorsement of the reformed Institutional Arrangements for REDD+ implementation and efforts to
+    generate sustainable funding must be coupled with efforts to build a supportive institutional
+    framework. With the creation and staffing of technical units within the RTS, the RGC would invest
+    its own financial and human resources, and therefore, demonstrate a real ambition to achieve
+    REDD+ objectives, which will, in return, build trust and attract investments from potential investors
+    and donors.
+
+
+                                             11/19/2020
+                                                                                                            32
+=== PDF PAGE 48 ===
+28. Continuous support and capacity building are needed to:
+
+    •   Strengthen Institutional Arrangements and improve intersectoral coordination and broad-based
+        stakeholder engagement at national and subnational levels.
+    •   Enforce the Regulatory Framework for REDD+ projects and maintain the National REDD+ project
+        Database.
+    •   Mainstream gender considerations in REDD+ implementation at national and subnational levels.
+    •   Operate the NFMS and SIS, and monitor progress of REDD+ implementation.
+
+
+
+
+                                          11/19/2020
+                                                                                                       33
+=== PDF PAGE 49 ===
+I   LESSONS
+    This evaluation summarizes lessons learned and are highlighted by interviewees as follows:
+
+          Institutional reforms require political and economic commitment
+
+    Political support is essential to improve environmental governance. There has been a positive
+    response to the jurisdictional changes in 2016 and 2017 that resulted in the transfer of all
+    protected areas plus additional areas designated as Biodiversity Conservation Corridors from
+    MAFF to MoE. But there is also feedback that such reforms require expedient implementation of
+    relevant administrative, legal and regulatory instruments for such reforms to come into effect.
+
+
+          Land Tenure Security is important for local communities—it is an important
+          ingredient for REDD+
+
+    During the past decade of implementing REDD+ readiness in Cambodia, there has been constant
+    feedback that land tenure security and land governance are closely intertwined with rights of
+    indigenous peoples and local communities. This constant feedback reflects the complexity of
+    addressing land tenure security. Hence, interest groups and stakeholders advocate that the topic
+    should remain a priority and be reflected in natural resource management, climate change and
+    economic development strategies and dialogue. REDD+ success could be limited without
+    strengthening the capacities for participatory planning, promoting clarity about tenure rights for
+    communities, and facilitating investments in sustainable climate-smart livelihoods.
+
+
+          Broadening sectoral coordination will increase policy effectiveness
+
+    REDD+ implementation requires coordination and participation of all sectors and more effort is
+    need to mainstream REDD+ in non-core forestry sectors and sub-sectors at both the national and
+    subnational levels.
+    Coordination at the national level through the REDD+ Taskforce and the NCSD is an important
+    mitigation measure to reduce potential sectoral policy conflicts. However, the situation at the
+    subnational level is different as some stakeholders believe policy conflicts still happen because
+    coordination is much more complex and under-resourced. Many studies have highlighted that
+    focusing on community livelihoods at an early stage has a longer sustainable impact on reducing
+    deforestation and forest degradation when communities are given alternative sources of income
+    and poverty reduction.
+
+          Early preparation of Action and Investment Plans offers early opportunities for
+          accessing climate finance
+
+    There is an advantage in being an early mover, and Cambodia´s NRS-AIP needs to be finalized as
+    soon as possible. Neighbouring countries, such as Lao PDR and Vietnam, have been quick to
+    prepare proposals to access finance for emission reduction programs.
+
+
+          National Approach to REDD+ Implementation
+
+
+
+
+                                             11/19/2020
+                                                                                                         34
+=== PDF PAGE 50 ===
+The RGC has now elected to use a nested approach. This is an important and strategic decision,
+but one that could have been made during the REDD+ readiness process, developing the necessary
+systems and legislative instruments such as Prakas at an earlier stage. Going forward, Cambodia
+has an opportunity to ensure subnational projects are implemented with integrity and in line with
+national policies and guidelines.
+
+
+
+
+                                         11/19/2020
+                                                                                                    35
+=== PDF PAGE 52 ===
+                Annex 1.                 FCPF Output Status as of June 2020
+
+
+Output/Outcome and Description of
+                                             Current Status Description*                                                                                                                                                              Status
+Target
+Output 1: Strengthening of REDD+ management arrangements
+
+
+1.1 Support for National REDD+               Program Board, Taskforce and Consultation Group meetings were as planned but this will continue beyond FCPF-II
+readiness coordination mechanisms                                                                                                                                                                                                     Ongoing
+
+1.2 Capacity building and training for       A series of online consultation and discussion meetings with key institutions, and REDD+ project partners were conducted to design nested system, FRL update and allocation,
+REDD+ implementation                         GCF-SAP concept note. Held a series of REDD+ awareness raising and outreach events for sub-national administrations and university students
+                                             A three-day training workshop on gender integrated in REDD+ planning and action was successfully conducted March 25-27, 2019. Twenty-eight participants (22 female)
+                                             representing government institutions and national NGO partners attended.
+
+                                             A three-day training was also conducted February 20-22, 2019 to enable participants to understand how to use the safeguard training toolkit as a basis for trainings, UNFCCC             Complete
+                                             REDD+ safeguards requirements, overview of relevant REDD+ initiatives and requirements/ processes related to safeguards for the Green Climate Fund, implementation,
+                                             information recording and reporting on REDD+ safeguards (policies, law and regulations, environmental and social management framework and how to access grievance redress
+                                             mechanisms). Thirty-five representatives (9 women) of potential REDD+ implementors from the General Directorate of Administration for Nature Conservation and Protection
+                                             (GDANCP) and the General Directorate of Local Community (GDLC) of the Ministry of Environment (MoE), Forestry Administration (FA) and Fishery Administration (FiA), Ministry
+                                             of Agriculture, Forestry and Fisheries (MAFF), Ministry of Women Affairs (MoWA), National Council for Subnational Democratic Development, Ministry of Interior (NCDD/MoI),
+                                             Ministry of Land Management, Urban Planning and Construction ( MLMUPC), FCPF/UNDP, RECOFTC –
+1.3 Stakeholder engagement and               REDD+ programme website, Facebook and Twitter account regularly updated.
+communication                                     The 4th final two-day awareness raising workshop for subnational administration authorities was conducted August 6-7, 2018 in Kratie province. This event contributed to
+                                                  enhanced awareness and knowledge of 90 (17 women) representatives from diverse stakeholders’ groups including deputy provincial governors, directors/deputy directors
+                                                  of the provincial division of Inter sector, directors/deputy directors of provincial division of Investment and planning, directors/deputy directors of provincial department of
+                                                  environment, directors/deputy directors of provincial department of agriculture forestry and fishery, director/deputy directors of protected areas, Chiefs/vice chiefs of
+                                                  forest cantonment, Chiefs/vice chiefs of Fishery cantonment, governors/deputy of district governors, Chiefs/vice chiefs of Inter sector office at district level, and Chiefs/vice
+                                                  chiefs of commune councils from four provinces.
+                                                                                                                                                                                                                                      Ongoing
+                                                  Four two-day awareness raising workshops for community networks. The first event was conducted October 17-18, 2018 in Pursat Province for community networks from
+                                                  Kampong Spue, Kampong Chhnang, Seim Reap, Battambang and Pailin provinces. The second event was organized October 30-31, 2018 in Siem Reap for community
+                                                  networks from Pursat, Bantheay Mean Chey, Udar Meanchey, Preah Vihear and Kampong Thom Provinces. The third event was oDecember 5-6, 2018 in Kampong Cham
+                                                  Provinces for community networks from Kratie, Steoung Treng, Mondulkiri and Ratanakiri provinces. The fourth and final event was organized onDecember 11-12, 2018 for
+                                                  community networks from Koh Kong, Preah Sihanouk, Kampot and Kep provinces. These events have contributed to the enhanced awareness and knowledge of 303 (59
+                                                  women) representatives from diverse community networks including CF, CFi, CPA and IP networks.
+
+
+Output 2: Development of the NRS Action (or Investment) Plan and enabling policy instruments for REDD+
+
+
+
+
+                                                                                                                        45
+=== PDF PAGE 53 ===
+2.1 Development of NRS Action (or          Final draft of the AIP and the policy brief prepared and consulted with RTS and REDD+ partners.
+Investment) Plan and policy support for    AIP-NRS has been translated in Khmer. Currently the draft has been submitted to MAFF & MoE for final review and endorsement
+government agencies                        Online CG meeting conducted on June 12, 2020 to review the final draft of AIP-NRS.                                                                           Complete
+
+
+
+2.1.a. Mainstreaming Gender in             Disclosed
+Cambodia REDD+ Action and                                                                                                                                                                               Complete
+Investment Plan
+2.1.b. Monitoring and Evaluation           Disclosed
+(M&E) Framework developed,                                                                                                                                                                              Complete
+reviewed and validated.
+2.1.c. Action Plan for National Protect    Disclosed
+Area Strategic Management Plan (AP-                                                                                                                                                                     Complete
+NPASMP) prepared and endorsed.
+2.1.d. Final draft of NPSFP ready for      Disclosed
+                                                                                                                                                                                                        Complete
+endorsement by MAFF
+2.2. Development of a Safeguards           SIS Framework Disclosed
+Information System including                                                                                                                                                                            Ongoing
+Grievance Redress Mechanisms (GRM)
+2.2.a. Finalization of SIS and
+submission of the Sol to the UNFCCC
+                                           Environmental and Social management Framework (ESMF)                                                                                                         Complete
+                                           Framework for safeguards information system (SIS) including SIS web portal and database has been developed.
+                                           The RGC has submitted to the UNFCCC its first Summary of Information on how Cancun Safeguards will be addressed and respected during REDD+ implementation.
+
+
+2.2.b. Development of GRM                  As of December, 2019                                                                                                                                         Ongoing
+2.2.c. Testing operationalization of SIS   LoA to support pilot and improve Safeguards Information System Operations has been endorsed.                                                                 Ongoing
+                                           Work on the preparation of the safeguards report on the REDD+ pilot sites started.
+2.3. Development of elements for the       This is in progress but should be prioritized
+participation in GCF pilot for REDD+
+Results-based payments and other                                                                                                                                                                        Ongoing
+resource mobilization for REDD+
+implementation
+2.3.a. Development of a Concept Note       As of December 2019:
+to seek RBPs from GCF for the 2015-        Delayed. Await finalization of BUR TA to confirm REDD+ results that can be requested for RBP from REDD+.
+2016 period for submission to UNFCCC                                                                                                                                                                    Ongoing
+
+
+
+
+                                                                                                                  46
+=== PDF PAGE 61 ===
+    Annex 3.       Draft Extension Proposal
+
+This note presents the activities to be implemented in the framework of the extension of the FCPF-
+II project until March 2021.
+
+Proposed Extension period: 1st January - 31st March 2021
+
+    1. Institutional arrangements, inter-sectoral coordination and stakeholder engagement
+
+Inter-sectoral coordination and engagement with diverse stakeholders are key for the success of the
+Cambodia REDD+ Programme. Activities will support operations of the REDD+ Taskforce and REDD+
+Consultation Group during the 1st quarter of 2021.
+
+Inter-sectoral coordination and engagement with diverse stakeholders are key for the success of the
+Cambodia REDD+ Programme. Activities will support operations of the REDD+ Taskforce and REDD+
+Consultation Group during the 1st quarter of 2021.
+
+Activity 1.1: Organization of the quarterly meeting of the REDD+ Taskforce
+This activity will be used to present the latest developments of the Cambodia REDD+ Programme to
+the REDD+ Taskforce members. The results and recommendations of the FCPF-II project will be
+presented and discussed. A potential sustainability strategy for the operations of the REDD+ Taskforce
+will tentatively be discussed to ensure a smooth transition between the current FCPF support and the
+post FCPF phase.
+
+Activity 1.2 Organization of the quarterly meeting of the REDD+ Consultation Group
+As for the REDD+ Taskforce, this activity will be used to present the latest developments of the
+Cambodia REDD+ Programme to the REDD+ Consultation Group members. The results and
+recommendations of the FCPF-II project will be presented and discussed. A potential sustainability
+strategy for the operations of the REDD+ Consultation Group will tentatively be discussed to ensure a
+smooth transition between the current FCPF support and the post FCPF phase.
+
+Activity 1.3 Update of the Cambodia REDD+ website
+This activity will update the Cambodia REDD+ website and highlight the latest developments of the
+Cambodia REDD+ Programme, such as (i) the completion of the Warsaw Framework for REDD+, (ii) the
+development of the REDD+ Action & Investment Plan (incl. the reform of the Institutional
+Arrangements and initial Financial Architecture for REDD+ implementation) and (iii) the design of the
+nested system (and associated regulatory framework) for REDD+ projects. A special attention will be
+paid to present, detail and link the differetns web portals that will be used during REDD+
+implementation, such as the NFMS, the SIS, the National REDD+ Project Database and the M&E
+platform.
+
+
+
+    2. NFMS operations
+
+Activities will further define the institutional arrangements and strengthen the technical capacities
+for operating the NFMS, through the provision of institutional and technical capacity-building
+support to the newly appointed government officials of the MRV technical unit.
+
+Activity 2.1 Development of guidelines for NFMS operations
+
+                                                  49
+=== PDF PAGE 62 ===
+This activity aims to conclude the implementation of the NFMS as a long-term activity undertaken by
+the government. These guidelines search to formalize, within an institutional framework, the
+monitoring of the forest and land use sector by the MRV technical unit, enabling and strengthening
+the partnerships with existing stakeholders. Moreover, the guidelines will clarify the operations to
+support the REDD+ activities during the implementation phase.
+
+Activity 2.2. Training sessions of RTS officials on the practical use of guidelines for NFMS operations
+At least one training session will be organized to build the capacities of the RTS officials (especially
+the newly appointed staff of the MRV technical unit) on the guidelines for NFMS operations.
+
+    3. SIS operations
+
+Activities will further define the institutional arrangements and strengthen the technical capacities
+for operating the SIS.
+
+Activity 3.1. Development of guidelines for safeguards implementation and reporting through the
+SIS
+Practical guidelines will be developed to define and further describe the steps required for the
+safeguards implementation and reporting process through the SIS, such as:
+
+    •   Environmental and social impact assessment of potential impacts of REDD+ Policies and
+        Measures;
+    •   Environmental and social management framework and associated management plans to
+        address potential environmental and social impacts;
+    •   Data collection (on the implementation of the safeguards management plans) and recording
+        in the SIS;
+    •   Data aggregation and analysis;
+    •   Report on the implementation of the safeguards management plans;
+    •   Periodic compilation of the summary of information on how safeguards are addressed and
+        respected during REDD+ implementation.
+
+Activity 3.2. Launching of the safeguard’s website
+A communication event will be organized to officially launch, present and promote the SIS.
+
+    4. Regulatory Framework for REDD+ Projects and National REDD+ Project Database
+
+Activity 4.1 Development of guidelines for the operationalization of the regulatory framework for
+REDD+ Projects
+The Regulatory Framework for REDD+ Projects (Prakas) refers to different “guidelines” that need to
+be developed for the full operation of the nested system for REDD+ implementation in Cambodia. The
+different guidelines will target different users (at least the project proponents and the REDD+
+Taskforce Secretariat (RTS) staff), as they will be related to different parts of the registration,
+assessment, monitoring and verification processes. The RTS will take the opportunity of the FCPF-II
+project extension to initiate the development of the following guidelines during the 1st quarter of
+2021.
+
+
+
+
+                                                    50
+=== PDF PAGE 63 ===
+ Guideline                      Target user(s)   Comments
+32. Guidelines for project      RTS & project    Practical guidelines to detail the requirements and steps to
+    registration in the NRPD    proponents       register a project, with:
+                                                 • Development, description and location [where to
+                                                     download] of the templates associated with the various
+                                                     steps (e.g. Concept note template, LoNO Request Form
+                                                     (with description of the fields, and related evidence
+                                                     required), REDD+ registration form (Annex 10 of the Sub-
+                                                     Decree), with description of the fields, etc.);
+                                                 • How the RTS informs the proponent on the status of the
+                                                     process, following the registration;
+                                                 • How the proponent may appeal a decision
+33. Guidelines for the roster   RTS & REDD+      Linked to review process for entry to NRPD outlined in draft
+    selection & REDD+ project   Project Review   Prakas
+    assessment                  Team
+34. Guidelines for the          RTS, database    Practical guidelines to be based on the reports & results from
+    management of the NRPD      manager          the IT company designing the NRPD database and web portal
+    (database and web portal)                    and will include guidelines to:
+                                                 • manage the database and web portal;
+                                                 • record findings and update the status of projects;
+                                                 • etc.
+35. Guidelines for monitoring   RTS & project    Practical guidelines to monitor the ER results and implement
+    & QA/QC of ER results       proponents       QA/QC procedures, including:
+                                                 • General specifications of data, methods and results of the
+                                                     FRL (stratification, REDD+ activities, pool and gases);
+                                                 • Procedures to send, store, use and integrate the data
+                                                     sent by projects;
+                                                 • Procedures to access to the most up-to-date AD, EF and
+                                                     emissions (access to the NFMS, EF database, GHG-I, etc.);
+                                                 • General guidelines to monitor the results, describing the
+                                                     methods to develop and update AD, EF and
+                                                     emission/removal results. All projects must follow the
+                                                     NFI field manual to collect biomass information;
+                                                 • Guidelines for the RTS to conduct the QA/QC of data
+                                                     provided by projects.
+
+
+Activity 4.2. Development of a JNR proposal
+The RTS will take the opportunity of the FCPF-II project extension to initiate the development of a JNR
+(Jurisdictional and Nested REDD+) proposal to be submitted to VERRA’s JNR framework. Based on the
+work carried out in 2020 to develop the nested system, this activity will help ensuring that future
+nested projects (and their freshly allocated new baselines) comply with VERRA’s VCS (Verified Carbon
+Standard) standard and can generate REDD+ finance on the voluntary carbon markets.
+
+    5. Resources mobilization
+
+Activity 5.1. Development of a GCF-SAP funding proposal
+The FCPF project is currently supporting the RCG to develop a concept note on “Moving Towards
+REDD+ Implementation through Private Sector Engagement in REDD+ Actions” to be submitted to the
+GCF-SAP funding window. To the extent in which the GCF's feedback on the concept would be positive,
+this activity will contribute to the development of the concept into a full funding proposal.
+
+
+
+                                                   51
+=== PDF PAGE 64 ===
+BUDGET
+
+
+                               Thematic areas & Activities                                     Budget Available
+
+Institutional arrangements, inter-sectoral coordination and stakeholder engagement            15,000
+Organization of the quarterly meeting of the REDD+ Taskforce
+Organization of the quarterly meeting of the REDD+ Consultation Group
+Update of the Cambodia REDD+ website
+NFMS operations                                                                               29,000
+Development of guidelines for NFMS operations
+Training sessions of RTS officials on the practical use of guidelines for NFMS operations
+SIS operations                                                                                50,000
+Development of guidelines for safeguards implementation and reporting through the SIS
+Launching of the safeguards website
+Regulatory Framework for REDD+ Projects and National REDD+ Project Database                   90,000
+Development of guidelines for the operationalization of the regulatory framework for
+REDD+ Projects
+Development of a JNR proposal
+Resources mobilization                                                                        0
+                                                                                              Existing contract to
+Development of GCF-SAP Funding Proposal
+                                                                                              be ammended
+                                                                                      Total   184,000
+GMS                                                                                           16,000
+                                                                               Grand total    200,000
+
+
+
+
+                                                     52
+
