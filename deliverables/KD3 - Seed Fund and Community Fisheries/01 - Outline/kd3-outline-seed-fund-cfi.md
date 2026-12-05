@@ -15,8 +15,8 @@ The Seed Fund for Country Packages for Forests, Nature and Climate (the Seed Fun
 1. Can you share the Country Package and Seed Fund design documents, and confirm whether they cover coastal areas, CI Cambodia priority sites or CFis?
 2. Which part of the Ministry of Environment (MoE) holds the package, and does the design include the Ministry of Agriculture, Forestry and Fisheries (MAFF) and its General Department of Fisheries (GDF), which are responsible for CFis?
 3. Length: Option A (suggested) is 4-5 pages of main text plus candidate project profiles in an annex of up to 3 pages. Option B is 4-5 pages in total, with the candidates in a table.
-4. Should the Koh Kong restoration candidate stay in?
-5. Does CI Cambodia work with GDF, Landesa or the Fisheries Action Coalition Team (FACT) at any of these sites?
+4. Should the restoration project type stay in?
+5. Which coastal provinces does CI Cambodia work in, and with which partners?
 
 The terms of reference allow one round of CI comments on this outline and one on the draft. Please send all outline comments together.
 
@@ -43,15 +43,15 @@ The terms of reference allow one round of CI comments on this outline and one on
 - **5-10 years:** carbon benefit-sharing, once carbon ownership, nesting and long-term CFi rights are in place.
 - For each option: who receives payment, how it reaches members and how complaints are handled (Table 2).
 
-## 5. Candidate projects
+## 5. Candidate project types
 
-Three to five candidates, each linked to a Task 2 project idea, with consent before any site is chosen:
+Three to five project types at a strategic level, each linked to a Task 2 project idea. No community or site is named; site choice follows the Country Package design and the consent of CFis and other affected users.
 
-1. Prek Kampong Smach CFi mangrove stewardship (Preah Sihanouk).
-2. Kampot and Kep seagrass protection.
-3. Koh Kresna Lok CFi mangrove and seagrass (Kampot).
-4. Land rights for mangrove and seagrass CFis.
-5. Optional: mangrove restoration in Koh Kong.
+1. Mangrove stewardship by CFis.
+2. Seagrass protection with CFis and fisheries conservation areas.
+3. Stewardship alongside an existing carbon project.
+4. Land and resource rights for CFis whose areas include mangrove or seagrass.
+5. Optional: restoration of degraded and converted mangroves.
 
 ## 6. Conditions and likely timeline
 
@@ -65,7 +65,7 @@ Three to five candidates, each linked to a Task 2 project idea, with consent bef
 | --- | --- | --- |
 | Table 1 | Legal instruments and what they allow | Each instrument, what it allows, its status, and open questions |
 | Table 2 | Payment options by timeframe | Recipient, channel, conditions and complaints route for each option |
-| Table 3 | Candidate projects compared | Province, ecosystem, CFis, payment and carbon routes, overlaps and who could lose access |
+| Table 3 | Candidate project types compared | Ecosystem, payment and carbon routes, prerequisites and who could lose access |
 | Figure 1 | From pilot to full scale | Seed Fund pilot, preparation, then Country Package scale-up (conceptual) |
 | Figure 2 | Who decides on blue carbon payments in CFi areas | Institutions, rights, agreements and payment flows (conceptual) |
 
