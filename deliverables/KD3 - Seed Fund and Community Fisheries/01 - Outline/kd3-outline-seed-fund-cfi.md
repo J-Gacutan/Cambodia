@@ -48,17 +48,10 @@ Four project types at a strategic level, linked to Task 2 project ideas where on
 3. Stewardship alongside an existing carbon project, so that stewardship payments and carbon revenue are tested at one site (specific to Task 3).
 4. Land and resource rights for CFis whose areas include mangrove or seagrass, a prerequisite for carbon benefit-sharing (Task 2, project idea 4).
 
-## 5. Payment options for Community Fisheries
+## 5. Conditions and likely timeline
 
-- **Seed Fund Phase 1 (2026-2027), design; Phase 2 (2027-2031), pilots:** stewardship grants tied to agreed activities, such as patrols, boundary maintenance and monitoring of mangrove and seagrass.
-- **Late Phase 2, if the rules are issued:** results-based payments and payments for ecosystem services, once the rules, monitoring and a buyer exist.
-- **After 2031, under the Country Package:** carbon benefit-sharing, once carbon ownership, nesting and long-term CFi rights are in place. Blue carbon revenue is a build beyond the Seed Fund; the Seed Fund prepares for it.
-- For each option: who receives payment, how it reaches members and how complaints are handled (Table 2).
-- Each option is checked against the Seed Fund's safeguards on stakeholder engagement, gender inclusion and grievance mechanisms,[^sf] including women's share of payments, fishers who are not CFi members, and capture of benefits by committee members.
-
-## 6. Conditions and likely timeline
-
-- What must be in place first for each option, the lead agency, and which Seed Fund phase could fund it, using the same milestones as Task 1.
+- What must be in place first for each project type, the lead agency, and which Seed Fund phase could fund it, using the same milestones as Task 1.
+- The draft will add payment options for CFis, keeping direct stewardship payments separate from carbon benefit-sharing.
 
 ---
 
@@ -67,8 +60,7 @@ Four project types at a strategic level, linked to Task 2 project ideas where on
 | No. | Title | Description |
 | --- | --- | --- |
 | Table 1 | Legal instruments and what they allow for blue carbon | Each instrument, what it allows for mangrove and seagrass in CFi areas, its status, and open questions |
-| Table 2 | Payment options by timeframe | Recipient, channel, conditions and complaints route for each option |
-| Table 3 | Candidate project types compared | Ecosystem, payment and carbon routes, prerequisites and who could lose access |
+| Table 2 | Candidate project types compared | Ecosystem, payment and carbon routes, prerequisites and who could lose access |
 
 [^cir]: CI, CI Cambodia and International Blue Carbon Institute (2026) Recommendations for a National Roadmap for Blue Carbon Ecosystems in Cambodia. October.
 [^ci26]: CI Cambodia (2026) Conserving and restoring Cambodia's coastal blue carbon habitats: policy and finance analysis and stakeholder mapping. Phnom Penh: Conservation International Cambodia, June.
