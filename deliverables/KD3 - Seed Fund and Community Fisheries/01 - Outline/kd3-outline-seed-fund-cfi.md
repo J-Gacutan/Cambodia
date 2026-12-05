@@ -38,14 +38,7 @@ Each condition is assessed for what it means for mangrove and seagrass in CFi ar
 - **Payments for ecosystem services and carbon rights:** the rules still needed before mangrove and seagrass services, and mangrove carbon, can be paid for.
 - Each open question is named with the ministry that can answer it (Table 1).
 
-## 4. Payment options for Community Fisheries
-
-- **0-2 years:** stewardship grants tied to agreed activities, such as patrols, boundary maintenance and monitoring of mangrove and seagrass.
-- **3-5 years:** results-based payments and payments for ecosystem services, once the rules, monitoring and a buyer exist.
-- **5-10 years:** carbon benefit-sharing, once carbon ownership, nesting and long-term CFi rights are in place.
-- For each option: who receives payment, how it reaches members and how complaints are handled (Table 2).
-
-## 5. Candidate project types
+## 4. Candidate project types
 
 Four project types at a strategic level, each linked to a Task 2 project idea. No community or site is named; site choice follows the Country Package design and the consent of CFis and other affected users.
 
@@ -53,6 +46,13 @@ Four project types at a strategic level, each linked to a Task 2 project idea. N
 2. Seagrass protection with CFis and fisheries conservation areas.
 3. Stewardship alongside an existing carbon project.
 4. Land and resource rights for CFis whose areas include mangrove or seagrass.
+
+## 5. Payment options for Community Fisheries
+
+- **0-2 years:** stewardship grants tied to agreed activities, such as patrols, boundary maintenance and monitoring of mangrove and seagrass.
+- **3-5 years:** results-based payments and payments for ecosystem services, once the rules, monitoring and a buyer exist.
+- **5-10 years:** carbon benefit-sharing, once carbon ownership, nesting and long-term CFi rights are in place.
+- For each option: who receives payment, how it reaches members and how complaints are handled (Table 2).
 
 ## 6. Conditions and likely timeline
 
