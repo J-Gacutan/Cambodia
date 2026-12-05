@@ -51,7 +51,7 @@ Three to five project types at a strategic level, each linked to a Task 2 projec
 2. Seagrass protection with CFis and fisheries conservation areas.
 3. Stewardship alongside an existing carbon project.
 4. Land and resource rights for CFis whose areas include mangrove or seagrass.
-5. Optional: restoration of degraded and converted mangroves.
+5. Optional: restoration of degraded and converted mangroves, including mixed mangrove-shrimp systems (silvofishery) drawing on Viet Nam's experience.
 
 ## 6. Conditions and likely timeline
 

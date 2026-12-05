@@ -97,6 +97,8 @@ Each profile is linked to a project idea in Task 2, so the two notes can be read
 5. **Optional: restoring degraded and converted mangroves in Koh Kong.**
    - Strongest carbon case (Task 2, project idea 2), but it overlaps the Krasop project and pond ownership is unclear.
    - Included only if CI wants a restoration candidate.
+   - **Variant: mixed mangrove-shrimp systems (silvofishery).** Ponds keep a set share of mangrove while shrimp farming continues, as in Viet Nam's Mekong Delta.[^silvo] This lowers what pond holders give up, which makes it a way to address loss of access. It is a 3-5 year option that needs clear pond tenure and the payments-for-ecosystem-services regulations, and Viet Nam is a reference point, not a template: its model rests on household land contracts and certified shrimp markets, which Cambodia lacks. Mangrove share and shrimp yield trade off, so carbon gains per hectare are lower than under full restoration.
+   <!-- TODO before drafting: verify the Vietnamese legal basis (forest land allocation contracts and mangrove-to-pond ratio, payments for forest environmental services extended to aquaculture) against the decrees, and read Joffre et al. 2015 and Lai et al. 2022. Leads: BCAF repo, 7. Report converter/BCAF - Silvofisheries accounting/evidence/s10499-025-02056-y.pdf (Anggoro et al. 2025). -->
 
 ## 6. Conditions and likely timeline
 
@@ -143,3 +145,4 @@ Under option A, the candidate profiles go in the annex. Tables 1 and 3 go in the
 [^ndc]: Royal Government of Cambodia (2025) Nationally Determined Contribution 3.0; Ministry of Environment (2026) National Biodiversity Strategy and Action Plan 2026-2030.
 [^vcs]: Verra registry, project VCS 5071.
 [^pv]: Plan Vivo Foundation, Plan Vivo Standard.
+[^silvo]: Joffre et al. (2015) What drives the adoption of integrated shrimp mangrove aquaculture in Vietnam? Ocean and Coastal Management 114; Lai et al. (2022) A closer look into shrimp yields and mangrove coverage ratio in integrated mangrove-shrimp farming systems in Ca Mau, Vietnam. Aquaculture International 30.
