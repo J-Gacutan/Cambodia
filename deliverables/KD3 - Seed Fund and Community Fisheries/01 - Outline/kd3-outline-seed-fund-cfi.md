@@ -43,10 +43,10 @@ Each condition is assessed for what it means for mangrove and seagrass in CFi ar
 
 Four project types at a strategic level, linked to Task 2 project ideas where one applies. No community or site is named; site choice follows the Country Package design and the consent of CFis and other affected users.
 
-1. Mangrove stewardship by CFis (Task 2, project idea 1).
-2. Seagrass protection with CFis and fisheries conservation areas (Task 2, project idea 3).
+1. Mangrove stewardship by CFis (Task 2, project idea 2).
+2. Seagrass protection with CFis and fisheries conservation areas (Task 2, project idea 4).
 3. Stewardship alongside an existing carbon project, so that stewardship payments and carbon revenue are tested at one site (specific to Task 3).
-4. Land and resource rights for CFis whose areas include mangrove or seagrass, a prerequisite for carbon benefit-sharing (Task 2, project idea 4).
+4. Land and resource rights for CFis whose areas include mangrove or seagrass, a prerequisite for carbon benefit-sharing (specific to Task 3).
 
 ## 5. Conditions and likely timeline
 
