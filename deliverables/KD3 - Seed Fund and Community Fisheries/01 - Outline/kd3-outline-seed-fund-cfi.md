@@ -8,17 +8,13 @@ The Seed Fund for Country Packages for Forests, Nature and Climate (the Seed Fun
 
 - The note turns CI's *Recommendations for a National Roadmap for Blue Carbon Ecosystems in Cambodia*[^cir] and CI Cambodia's June 2026 policy and finance report[^ci26] into pilots the package could fund.
 - It covers only where policy, blue carbon ecosystems (mangroves and seagrass, and tidal marsh where there are data) and CFis meet.
+- Length: 4-5 pages of main text, with project profiles in an annex of up to 3 pages.
 - This outline draws on the Seed Fund's public pages.[^sf] The draft will follow the Country Package and Seed Fund design documents once CI shares them.
 
 ## Questions for CI Cambodia
 
 1. Can you share the Country Package and Seed Fund design documents, and confirm whether they cover coastal areas, CI Cambodia priority sites or CFis?
 2. Which part of the Ministry of Environment (MoE) holds the package, and does the design include the Ministry of Agriculture, Forestry and Fisheries (MAFF) and its General Department of Fisheries (GDF), which are responsible for CFis?
-3. Length: Option A (suggested) is 4-5 pages of main text plus candidate project profiles in an annex of up to 3 pages. Option B is 4-5 pages in total, with the candidates in a table.
-4. Should the restoration project type stay in?
-5. Which coastal provinces does CI Cambodia work in, and with which partners?
-
-The terms of reference allow one round of CI comments on this outline and one on the draft. Please send all outline comments together.
 
 ## 1. Why blue carbon and Community Fisheries belong in the package
 
@@ -34,24 +30,29 @@ The terms of reference allow one round of CI comments on this outline and one on
 
 *A high-level summary from public law and CI documents. This is not a legal review or legal opinion.*
 
-- Land and resource rights of CFis and Community Protected Areas, agreements, payments for ecosystem services and carbon rights. Each open question is named with the ministry that can answer it (Table 1).
+Each condition is assessed for what it means for mangrove and seagrass in CFi areas, not for CFis in general:
+
+- **Rights over mangrove and seagrass areas:** whether CFi and Community Protected Area rights cover these ecosystems, and whether they last long enough for blue carbon (crediting periods run 20 years or more).
+- **Jurisdiction:** which ministry is responsible for mangrove and seagrass inside and outside protected areas and fisheries management areas.
+- **Agreements:** who can sign stewardship or carbon agreements for mangrove and seagrass in a CFi area.
+- **Payments for ecosystem services and carbon rights:** the rules still needed before mangrove and seagrass services, and mangrove carbon, can be paid for.
+- Each open question is named with the ministry that can answer it (Table 1).
 
 ## 4. Payment options for Community Fisheries
 
-- **0-2 years:** stewardship grants tied to agreed activities, such as patrols, restoration and monitoring.
+- **0-2 years:** stewardship grants tied to agreed activities, such as patrols, boundary maintenance and monitoring of mangrove and seagrass.
 - **3-5 years:** results-based payments and payments for ecosystem services, once the rules, monitoring and a buyer exist.
 - **5-10 years:** carbon benefit-sharing, once carbon ownership, nesting and long-term CFi rights are in place.
 - For each option: who receives payment, how it reaches members and how complaints are handled (Table 2).
 
 ## 5. Candidate project types
 
-Three to five project types at a strategic level, each linked to a Task 2 project idea. No community or site is named; site choice follows the Country Package design and the consent of CFis and other affected users.
+Four project types at a strategic level, each linked to a Task 2 project idea. No community or site is named; site choice follows the Country Package design and the consent of CFis and other affected users.
 
 1. Mangrove stewardship by CFis.
 2. Seagrass protection with CFis and fisheries conservation areas.
 3. Stewardship alongside an existing carbon project.
 4. Land and resource rights for CFis whose areas include mangrove or seagrass.
-5. Optional: restoration of degraded and converted mangroves, including mixed mangrove-shrimp systems (silvofishery) drawing on Viet Nam's experience.
 
 ## 6. Conditions and likely timeline
 
@@ -63,7 +64,7 @@ Three to five project types at a strategic level, each linked to a Task 2 projec
 
 | No. | Title | Description |
 | --- | --- | --- |
-| Table 1 | Legal instruments and what they allow | Each instrument, what it allows, its status, and open questions |
+| Table 1 | Legal instruments and what they allow for blue carbon | Each instrument, what it allows for mangrove and seagrass in CFi areas, its status, and open questions |
 | Table 2 | Payment options by timeframe | Recipient, channel, conditions and complaints route for each option |
 | Table 3 | Candidate project types compared | Ecosystem, payment and carbon routes, prerequisites and who could lose access |
 | Figure 1 | From pilot to full scale | Seed Fund pilot, preparation, then Country Package scale-up (conceptual) |

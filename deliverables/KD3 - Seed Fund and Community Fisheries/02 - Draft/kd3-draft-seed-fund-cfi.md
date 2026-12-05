@@ -1,5 +1,6 @@
 # Task 3: Blue carbon and Community Fisheries in the Country Package and Seed Fund design
 
+<!-- Decisions 5 Dec 2026: length option A; no restoration candidate; name no other NGOs or partners. Section 3 must tie each legal condition to mangrove and seagrass. -->
 <!-- Working template for the Task 3 draft (due 15 Dec 2026). Started from the long outline v0.2 of 5 Dec 2026. Expand each section into prose; remove the Questions for CI section and this comment before sending. -->
 
 ---
@@ -18,12 +19,7 @@ The Seed Fund for Country Packages for Forests, Nature and Climate (the Seed Fun
 ## Questions for CI Cambodia
 
 1. Can you share the Country Package and Seed Fund design documents, or confirm whether they include coastal areas? Please also share any CI Cambodia priority sites or CFis.
-2. Which length do you prefer? Option A (suggested): 4-5 pages of main text, with 3 to 5 candidate project profiles in an annex of up to 3 pages. Option B: 4-5 pages in total, with three profiles shortened into a table.
-3. Should the Koh Kong restoration candidate stay in?
-4. Does CI Cambodia work with the General Department of Fisheries (GDF), Landesa or the Fisheries Action Coalition Team (FACT) on any of these sites?
-5. Which part of the Ministry of Environment (MoE) holds the Country Package, and does the design include the Ministry of Agriculture, Forestry and Fisheries (MAFF) and GDF, who are responsible for CFis?
-
-The terms of reference allow one round of CI comments on this outline and one on the draft text. Please send all outline comments together, so that the draft of 15 December can reflect them.
+2. Which part of the Ministry of Environment (MoE) holds the Country Package, and does the design include the Ministry of Agriculture, Forestry and Fisheries (MAFF) and GDF, who are responsible for CFis?
 
 ## 1. Why blue carbon and Community Fisheries belong in the package
 
@@ -94,12 +90,6 @@ Each profile is linked to a project idea in Task 2, so the two notes can be read
    - The CFi is named in the VCS 5071 project area, so the pilot would work with that project, not compete with it. This tests how stewardship payments and an existing carbon project can share one site (Task 2, project idea 1).
 4. **Land rights for mangrove and seagrass CFis (several provinces).** This is the blue carbon land-rights pilot that CI's roadmap recommendations call for: boundary marking, inventory and registration of assets. It is a prerequisite for carbon benefit-sharing and supports Task 2, project idea 4.
    - Only for CFis whose areas include mangrove or seagrass, and only for the rights a stewardship payment or carbon agreement needs. Not general CFi land registration.
-5. **Optional: restoring degraded and converted mangroves in Koh Kong.**
-   - Strongest carbon case (Task 2, project idea 2), but it overlaps the Krasop project and pond ownership is unclear.
-   - Included only if CI wants a restoration candidate.
-   - **Variant: mixed mangrove-shrimp systems (silvofishery).** Ponds keep a set share of mangrove while shrimp farming continues, as in Viet Nam's Mekong Delta.[^silvo] This lowers what pond holders give up, which makes it a way to address loss of access. It is a 3-5 year option that needs clear pond tenure and the payments-for-ecosystem-services regulations, and Viet Nam is a reference point, not a template: its model rests on household land contracts and certified shrimp markets, which Cambodia lacks. Mangrove share and shrimp yield trade off, so carbon gains per hectare are lower than under full restoration.
-   <!-- TODO before drafting: verify the Vietnamese legal basis (forest land allocation contracts and mangrove-to-pond ratio, payments for forest environmental services extended to aquaculture) against the decrees, and read Joffre et al. 2015 and Lai et al. 2022. Leads: BCAF repo, 7. Report converter/BCAF - Silvofisheries accounting/evidence/s10499-025-02056-y.pdf (Anggoro et al. 2025). -->
-
 ## 6. Conditions and likely timeline
 
 A short passage that links each long-term option to what must be in place first, the responsible agency, and whether Seed Fund Phase 1 (2026-2027) or Phase 2 (2027-2031) could fund it. It uses the same milestones as Task 1 (the National REDD+ Strategy revision, the next Biennial Transparency Report, the Article 6 Operations Manual revision, the next Forest Reference Emission Level and the next NDC), so the three notes give one timeline. The main dependency: carbon benefit-sharing cannot start until carbon ownership rules, nesting and CFi rights that last as long as the crediting period are in place, so stewardship payments carry the pilots until then.
@@ -108,7 +98,7 @@ A short passage that links each long-term option to what must be in place first,
 
 ## Annex: proposed tables and figures
 
-Under option A, the candidate profiles go in the annex. Tables 1 and 3 go in the main text, and Table 2 follows the profiles in the annex. All use sources already held.
+The candidate profiles go in the annex (length option A, agreed). Tables 1 and 3 go in the main text, and Table 2 follows the profiles in the annex. All use sources already held.
 
 ### Tables:
 
@@ -116,7 +106,7 @@ Under option A, the candidate profiles go in the annex. Tables 1 and 3 go in the
 | --- | --- | --- |
 | 1 | Legal instruments and what they allow | The legal framework in one place: each instrument and what it allows, what it does not, and its status (in force, pending or unconfirmed), with open questions and the ministry that can answer them |
 | 2 | Payment options by timeframe | For each option: timeframe, who receives the payment, the delivery channel, conditions, how complaints are handled and a reference point |
-| 3 | Candidate projects compared | One row per candidate: province, ecosystem, CFis, payment and carbon routes, overlap with registered projects and who could lose access. Under option B this replaces the profiles |
+| 3 | Candidate projects compared | One row per candidate: province, ecosystem, CFis, payment and carbon routes, overlap with registered projects and who could lose access |
 
 ### Figures:
 
@@ -145,4 +135,3 @@ Under option A, the candidate profiles go in the annex. Tables 1 and 3 go in the
 [^ndc]: Royal Government of Cambodia (2025) Nationally Determined Contribution 3.0; Ministry of Environment (2026) National Biodiversity Strategy and Action Plan 2026-2030.
 [^vcs]: Verra registry, project VCS 5071.
 [^pv]: Plan Vivo Foundation, Plan Vivo Standard.
-[^silvo]: Joffre et al. (2015) What drives the adoption of integrated shrimp mangrove aquaculture in Vietnam? Ocean and Coastal Management 114; Lai et al. (2022) A closer look into shrimp yields and mangrove coverage ratio in integrated mangrove-shrimp farming systems in Ca Mau, Vietnam. Aquaculture International 30.
