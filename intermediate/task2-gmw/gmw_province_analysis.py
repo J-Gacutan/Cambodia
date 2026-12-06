@@ -122,16 +122,16 @@ def main():
         ax.set_xlim(*xlim), ax.set_ylim(*ylim)
         ax.set_aspect(1 / np.cos(np.radians(np.mean(ylim))))
 
-    def furniture(ax, key_layers, legend_handles, focus, name, zooms=()):
+    def furniture(ax, key_layers, legend_handles, focus, name, zooms=(), inset_loc="upper right"):
         # House layout (map-figure skill): locator inset top right, north arrow top left,
         # legend stacked above the scale bar at bottom right; zoom insets float over empty sea.
-        ins = me.add_locator_inset(ax, nation, focus, loc="upper right", width=0.27, height=0.27,
+        ins = me.add_locator_inset(ax, nation, focus, loc=inset_loc, width=0.27, height=0.27,
                                    neighbours=neigh, label="Cambodia", sea_color="white", flush=True)
         sb, _ = me.add_scale_bar(ax, loc="lower right", segments=4)
         leg = me.add_legend_flush(ax, legend_handles, loc="lower left")
         me.add_graticule(ax)
         avoid = [leg, ins] + sb
-        na = me.add_north_arrow(ax, loc="upper left")
+        na = me.add_north_arrow(ax, loc="upper right" if inset_loc == "upper left" else "upper left")
         arts = {"legend": leg, "inset": ins, "north arrow": na[0]}
         for i, (bounds, rect, draw, title) in enumerate(zooms):
             arts[f"zoom {title}"] = me.add_zoom_inset(ax, bounds, rect, draw, title=title)
@@ -217,7 +217,7 @@ def main():
     handles = [Patch(color="#2E7D32", label="Mangrove in 2010 and 2025"),
                Patch(color="#C2185B", label="Lost since 2010"),
                Patch(color="#F9A825", label="Gained since 2010")]
-    furniture(ax, key, handles, prov[prov[name_col] == ps].union_all(), "map-b2")
+    furniture(ax, key, handles, prov[prov[name_col] == ps].union_all(), "map-b2", inset_loc="upper left")
     ax.set_title("Preah Sihanouk: mangrove change, 2010 to 2025", fontsize=11, fontweight="bold")
     fig.text(0.01, 0.012, "Source: Global Mangrove Watch v4.1.12 (CC BY 4.0); geoBoundaries KHM ADM1; Natural Earth v5.1.1. "
              "Change at single pixels (~30 m) may be classification noise.\nWGS 84 (EPSG:4326); scale bar true at map "
