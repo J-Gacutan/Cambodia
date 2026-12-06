@@ -121,19 +121,23 @@ def main():
         khm.plot(ax=ax, facecolor=LAND, edgecolor="#BBBBBB", linewidth=0.3)
         ax.set_xlim(*xlim), ax.set_ylim(*ylim)
         ax.set_aspect(1 / np.cos(np.radians(np.mean(ylim))))
-        ax.set_xticks([]), ax.set_yticks([])
 
     def furniture(ax, key_layers, legend_handles, focus, name, zooms=()):
         # House layout (map-figure skill): locator inset top right, north arrow top left,
         # legend stacked above the scale bar at bottom right; zoom insets float over empty sea.
         ins = me.add_locator_inset(ax, nation, focus, loc="upper right", width=0.27, height=0.27,
-                                   neighbours=neigh, label="Cambodia", sea_color="white")
-        me.add_scale_bar(ax, loc="lower right", segments=4)
-        leg = me.add_legend_above(ax, legend_handles, anchor_y=0.13)
+                                   neighbours=neigh, label="Cambodia", sea_color="white", flush=True)
+        sb, _ = me.add_scale_bar(ax, loc="lower right", segments=4)
+        leg = me.add_legend_flush(ax, legend_handles, loc="lower left")
+        me.add_graticule(ax)
+        avoid = [leg, ins] + sb
         na = me.add_north_arrow(ax, loc="upper left")
         arts = {"legend": leg, "inset": ins, "north arrow": na[0]}
         for i, (bounds, rect, draw, title) in enumerate(zooms):
             arts[f"zoom {title}"] = me.add_zoom_inset(ax, bounds, rect, draw, title=title)
+            avoid.append(arts[f"zoom {title}"])
+        for code, nm in (("THA", "THAILAND"), ("VNM", "VIET NAM")):
+            me.label_inside(ax, neigh[neigh.ADM0_A3 == code], nm, avoid=avoid, fontsize=7, color="#777777", zorder=5)
         for t in ax.texts:
             if t.get_text() not in ("N",):
                 me.halo(t)
@@ -167,9 +171,7 @@ def main():
               "Kampot": (104.35, 10.95), "Kep": (104.33, 10.62)}
     for n, (x, y) in lab_xy.items():
         ax.text(x, y, n, fontsize=8, ha="center", color="#333333", zorder=5)
-    ax.text(102.72, 12.05, "THAILAND", fontsize=7, color="#777777", ha="center", zorder=5)
-    ax.text(0.97, 0.36, "VIET NAM", transform=ax.transAxes, fontsize=7, color="#777777", ha="right", zorder=5)
-    ax.text(103.25, 10.12, "Gulf of Thailand", fontsize=8, color="#5A7FA0", style="italic", ha="center", zorder=5)
+    ax.text(102.80, 10.15, "Gulf of Thailand", fontsize=8, color="#5A7FA0", style="italic", ha="center", zorder=5)
     key = [("mangrove 2025", (ext[2025] & any_prov, extent_all))] + [(k, g) for k, g in vcs.items()]
     handles = [Patch(color="#2E7D32", label="Mangrove 2025 (GMW v4.1.12)")] + [
         Line2D([], [], color=CI_BLUE, linestyle=ls, label=f"{k} project boundary") for k, ls in zip(vcs, styles)] + [
@@ -179,9 +181,9 @@ def main():
         return (x0 - pad, y0 - pad, x1 + pad, y1 + pad)
     zooms = []
     if "VCS 5584" in vcs:
-        zooms.append((zb(vcs["VCS 5584"], 0.03), [0.02, 0.40, 0.30, 0.30], draw_zoom, "VCS 5584"))
+        zooms.append((zb(vcs["VCS 5584"], 0.03), [0.02, 0.29, 0.25, 0.25], draw_zoom, "VCS 5584"))
     if "VCS 5071" in vcs:
-        zooms.append((zb(vcs["VCS 5071"], 0.02), [0.30, 0.03, 0.34, 0.24], draw_zoom, "VCS 5071"))
+        zooms.append((zb(vcs["VCS 5071"], 0.02), [0.38, 0.04, 0.30, 0.22], draw_zoom, "VCS 5071"))
     furniture(ax, key, handles, prov.union_all(), "map-b1", zooms)
     ax.set_title("Mangrove extent in Cambodia's four coastal provinces, 2025", fontsize=11, fontweight="bold")
     fig.text(0.01, 0.012, "Sources: Global Mangrove Watch v4.1.12 (CC BY 4.0); geoBoundaries KHM ADM1; Natural Earth "
