@@ -123,27 +123,20 @@ def main():
         ax.set_aspect(1 / np.cos(np.radians(np.mean(ylim))))
         ax.set_xticks([]), ax.set_yticks([])
 
-    def furniture(ax, key_layers, legend_handles, focus, name):
-        corners = ["lower left", "lower right", "upper left", "upper right"]
-        leg, leg_loc, _ = me.place_least_overlap(
-            ax, lambda loc: ax.legend(handles=legend_handles, loc=loc, fontsize=7, frameon=True,
-                                      framealpha=0.95), corners, key_layers)
-        free = [c for c in corners if c != leg_loc]
-        ins, ins_loc, _ = me.place_least_overlap(
-            ax, lambda loc: me.add_locator_inset(ax, nation, focus, loc=loc, width=0.26, height=0.26,
-                                                 neighbours=neigh, label="Cambodia", sea_color=SEA), free, key_layers)
-        free = [c for c in free if c != ins_loc]
-        sb_loc = next(c for c in ["lower right", "lower left"] + free if c in free and c.startswith("lower")) \
-            if any(c.startswith("lower") for c in free) else free[0]
-        sb, _ = me.add_scale_bar(ax, loc=sb_loc)
-        na_loc = next((c for c in free if c != sb_loc and c.startswith("upper")), None)
-        if na_loc is None:  # share the scale bar corner, above it
-            na_loc = sb_loc.replace("lower", "upper")
-        na = me.add_north_arrow(ax, loc=na_loc)
+    def furniture(ax, key_layers, legend_handles, focus, name, zooms=()):
+        # House layout (map-figure skill): locator inset top right, north arrow top left,
+        # legend stacked above the scale bar at bottom right; zoom insets float over empty sea.
+        ins = me.add_locator_inset(ax, nation, focus, loc="upper right", width=0.27, height=0.27,
+                                   neighbours=neigh, label="Cambodia", sea_color="white")
+        me.add_scale_bar(ax, loc="lower right", segments=4)
+        leg = me.add_legend_above(ax, legend_handles, anchor_y=0.13)
+        na = me.add_north_arrow(ax, loc="upper left")
         arts = {"legend": leg, "inset": ins, "north arrow": na[0]}
-        for i, t in enumerate(sb):
-            arts[f"scale bar {i}"] = t
+        for i, (bounds, rect, draw, title) in enumerate(zooms):
+            arts[f"zoom {title}"] = me.add_zoom_inset(ax, bounds, rect, draw, title=title)
         for t in ax.texts:
+            if t.get_text() not in ("N",):
+                me.halo(t)
             arts.setdefault(f"label {t.get_text()}", t)
         rep = me.overlap_report(ax, arts, key_layers)
         reports[name] = rep
@@ -152,27 +145,45 @@ def main():
     # Map 1: coastal provinces, mangrove 2025, VCS outlines, with locator inset
     fig, ax = plt.subplots(figsize=(7.5, 7.5), dpi=220)
     b = prov.total_bounds
-    base(ax, (b[0] - 0.35, b[2] + 0.12), (b[1] - 0.12, b[3] + 0.05))
-    prov.plot(ax=ax, facecolor=LAND, edgecolor="#555555", linewidth=0.7)
-    m = np.ma.masked_where(~(ext[2025] & any_prov), ext[2025])
-    ax.imshow(m, extent=extent_all, cmap=ListedColormap(["#2E7D32"]), interpolation="nearest", zorder=3)
+    base(ax, (b[0] - 0.80, b[2] + 0.30), (b[1] - 0.45, b[3] + 0.30))
     styles = [":", "-"]
-    for (k, g), ls in zip(vcs.items(), styles):
-        g.boundary.plot(ax=ax, color=CI_BLUE, linewidth=1.1, linestyle=ls, zorder=4)
+
+    def draw_b1(a, lw=1.1):
+        prov.plot(ax=a, facecolor=LAND, edgecolor="#555555", linewidth=0.7)
+        m = np.ma.masked_where(~(ext[2025] & any_prov), ext[2025])
+        a.imshow(m, extent=extent_all, cmap=ListedColormap(["#2E7D32"]), interpolation="nearest", zorder=3)
+        for (k, g), ls in zip(vcs.items(), styles):
+            g.boundary.plot(ax=a, color=CI_BLUE, linewidth=lw, linestyle=ls, zorder=4)
+
+    def draw_zoom(a):
+        a.set_facecolor(SEA)
+        neigh.plot(ax=a, facecolor=FOREIGN, edgecolor="#AAAAAA", linewidth=0.4)
+        khm.plot(ax=a, facecolor=LAND, edgecolor="#BBBBBB", linewidth=0.3)
+        draw_b1(a, lw=1.4)
+
+    draw_b1(ax)
     # province labels in empty land, nudged off mangrove
     lab_xy = {"Koh Kong": (103.55, 11.75), "Preah Sihanouk": (103.62, 10.68),
               "Kampot": (104.35, 10.95), "Kep": (104.33, 10.62)}
     for n, (x, y) in lab_xy.items():
         ax.text(x, y, n, fontsize=8, ha="center", color="#333333", zorder=5)
     ax.text(102.72, 12.05, "THAILAND", fontsize=7, color="#777777", ha="center", zorder=5)
-    ax.text(104.68, 10.30, "VIET NAM", fontsize=7, color="#777777", ha="center", zorder=5)
+    ax.text(0.97, 0.36, "VIET NAM", transform=ax.transAxes, fontsize=7, color="#777777", ha="right", zorder=5)
     ax.text(103.25, 10.12, "Gulf of Thailand", fontsize=8, color="#5A7FA0", style="italic", ha="center", zorder=5)
     key = [("mangrove 2025", (ext[2025] & any_prov, extent_all))] + [(k, g) for k, g in vcs.items()]
     handles = [Patch(color="#2E7D32", label="Mangrove 2025 (GMW v4.1.12)")] + [
         Line2D([], [], color=CI_BLUE, linestyle=ls, label=f"{k} project boundary") for k, ls in zip(vcs, styles)] + [
         Patch(facecolor=LAND, edgecolor="#555555", label="Coastal province")]
-    furniture(ax, key, handles, prov.union_all(), "map-b1")
-    ax.set_title("Mangrove extent in Cambodia's four coastal provinces, 2025", fontsize=10)
+    def zb(g, pad):
+        x0, y0, x1, y1 = g.total_bounds
+        return (x0 - pad, y0 - pad, x1 + pad, y1 + pad)
+    zooms = []
+    if "VCS 5584" in vcs:
+        zooms.append((zb(vcs["VCS 5584"], 0.03), [0.02, 0.40, 0.30, 0.30], draw_zoom, "VCS 5584"))
+    if "VCS 5071" in vcs:
+        zooms.append((zb(vcs["VCS 5071"], 0.02), [0.30, 0.03, 0.34, 0.24], draw_zoom, "VCS 5071"))
+    furniture(ax, key, handles, prov.union_all(), "map-b1", zooms)
+    ax.set_title("Mangrove extent in Cambodia's four coastal provinces, 2025", fontsize=11, fontweight="bold")
     fig.text(0.01, 0.012, "Sources: Global Mangrove Watch v4.1.12 (CC BY 4.0); geoBoundaries KHM ADM1; Natural Earth "
              "v5.1.1 (public domain); project outlines from Verra registry documents.\nVCS 1748 (inland forest) not shown. "
              "WGS 84 (EPSG:4326); scale bar true at map centre latitude. Boundaries are not an official delimitation.",
@@ -193,18 +204,19 @@ def main():
     rr, cc = np.nonzero(cls)
     xs = transform.c + cc * transform.a
     ys = transform.f + rr * transform.e
-    base(ax, (xs.min() - 0.12, xs.max() + 0.06), (ys.min() - 0.08, ys.max() + 0.05))
+    base(ax, (xs.min() - 0.15, xs.max() + 0.30), (ys.min() - 0.22, ys.max() + 0.10))
     prov[prov[name_col] == ps].plot(ax=ax, facecolor=LAND, edgecolor="#555555", linewidth=0.8)
     # change classes: green stable, magenta loss, gold gain (not red/green alone)
     ax.imshow(np.ma.masked_equal(cls, 0), extent=extent_all, interpolation="nearest", zorder=3,
               cmap=ListedColormap(["#2E7D32", "#C2185B", "#F9A825"]), vmin=1, vmax=3)
+    ax.text(103.66, 10.70, "Preah Sihanouk", fontsize=9, fontweight="bold", ha="center", color="#333333", zorder=5)
     ax.text(103.47, 10.50, "Gulf of Thailand", fontsize=8, color="#5A7FA0", style="italic", ha="center", zorder=5)
     key = [("stable", (cls == 1, extent_all)), ("loss", (cls == 2, extent_all)), ("gain", (cls == 3, extent_all))]
     handles = [Patch(color="#2E7D32", label="Mangrove in 2010 and 2025"),
                Patch(color="#C2185B", label="Lost since 2010"),
                Patch(color="#F9A825", label="Gained since 2010")]
     furniture(ax, key, handles, prov[prov[name_col] == ps].union_all(), "map-b2")
-    ax.set_title("Preah Sihanouk: mangrove change, 2010 to 2025", fontsize=10)
+    ax.set_title("Preah Sihanouk: mangrove change, 2010 to 2025", fontsize=11, fontweight="bold")
     fig.text(0.01, 0.012, "Source: Global Mangrove Watch v4.1.12 (CC BY 4.0); geoBoundaries KHM ADM1; Natural Earth v5.1.1. "
              "Change at single pixels (~30 m) may be classification noise.\nWGS 84 (EPSG:4326); scale bar true at map "
              "centre latitude.", fontsize=5.5)
