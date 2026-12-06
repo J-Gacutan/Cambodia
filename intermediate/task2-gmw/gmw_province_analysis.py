@@ -49,6 +49,8 @@ SEA, LAND, FOREIGN = "#E3EEF6", "#F4F4F1", "#E2E2DE"
 YEARS = [1996, 2010, 2020, 2025]
 BAND = {y: y - 1985 + 1 for y in range(1985, 2026)}
 CI_BLUE = "#0386C5"
+POND = ROOT / "inputs/screen-layers/L_ponds_10m/step2_pond_union.tif"
+POND_C = "#7A8FB8"
 
 
 def load_years(years):
@@ -127,7 +129,7 @@ def main():
         # legend stacked above the scale bar at bottom right; zoom insets float over empty sea.
         ins = me.add_locator_inset(ax, nation, focus, loc=inset_loc, width=0.27, height=0.27,
                                    neighbours=neigh, label="Cambodia", sea_color="white", flush=True)
-        sb, _ = me.add_scale_bar(ax, loc="lower right", segments=4)
+        sb, _ = me.add_scale_bar(ax, loc="lower right", segments=4, pad_x=0.045, pad_y=0.02)
         leg = me.add_legend_flush(ax, legend_handles, loc="lower left")
         me.add_graticule(ax)
         avoid = [leg, ins] + sb
@@ -201,28 +203,84 @@ def main():
     cls[ext[2010] & ext[2025] & ins] = 1
     cls[ext[2010] & ~ext[2025] & ins] = 2
     cls[~ext[2010] & ext[2025] & ins] = 3
-    fig, ax = plt.subplots(figsize=(7.5, 6.8), dpi=220)
+    # Ponds: Jiang 2020 union Clark 2022 (10 m UTM 48N), warped to the GMW geographic grid at 1/3 pixel
+    from rasterio.warp import reproject, Resampling
+    from rasterio.transform import from_origin
+    from matplotlib.patches import Rectangle
+    with rasterio.open(POND) as src:
+        fine = from_origin(transform.c, transform.f, transform.a / 3, -transform.e / 3)
+        pond = np.zeros((shape[0] * 3, shape[1] * 3), dtype=np.uint8)
+        reproject(rasterio.band(src, 1), pond, dst_transform=fine, dst_crs=crs, resampling=Resampling.nearest)
+    pond = pond == 1
+    ext_fine = extent_all
+
+    # Two loss hotspots: densest 2 km x 2 km windows of 2010-2025 loss inside the province, non-overlapping
+    win = 66  # ~2 km at ~30 m
+    loss = (cls == 2).astype(float) * pa
+    from scipy.ndimage import uniform_filter
+    dens = uniform_filter(loss, size=win, mode="constant") * win * win
+    sites = []
+    d = dens.copy()
+    for _ in range(2):
+        r0, c0 = np.unravel_index(np.argmax(d), d.shape)
+        sites.append((r0, c0, d[r0, c0]))
+        d[max(0, r0 - 2 * win):r0 + 2 * win, max(0, c0 - 2 * win):c0 + 2 * win] = 0
+    half = 0.022  # degrees, ~2.4 km either side
+    site_b = []
+    for r0, c0, v in sites:
+        x = transform.c + (c0 + 0.5) * transform.a
+        y = transform.f + (r0 + 0.5) * transform.e
+        site_b.append(((x - half, y - half * 0.8, x + half, y + half * 0.8), v))
+    print("loss hotspots (bounds, ha lost in 2 km window):", site_b)
+
+    def draw_change(a, pond_alpha=1.0):
+        prov[prov[name_col] == ps].plot(ax=a, facecolor=LAND, edgecolor="#555555", linewidth=0.8)
+        a.imshow(np.ma.masked_where(~pond, pond), extent=ext_fine, interpolation="nearest", zorder=2,
+                 cmap=ListedColormap([POND_C]), alpha=pond_alpha)
+        a.imshow(np.ma.masked_equal(cls, 0), extent=extent_all, interpolation="nearest", zorder=3,
+                 cmap=ListedColormap(["#2E7D32", "#C2185B", "#F9A825"]), vmin=1, vmax=3)
+
+    fig = plt.figure(figsize=(10.5, 6.8), dpi=220)
+    ax = fig.add_axes([0.01, 0.06, 0.64, 0.86])
     pb = prov[prov[name_col] == ps].total_bounds
     rr, cc = np.nonzero(cls)
     xs = transform.c + cc * transform.a
     ys = transform.f + rr * transform.e
     base(ax, (xs.min() - 0.15, xs.max() + 0.30), (ys.min() - 0.22, ys.max() + 0.10))
-    prov[prov[name_col] == ps].plot(ax=ax, facecolor=LAND, edgecolor="#555555", linewidth=0.8)
-    # change classes: green stable, magenta loss, gold gain (not red/green alone)
-    ax.imshow(np.ma.masked_equal(cls, 0), extent=extent_all, interpolation="nearest", zorder=3,
-              cmap=ListedColormap(["#2E7D32", "#C2185B", "#F9A825"]), vmin=1, vmax=3)
+    draw_change(ax)
     ax.text(103.66, 10.70, "Preah Sihanouk", fontsize=9, fontweight="bold", ha="center", color="#333333", zorder=5)
     ax.text(103.47, 10.50, "Gulf of Thailand", fontsize=8, color="#5A7FA0", style="italic", ha="center", zorder=5)
+    for (b_, _), lab in zip(site_b, "AB"):
+        ax.add_patch(Rectangle((b_[0], b_[1]), b_[2] - b_[0], b_[3] - b_[1], fill=False, edgecolor="#111111",
+                               linewidth=1.0, zorder=6))
+        me.halo(ax.text(b_[0], b_[3] + 0.004, lab, fontsize=8, fontweight="bold", ha="left", va="bottom", zorder=7))
     key = [("stable", (cls == 1, extent_all)), ("loss", (cls == 2, extent_all)), ("gain", (cls == 3, extent_all))]
     handles = [Patch(color="#2E7D32", label="Mangrove in 2010 and 2025"),
                Patch(color="#C2185B", label="Lost since 2010"),
-               Patch(color="#F9A825", label="Gained since 2010")]
+               Patch(color="#F9A825", label="Gained since 2010"),
+               Patch(color=POND_C, label="Aquaculture or salt pond (c. 2020-22)"),
+               Patch(facecolor="none", edgecolor="#111111", label="Loss hotspot, panels A and B")]
     furniture(ax, key, handles, prov[prov[name_col] == ps].union_all(), "map-b2", inset_loc="upper left")
-    ax.set_title("Preah Sihanouk: mangrove change, 2010 to 2025", fontsize=11, fontweight="bold")
-    fig.text(0.01, 0.012, "Source: Global Mangrove Watch v4.1.12 (CC BY 4.0); geoBoundaries KHM ADM1; Natural Earth v5.1.1. "
-             "Change at single pixels (~30 m) may be classification noise.\nWGS 84 (EPSG:4326); scale bar true at map "
-             "centre latitude.", fontsize=5.5)
-    fig.tight_layout(rect=(0, 0.035, 1, 1))
+    ax.set_title("Preah Sihanouk: mangrove change 2010 to 2025, and ponds", fontsize=11, fontweight="bold")
+    for i, ((b_, v), lab) in enumerate(zip(site_b, "AB")):
+        za = fig.add_axes([0.67, 0.52 - i * 0.46, 0.31, 0.40])
+        za.set_facecolor(SEA)
+        neigh.plot(ax=za, facecolor=FOREIGN, edgecolor="#AAAAAA", linewidth=0.4)
+        khm.plot(ax=za, facecolor=LAND, edgecolor="#BBBBBB", linewidth=0.3)
+        draw_change(za)
+        za.set_xlim(b_[0], b_[2]), za.set_ylim(b_[1], b_[3])
+        za.set_aspect(1 / np.cos(np.radians((b_[1] + b_[3]) / 2)))
+        za.set_xticks([]), za.set_yticks([])
+        lost = (loss[max(0, int((transform.f - b_[3]) / -transform.e)):int((transform.f - b_[1]) / -transform.e),
+                     int((b_[0] - transform.c) / transform.a):int((b_[2] - transform.c) / transform.a)]).sum()
+        me.add_scale_bar(za, loc="lower left", segments=2, fontsize=5.5)
+        me.halo(za.text(0.03, 0.97, f"{lab}  {lost:,.0f} ha lost 2010-2025 in panel", transform=za.transAxes,
+                        ha="left", va="top", fontsize=7, fontweight="bold", zorder=25))
+    fig.text(0.01, 0.012, "Sources: Global Mangrove Watch v4.1.12 (CC BY 4.0); ponds = union of Jiang et al. 2020 "
+             "(Zenodo 10.5281/zenodo.8344132, licence unstated) and Clark Labs 2022 class 3 (CC BY 4.0, non-commercial "
+             "rider), 0.5 ha minimum; geoBoundaries KHM ADM1; Natural Earth v5.1.1.\nHotspots are the two densest 2 km "
+             "windows of mapped loss. Change at single pixels (~30 m) may be classification noise. Ponds overlapping "
+             "loss do not by themselves show cause. WGS 84 (EPSG:4326).", fontsize=5.5)
     fig.savefig(OUT / "map-b2-preah-sihanouk-change-2010-2025.png")
     plt.close(fig)
 
