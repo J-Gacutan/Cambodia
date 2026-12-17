@@ -13,10 +13,14 @@ import {
   formatAccountCell,
   formatHectares,
   loadOceanAccountsNotes,
-  loadOceanAccountsSnapshot,
+  loadOceanAccountsSnapshotWithHash,
   oceanAccountsUrl,
   type OceanAccountsSnapshot
 } from "../lib/oceanAccounts";
+import {
+  buildMangroveAccountCsv,
+  mangroveExportFilename
+} from "../lib/oceanAccountsExport";
 import { AccountsChart } from "./AccountsChart";
 
 function cell(value: string | number | boolean | null) {
@@ -40,17 +44,20 @@ type Place = (typeof PLACES)[number];
 /** Separate Ocean Accounts surface. Not a GO/CAUTION restoration screen. */
 export default function AccountsPage() {
   const [snapshot, setSnapshot] = useState<OceanAccountsSnapshot | null>(null);
+  const [snapshotSha256, setSnapshotSha256] = useState<string>("");
   const [notes, setNotes] = useState<string>("");
   const [error, setError] = useState<string | null>(null);
+  const [exportError, setExportError] = useState<string | null>(null);
   const [showSeriesTable, setShowSeriesTable] = useState(true);
   const [place, setPlace] = useState<Place>("Coastal four");
 
   useEffect(() => {
     let cancelled = false;
-    Promise.all([loadOceanAccountsSnapshot(), loadOceanAccountsNotes()])
-      .then(([data, noteText]) => {
+    Promise.all([loadOceanAccountsSnapshotWithHash(), loadOceanAccountsNotes()])
+      .then(([loaded, noteText]) => {
         if (cancelled) return;
-        setSnapshot(data);
+        setSnapshot(loaded.snapshot);
+        setSnapshotSha256(loaded.snapshotSha256);
         setNotes(noteText);
       })
       .catch((err: unknown) => {
@@ -156,6 +163,41 @@ export default function AccountsPage() {
           </button>
         ))}
       </fieldset>
+
+      <div className="khm-accounts-export">
+        <Button
+          variant="secondary"
+          onClick={() => {
+            if (!snapshotSha256) {
+              setExportError("Snapshot hash is not ready, so the export was not written.");
+              return;
+            }
+            const generatedAt = new Date().toISOString();
+            const csv = buildMangroveAccountCsv(snapshot, place, snapshotSha256, generatedAt);
+            const blob = new Blob([csv], { type: "text/csv;charset=utf-8" });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement("a");
+            link.href = url;
+            link.download = mangroveExportFilename(snapshot, place);
+            link.click();
+            URL.revokeObjectURL(url);
+            setExportError(null);
+          }}
+        >
+          Export displayed account CSV
+        </Button>
+        <p className="khm-accounts-method">
+          Exports the {place} mangrove extent account
+          {place === "Coastal four" ? ", including the province split," : " for this province,"}{" "}
+          with an audit trail. Displayed hectares follow the page rounding. Snapshot hectares stay
+          as measured. Draft / UNVERIFIED.
+        </p>
+        {exportError && (
+          <Alert variant="warning" title="Export not written" isInline>
+            {exportError}
+          </Alert>
+        )}
+      </div>
 
       {extent && (
         <section aria-labelledby="khm-accounts-extent">
