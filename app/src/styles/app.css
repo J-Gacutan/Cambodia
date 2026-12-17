@@ -1187,6 +1187,33 @@
 .khm-accounts-table-toggle {
   margin: 0.75rem 0;
 }
+.khm-accounts-places {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.75rem 0 1rem;
+  padding: 0;
+  border: 0;
+}
+.khm-accounts-places legend {
+  width: 100%;
+  margin-block-end: 0.35rem;
+  font-weight: 600;
+}
+.khm-accounts-place {
+  border: 1px solid var(--pf-t--global--border--color--default, #c7c7c7);
+  background: #fff;
+  color: inherit;
+  border-radius: 999px;
+  padding: 0.3rem 0.75rem;
+  font: inherit;
+  cursor: pointer;
+}
+.khm-accounts-place.is-selected {
+  background: #1f6b4a;
+  border-color: #1f6b4a;
+  color: #fff;
+}
 
 @media (max-width: 47.9375rem) {
   .khm-accounts-chart-tick {

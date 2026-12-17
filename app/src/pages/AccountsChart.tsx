@@ -1,5 +1,5 @@
 import { useEffect, useId, useMemo, useState, type KeyboardEvent } from "react";
-import { formatAccountCell } from "../lib/oceanAccounts";
+import { formatHectares } from "../lib/oceanAccounts";
 
 type SeriesRow = {
   year: string | number;
@@ -39,7 +39,13 @@ function formatTick(value: number): string {
 }
 
 /** Annual extent chart. Axis ticks are scale marks; hover values come from the snapshot rows. */
-export function AccountsChart({ rows }: { rows: SeriesRow[] }) {
+export function AccountsChart({
+  rows,
+  areaLabel
+}: {
+  rows: SeriesRow[];
+  areaLabel: string;
+}) {
   const titleId = useId();
   const measured = useMemo(
     () =>
@@ -51,7 +57,7 @@ export function AccountsChart({ rows }: { rows: SeriesRow[] }) {
             index,
             year: String(row.year),
             ha,
-            label: formatAccountCell(row.extent_ha)
+            label: formatHectares(row.extent_ha)
           };
         })
         .filter((row): row is Omit<Point, "x" | "y"> => row !== null),
@@ -69,6 +75,10 @@ export function AccountsChart({ rows }: { rows: SeriesRow[] }) {
     mq.addEventListener("change", on);
     return () => mq.removeEventListener("change", on);
   }, []);
+
+  useEffect(() => {
+    setActive(null);
+  }, [rows, areaLabel]);
 
   if (measured.length < 2) return null;
 
@@ -148,7 +158,7 @@ export function AccountsChart({ rows }: { rows: SeriesRow[] }) {
         role="img"
         tabIndex={0}
         aria-labelledby={titleId}
-        aria-label={`Annual mangrove extent, ${points[0].year} to ${points[points.length - 1].year}, hectares`}
+        aria-label={`${areaLabel} annual mangrove extent, ${points[0].year} to ${points[points.length - 1].year}, hectares`}
         onKeyDown={onKeyDown}
         onMouseLeave={() => setActive(null)}
         onMouseMove={(event) => nearest(event.clientX, event.currentTarget)}
@@ -156,8 +166,8 @@ export function AccountsChart({ rows }: { rows: SeriesRow[] }) {
         onBlur={() => setActive(null)}
       >
         <title id={titleId}>
-          Annual mangrove extent from {points[0].year} to {points[points.length - 1].year}. Use arrow
-          keys to read each year.
+          {areaLabel} annual mangrove extent from {points[0].year} to {points[points.length - 1].year}.
+          Use arrow keys to read each year.
         </title>
         {ticks.map((tick) => {
           const y = yAt(tick);
@@ -270,7 +280,7 @@ export function AccountsChart({ rows }: { rows: SeriesRow[] }) {
       <figcaption className="khm-accounts-method" aria-live="polite">
         {activePoint
           ? `${activePoint.year}: ${activePoint.label} ha. Draft / UNVERIFIED.`
-          : "Hover, tap, or focus the chart and use arrow keys to read a year. Values are the snapshot hectares."}
+          : "Hover, tap, or focus the chart and use arrow keys to read a year. Values are shown to the nearest hectare. Draft / UNVERIFIED map area."}
       </figcaption>
     </figure>
   );

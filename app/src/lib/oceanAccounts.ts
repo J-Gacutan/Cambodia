@@ -193,3 +193,17 @@ export function formatAccountCell(value: string | number | boolean | null): stri
   if (typeof value === "boolean") return value ? "true" : "false";
   return String(value);
 }
+
+/**
+ * On-screen hectares only. Snapshot files keep the measured map area.
+ * Nearest whole hectare; halves round away from zero. Missing stays `..`.
+ */
+export function formatHectares(value: string | number | boolean | null): string {
+  if (value === null || value === undefined || value === "" || value === "..") return "..";
+  if (typeof value === "boolean") return formatAccountCell(value);
+  const ha = typeof value === "number" ? value : Number(value);
+  if (!Number.isFinite(ha)) return formatAccountCell(value);
+  const rounded = Math.sign(ha) * Math.round(Math.abs(ha));
+  if (rounded === 0) return "0";
+  return rounded.toLocaleString("en-AU", { maximumFractionDigits: 0 });
+}

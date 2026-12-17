@@ -11,6 +11,7 @@ import {
 import { useEffect, useState } from "react";
 import {
   formatAccountCell,
+  formatHectares,
   loadOceanAccountsNotes,
   loadOceanAccountsSnapshot,
   oceanAccountsUrl,
@@ -22,12 +23,27 @@ function cell(value: string | number | boolean | null) {
   return formatAccountCell(value);
 }
 
+function hectares(value: string | number | boolean | null) {
+  return formatHectares(value);
+}
+
+const PLACES = [
+  "Coastal four",
+  "Koh Kong",
+  "Preah Sihanouk",
+  "Kampot",
+  "Kep"
+] as const;
+
+type Place = (typeof PLACES)[number];
+
 /** Separate Ocean Accounts surface. Not a GO/CAUTION restoration screen. */
 export default function AccountsPage() {
   const [snapshot, setSnapshot] = useState<OceanAccountsSnapshot | null>(null);
   const [notes, setNotes] = useState<string>("");
   const [error, setError] = useState<string | null>(null);
   const [showSeriesTable, setShowSeriesTable] = useState(true);
+  const [place, setPlace] = useState<Place>("Coastal four");
 
   useEffect(() => {
     let cancelled = false;
@@ -64,6 +80,22 @@ export default function AccountsPage() {
   }
 
   const extent = snapshot.extent[0];
+  const provinceAccount =
+    place === "Coastal four"
+      ? null
+      : snapshot.province_extent.find((row) => row.province === place) ?? null;
+  const provinceSeries =
+    place === "Coastal four"
+      ? []
+      : snapshot.province_timeseries.filter((row) => row.province === place);
+  const chartRows =
+    place === "Coastal four"
+      ? snapshot.timeseries
+      : provinceSeries.map((row) => ({ year: row.year, extent_ha: row.extent_ha }));
+  const province2015 =
+    place === "Coastal four"
+      ? null
+      : provinceSeries.find((row) => String(row.year) === "2015") ?? null;
 
   return (
     <PageSection className="khm-accounts">
@@ -92,6 +124,15 @@ export default function AccountsPage() {
         <code>..</code>, never as zero.
       </Banner>
 
+      <p className="khm-accounts-method">
+        Hectares on this page are rounded to the nearest whole hectare. Downloads keep the
+        measured map area. These figures are Draft / UNVERIFIED map area, not an official
+        statistic. GMW v4.1.12 reports a global map accuracy — F1 0.9276, omission 6.357%,
+        commission 8.093% — that varies locally in time and place. That assessment is not a
+        hectare error for this coastal clip, so no error bar is shown. Rounded province
+        hectares may not add exactly to the coastal-four total.
+      </p>
+
       <p className="khm-accounts-lead">
         Extent account for {snapshot.ecosystem.name} ({snapshot.ecosystem.get}) in{" "}
         {snapshot.eaa.name}. Annual series {snapshot.source_product.series_start}–
@@ -100,6 +141,21 @@ export default function AccountsPage() {
         Source: {snapshot.source_product.name} ({snapshot.source_product.licence}). Condition,
         services, and asset value stay <code>..</code> until they are measured.
       </p>
+
+      <fieldset className="khm-accounts-places">
+        <legend>Show extent for</legend>
+        {PLACES.map((option) => (
+          <button
+            key={option}
+            type="button"
+            className={place === option ? "khm-accounts-place is-selected" : "khm-accounts-place"}
+            aria-pressed={place === option}
+            onClick={() => setPlace(option)}
+          >
+            {option}
+          </button>
+        ))}
+      </fieldset>
 
       {extent && (
         <section aria-labelledby="khm-accounts-extent">
@@ -115,7 +171,7 @@ export default function AccountsPage() {
           <div className="khm-accounts-table-wrap">
             <table className="khm-accounts-table">
               <caption>
-                SEEA extent, hectares on {snapshot.accounts_crs}. Draft / UNVERIFIED.
+                SEEA extent for {place}, hectares on {snapshot.accounts_crs}. Draft / UNVERIFIED.
               </caption>
               <thead>
                 <tr>
@@ -130,13 +186,15 @@ export default function AccountsPage() {
               <tbody>
                 <tr>
                   <th scope="row">
-                    {extent.ecosystem_name} ({extent.ecosystem_get})
+                    {place === "Coastal four"
+                      ? `${extent.ecosystem_name} (${extent.ecosystem_get})`
+                      : place}
                   </th>
-                  <td>{cell(extent.opening_ha)}</td>
-                  <td>{cell(extent.additions_ha)}</td>
-                  <td>{cell(extent.reductions_ha)}</td>
-                  <td>{cell(extent.closing_ha)}</td>
-                  <td>{cell(extent.net_change_ha)}</td>
+                  <td>{hectares(place === "Coastal four" ? extent.opening_ha : provinceAccount?.opening_ha ?? "..")}</td>
+                  <td>{hectares(place === "Coastal four" ? extent.additions_ha : provinceAccount?.additions_ha ?? "..")}</td>
+                  <td>{hectares(place === "Coastal four" ? extent.reductions_ha : provinceAccount?.reductions_ha ?? "..")}</td>
+                  <td>{hectares(place === "Coastal four" ? extent.closing_ha : provinceAccount?.closing_ha ?? "..")}</td>
+                  <td>{hectares(place === "Coastal four" ? extent.net_change_ha : provinceAccount?.net_change_ha ?? "..")}</td>
                 </tr>
               </tbody>
             </table>
@@ -156,26 +214,40 @@ export default function AccountsPage() {
             <div className="khm-accounts-table-wrap">
               <table className="khm-accounts-table">
                 <caption>
-                  {row.year} mangrove extent, hectares on {row.crs}. Draft / UNVERIFIED.
+                  {row.year} mangrove extent for {place}, hectares on {row.crs}. Draft / UNVERIFIED.
                 </caption>
                 <thead>
                   <tr>
                     <th scope="col">Year</th>
-                    <th scope="col">Coastal four (ha)</th>
-                    <th scope="col">Koh Kong</th>
-                    <th scope="col">Preah Sihanouk</th>
-                    <th scope="col">Kampot</th>
-                    <th scope="col">Kep</th>
+                    <th scope="col">{place} (ha)</th>
+                    {place === "Coastal four" && (
+                      <>
+                        <th scope="col">Koh Kong</th>
+                        <th scope="col">Preah Sihanouk</th>
+                        <th scope="col">Kampot</th>
+                        <th scope="col">Kep</th>
+                      </>
+                    )}
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
                     <th scope="row">{row.year}</th>
-                    <td>{cell(row.extent_ha)}</td>
-                    <td>{cell(row.koh_kong_ha)}</td>
-                    <td>{cell(row.preah_sihanouk_ha)}</td>
-                    <td>{cell(row.kampot_ha)}</td>
-                    <td>{cell(row.kep_ha)}</td>
+                    <td>
+                      {hectares(
+                        place === "Coastal four"
+                          ? row.extent_ha
+                          : province2015?.extent_ha ?? ".."
+                      )}
+                    </td>
+                    {place === "Coastal four" && (
+                      <>
+                        <td>{hectares(row.koh_kong_ha)}</td>
+                        <td>{hectares(row.preah_sihanouk_ha)}</td>
+                        <td>{hectares(row.kampot_ha)}</td>
+                        <td>{hectares(row.kep_ha)}</td>
+                      </>
+                    )}
                   </tr>
                 </tbody>
               </table>
@@ -193,7 +265,7 @@ export default function AccountsPage() {
           {snapshot.source_product.series_end}. Consecutive-year differences are net change
           only. Years before 2000 are flagged as infilled.
         </p>
-        <AccountsChart rows={snapshot.timeseries} />
+        <AccountsChart key={place} rows={chartRows} areaLabel={place} />
         <div className="khm-accounts-table-toggle">
           <Switch
             id="khm-accounts-series-table"
@@ -206,37 +278,56 @@ export default function AccountsPage() {
           <div className="khm-accounts-table-wrap">
             <table className="khm-accounts-table">
               <caption>
-                Annual mangrove extent, hectares on {snapshot.accounts_crs}. Draft / UNVERIFIED.
+                Annual mangrove extent for {place}, hectares on {snapshot.accounts_crs}. Draft / UNVERIFIED.
               </caption>
               <thead>
                 <tr>
                   <th scope="col">Year</th>
-                  <th scope="col">Coastal four (ha)</th>
+                  <th scope="col">{place} (ha)</th>
                   <th scope="col">Net vs previous year (ha)</th>
-                  <th scope="col">Koh Kong</th>
-                  <th scope="col">Preah Sihanouk</th>
-                  <th scope="col">Kampot</th>
-                  <th scope="col">Kep</th>
+                  {place === "Coastal four" && (
+                    <>
+                      <th scope="col">Koh Kong</th>
+                      <th scope="col">Preah Sihanouk</th>
+                      <th scope="col">Kampot</th>
+                      <th scope="col">Kep</th>
+                    </>
+                  )}
                   <th scope="col">Note</th>
                 </tr>
               </thead>
               <tbody>
-                {snapshot.timeseries.map((row) => (
-                  <tr key={String(row.year)}>
-                    <th scope="row">{row.year}</th>
-                    <td>{cell(row.extent_ha)}</td>
-                    <td>{cell(row.net_change_from_previous_ha)}</td>
-                    <td>{cell(row.koh_kong_ha)}</td>
-                    <td>{cell(row.preah_sihanouk_ha)}</td>
-                    <td>{cell(row.kampot_ha)}</td>
-                    <td>{cell(row.kep_ha)}</td>
-                    <td>
-                      {String(row.pre2000_infilled) === "true" || row.pre2000_infilled === true
-                        ? "Pre-2000 infill"
-                        : ""}
-                    </td>
-                  </tr>
-                ))}
+                {snapshot.timeseries.map((row) => {
+                  const provinceRow = provinceSeries.find(
+                    (item) => String(item.year) === String(row.year)
+                  );
+                  return (
+                    <tr key={String(row.year)}>
+                      <th scope="row">{row.year}</th>
+                      <td>{hectares(place === "Coastal four" ? row.extent_ha : provinceRow?.extent_ha ?? "..")}</td>
+                      <td>
+                        {hectares(
+                          place === "Coastal four"
+                            ? row.net_change_from_previous_ha
+                            : provinceRow?.net_change_from_previous_ha ?? ".."
+                        )}
+                      </td>
+                      {place === "Coastal four" && (
+                        <>
+                          <td>{hectares(row.koh_kong_ha)}</td>
+                          <td>{hectares(row.preah_sihanouk_ha)}</td>
+                          <td>{hectares(row.kampot_ha)}</td>
+                          <td>{hectares(row.kep_ha)}</td>
+                        </>
+                      )}
+                      <td>
+                        {String(row.pre2000_infilled) === "true" || row.pre2000_infilled === true
+                          ? "Pre-2000 infill"
+                          : ""}
+                      </td>
+                    </tr>
+                  );
+                })}
               </tbody>
             </table>
           </div>
@@ -268,11 +359,11 @@ export default function AccountsPage() {
               {snapshot.province_extent.map((row) => (
                 <tr key={row.province}>
                   <th scope="row">{row.province}</th>
-                  <td>{cell(row.opening_ha)}</td>
-                  <td>{cell(row.additions_ha)}</td>
-                  <td>{cell(row.reductions_ha)}</td>
-                  <td>{cell(row.closing_ha)}</td>
-                  <td>{cell(row.net_change_ha)}</td>
+                  <td>{hectares(row.opening_ha)}</td>
+                  <td>{hectares(row.additions_ha)}</td>
+                  <td>{hectares(row.reductions_ha)}</td>
+                  <td>{hectares(row.closing_ha)}</td>
+                  <td>{hectares(row.net_change_ha)}</td>
                 </tr>
               ))}
             </tbody>
