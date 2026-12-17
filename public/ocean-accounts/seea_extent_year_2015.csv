@@ -1,0 +1,2 @@
+eaa_id,ecosystem_get,year,extent_ha,koh_kong_ha,preah_sihanouk_ha,kampot_ha,kep_ha,unit,crs,quality_flag,source,reason,status
+KHM-L20-coastal-four,MFT1.2,2015,39106.3472,31522.1230,6172.8223,907.5732,503.8287,ha,EPSG:6933,C·E,GMW v4.1.12 annual series already measured for this snapshot,2015 is in the locked GMW v4.1.12 annual extent and was measured with the same L20 clip and EPSG:6933 method as the other account years.,Draft / UNVERIFIED

@@ -88,8 +88,11 @@ Workflow: `.github/workflows/pages.yml`. Enablement checklist: [`docs/09-github-
 | `#map` | Read — GO/CAUTION map, filters, shortlist |
 | `#act` | Act — shortlist report + downloads + reopen QR |
 | `#about` / `#licence` | Product context, Locate + map layers, sharing / licence posture (AU spelling) |
+| `#accounts` | Ocean Accounts — separate product. Draft / UNVERIFIED SEEA extent snapshot and 1985–2025 time series. Not a Frame/Locate/Means/Read/Act step. |
 
 Change stubs (`public/change-stubs/`) are open CC BY samples **outside** the open-cleared contract pin. Rebuild extent: `python3 intermediate/screen-build/build_locate_extent_stub.py`. Rebuild GMW loss/gain: `python3 intermediate/screen-build/build_locate_gmw_change.py`. Urban sample (and demoted Goldberg drivers): `python3 intermediate/screen-build/build_change_stubs.py`.
+
+Ocean Accounts (`public/ocean-accounts/` and `delivery/ocean-accounts/draft-v0/`) are a **separate** static snapshot, also outside the pin. `public_ready` on that snapshot stays `false`. Rebuild: `python3 intermediate/ocean-accounts/compile_snapshot.py --timeseries --gmw-1996 … --gmw-2025 …`. The snapshot carries the annual GMW v4.1.12 series 1985–2025, not a single year, and a separate 2015 extent row from that same product. The page can show the coastal-four total or one L20 province: Koh Kong, Preah Sihanouk, Kampot, or Kep. On screen, hectares are rounded to the nearest whole hectare; snapshot files keep the measured map area. Figures are Draft / UNVERIFIED map area, not an official statistic. Do not copy GO/CAUTION `area_ha` into these tables.
 
 ## Handoff
 

@@ -1,0 +1,12 @@
+account,row,value,reason
+extent,M1.1 seagrass extent,..,L15 UNEP-WCMC seagrass remains FLAG (no redistribute). Published seagrass totals disagree. Not measured.
+extent,MFT1.3 saltmarsh extent,..,No declared saltmarsh product. Screen class 4 tidal flat is not MFT1.3.
+extent,M1.3 live coral extent,..,No compiled coral extent account for this EAA.
+extent,gross additions / reductions,..,Net change only. A pixel transition matrix was not compiled from the locked GMW product.
+condition,mangrove condition index,..,"No licensed canopy, degradation, or field-plot condition product. GO/CAUTION is not a condition indicator."
+services_physical,physical blue carbon tCO2e/yr,..,Not published. Toolkit 6.71 tCO2e/ha/yr was not verified as an IPCC 2013 Wetlands Supplement Tier 1 default in this compile.
+services_physical,fisheries / coastal protection / tourism,..,"No measured catch, protection, or visitor series in the open pack."
+services_monetary,GEP and carbon memo USD,..,No compiled monetary SUT. Carbon money stays off GEP. No Cambodia ETS price lock.
+asset_npv,monetary asset NPV,..,No service-value series and no locked Cambodia discount rate.
+oesa,ocean economy / fisheries stocks,..,OESA sits beside ecosystem accounts and is not compiled here.
+official,MoE / CS / NIS sign-off,..,Draft / UNVERIFIED. Cambodia is not listed as a 2025 SEEA Global Assessment respondent. Not an official statistic.
