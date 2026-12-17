@@ -5,6 +5,7 @@ import {
   Label,
   PageSection,
   Spinner,
+  Switch,
   Title
 } from "@patternfly/react-core";
 import { useEffect, useState } from "react";
@@ -15,69 +16,10 @@ import {
   oceanAccountsUrl,
   type OceanAccountsSnapshot
 } from "../lib/oceanAccounts";
+import { AccountsChart } from "./AccountsChart";
 
 function cell(value: string | number | boolean | null) {
   return formatAccountCell(value);
-}
-
-function TimeseriesChart({
-  rows
-}: {
-  rows: { year: string | number; extent_ha: string | number | boolean | null }[];
-}) {
-  const values = rows
-    .map((row) => Number(row.extent_ha))
-    .filter((n) => Number.isFinite(n));
-  if (values.length < 2) return null;
-  const min = Math.min(...values);
-  const max = Math.max(...values);
-  const span = max - min || 1;
-  const width = 640;
-  const height = 188;
-  const padX = 28;
-  const padTop = 12;
-  const padBottom = 28;
-  const plotH = height - padTop - padBottom;
-  const firstYear = rows[0]?.year;
-  const lastYear = rows[rows.length - 1]?.year;
-  const openIndex = rows.findIndex((row) => String(row.year) === "1996");
-  const year2015Index = rows.findIndex((row) => String(row.year) === "2015");
-  const xAt = (i: number) => padX + (i * (width - padX * 2)) / Math.max(rows.length - 1, 1);
-  const points = rows
-    .map((row, i) => {
-      const n = Number(row.extent_ha);
-      if (!Number.isFinite(n)) return null;
-      const y = padTop + plotH - ((n - min) / span) * plotH;
-      return `${xAt(i)},${y}`;
-    })
-    .filter(Boolean)
-    .join(" ");
-  return (
-    <svg
-      className="khm-accounts-chart"
-      viewBox={`0 0 ${width} ${height}`}
-      role="img"
-      aria-label={`Annual mangrove extent ${firstYear} to ${lastYear}`}
-    >
-      <polyline fill="none" stroke="#1f6b4a" strokeWidth="2.5" points={points} />
-      <text x={padX} y={height - 8} fontSize="12" fill="#4d4d4d">
-        {firstYear}
-      </text>
-      {openIndex >= 0 && (
-        <text x={xAt(openIndex)} y={height - 8} fontSize="12" textAnchor="middle" fill="#4d4d4d">
-          1996
-        </text>
-      )}
-      {year2015Index >= 0 && (
-        <text x={xAt(year2015Index)} y={height - 8} fontSize="12" textAnchor="middle" fill="#4d4d4d">
-          2015
-        </text>
-      )}
-      <text x={width - padX} y={height - 8} fontSize="12" textAnchor="end" fill="#4d4d4d">
-        {lastYear}
-      </text>
-    </svg>
-  );
 }
 
 /** Separate Ocean Accounts surface. Not a GO/CAUTION restoration screen. */
@@ -85,6 +27,7 @@ export default function AccountsPage() {
   const [snapshot, setSnapshot] = useState<OceanAccountsSnapshot | null>(null);
   const [notes, setNotes] = useState<string>("");
   const [error, setError] = useState<string | null>(null);
+  const [showSeriesTable, setShowSeriesTable] = useState(true);
 
   useEffect(() => {
     let cancelled = false;
@@ -124,8 +67,17 @@ export default function AccountsPage() {
 
   return (
     <PageSection className="khm-accounts">
-      <p className="khm-accounts-kicker">Separate product · not the restoration screen</p>
+      <p className="khm-accounts-kicker">Separate product</p>
       <Title headingLevel="h1">Ocean Accounts</Title>
+      <p className="khm-accounts-method">
+        This page is the Cambodia Ocean Accounts snapshot. It is not a Frame, Locate, Means, Read,
+        or Act step.{" "}
+        <a href="#home">Open the restoration screen</a>
+        {" · "}
+        <a href="#about">About</a>
+        {" · "}
+        <a href="#licence">Licence</a>.
+      </p>
       <div className="khm-accounts-badges">
         <Label color="orange">Draft / UNVERIFIED</Label>
         <Label color="grey">Not an official statistic</Label>
@@ -241,49 +193,54 @@ export default function AccountsPage() {
           {snapshot.source_product.series_end}. Consecutive-year differences are net change
           only. Years before 2000 are flagged as infilled.
         </p>
-        <TimeseriesChart rows={snapshot.timeseries} />
-        <p className="khm-accounts-method">
-          Chart scale {Math.min(...snapshot.timeseries.map((row) => Number(row.extent_ha)).filter(Number.isFinite)).toFixed(0)}–
-          {Math.max(...snapshot.timeseries.map((row) => Number(row.extent_ha)).filter(Number.isFinite)).toFixed(0)} ha.
-          Years are labelled on the chart; the table carries each hectare figure.
-        </p>
-        <div className="khm-accounts-table-wrap">
-          <table className="khm-accounts-table">
-            <caption>
-              Annual mangrove extent, hectares on {snapshot.accounts_crs}. Draft / UNVERIFIED.
-            </caption>
-            <thead>
-              <tr>
-                <th scope="col">Year</th>
-                <th scope="col">Coastal four (ha)</th>
-                <th scope="col">Net vs previous year (ha)</th>
-                <th scope="col">Koh Kong</th>
-                <th scope="col">Preah Sihanouk</th>
-                <th scope="col">Kampot</th>
-                <th scope="col">Kep</th>
-                <th scope="col">Note</th>
-              </tr>
-            </thead>
-            <tbody>
-              {snapshot.timeseries.map((row) => (
-                <tr key={String(row.year)}>
-                  <th scope="row">{row.year}</th>
-                  <td>{cell(row.extent_ha)}</td>
-                  <td>{cell(row.net_change_from_previous_ha)}</td>
-                  <td>{cell(row.koh_kong_ha)}</td>
-                  <td>{cell(row.preah_sihanouk_ha)}</td>
-                  <td>{cell(row.kampot_ha)}</td>
-                  <td>{cell(row.kep_ha)}</td>
-                  <td>
-                    {String(row.pre2000_infilled) === "true" || row.pre2000_infilled === true
-                      ? "Pre-2000 infill"
-                      : ""}
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+        <AccountsChart rows={snapshot.timeseries} />
+        <div className="khm-accounts-table-toggle">
+          <Switch
+            id="khm-accounts-series-table"
+            label="Show annual table"
+            isChecked={showSeriesTable}
+            onChange={(_event, checked) => setShowSeriesTable(checked)}
+          />
         </div>
+        {showSeriesTable && (
+          <div className="khm-accounts-table-wrap">
+            <table className="khm-accounts-table">
+              <caption>
+                Annual mangrove extent, hectares on {snapshot.accounts_crs}. Draft / UNVERIFIED.
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Year</th>
+                  <th scope="col">Coastal four (ha)</th>
+                  <th scope="col">Net vs previous year (ha)</th>
+                  <th scope="col">Koh Kong</th>
+                  <th scope="col">Preah Sihanouk</th>
+                  <th scope="col">Kampot</th>
+                  <th scope="col">Kep</th>
+                  <th scope="col">Note</th>
+                </tr>
+              </thead>
+              <tbody>
+                {snapshot.timeseries.map((row) => (
+                  <tr key={String(row.year)}>
+                    <th scope="row">{row.year}</th>
+                    <td>{cell(row.extent_ha)}</td>
+                    <td>{cell(row.net_change_from_previous_ha)}</td>
+                    <td>{cell(row.koh_kong_ha)}</td>
+                    <td>{cell(row.preah_sihanouk_ha)}</td>
+                    <td>{cell(row.kampot_ha)}</td>
+                    <td>{cell(row.kep_ha)}</td>
+                    <td>
+                      {String(row.pre2000_infilled) === "true" || row.pre2000_infilled === true
+                        ? "Pre-2000 infill"
+                        : ""}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
       </section>
 
       <section aria-labelledby="khm-accounts-province">
@@ -413,8 +370,8 @@ export default function AccountsPage() {
       <p className="khm-accounts-foot">
         Snapshot {snapshot.snapshot_id} · built {snapshot.built} · clearance{" "}
         {snapshot.accounts_clearance}. SDF stays {snapshot.sdf.replaceAll("_", " ")}.{" "}
-        {snapshot.accounting_bot}. Restoration screening stays on{" "}
-        <a href="#map">Read</a> and <a href="#change">Locate</a>.
+        {snapshot.accounting_bot}. The restoration screen is a separate product:{" "}
+        <a href="#home">Frame</a>.
       </p>
     </PageSection>
   );

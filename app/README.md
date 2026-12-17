@@ -88,7 +88,7 @@ Workflow: `.github/workflows/pages.yml`. Enablement checklist: [`docs/09-github-
 | `#map` | Read — GO/CAUTION map, filters, shortlist |
 | `#act` | Act — shortlist report + downloads + reopen QR |
 | `#about` / `#licence` | Product context, Locate + map layers, sharing / licence posture (AU spelling) |
-| `#accounts` | Ocean Accounts — Draft / UNVERIFIED SEEA extent snapshot and 1985–2025 time series (separate from GO/CAUTION) |
+| `#accounts` | Ocean Accounts — separate product. Draft / UNVERIFIED SEEA extent snapshot and 1985–2025 time series. Not a Frame/Locate/Means/Read/Act step. |
 
 Change stubs (`public/change-stubs/`) are open CC BY samples **outside** the open-cleared contract pin. Rebuild extent: `python3 intermediate/screen-build/build_locate_extent_stub.py`. Rebuild GMW loss/gain: `python3 intermediate/screen-build/build_locate_gmw_change.py`. Urban sample (and demoted Goldberg drivers): `python3 intermediate/screen-build/build_change_stubs.py`.
 

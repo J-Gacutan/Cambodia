@@ -86,10 +86,16 @@ export default function App() {
   const onAccounts = path === "accounts";
 
   useEffect(() => {
+    if (onAccounts) {
+      document.title = publicReady
+        ? "Cambodia Ocean Accounts"
+        : "Cambodia Ocean Accounts, INTERNAL draft";
+      return;
+    }
     document.title = publicReady
       ? "Cambodia restoration screen"
       : "Cambodia restoration screen, INTERNAL prototype";
-  }, [publicReady]);
+  }, [publicReady, onAccounts]);
 
   useEffect(() => {
     setNavOpen(false);
@@ -115,9 +121,11 @@ export default function App() {
           </MastheadToggle>
         )}
         <MastheadBrand>
-          <MastheadLogo href="#home" className="khm-brand-link">
+          <MastheadLogo href={onAccounts ? "#accounts" : "#home"} className="khm-brand-link">
             <span className="khm-brand">
-              <span className="khm-brand-name">Cambodia restoration screen</span>
+              <span className="khm-brand-name">
+                {onAccounts ? "Cambodia Ocean Accounts" : "Cambodia restoration screen"}
+              </span>
               <Label isCompact color={publicReady ? "blue" : "orange"}>
                 {publicReady ? "Open-cleared" : "INTERNAL"}
               </Label>
@@ -127,7 +135,11 @@ export default function App() {
       </MastheadMain>
       <MastheadContent>
         <div className="khm-masthead-links">
-          <a href="#accounts">Accounts</a>
+          {onAccounts ? (
+            <a href="#home">Restoration screen</a>
+          ) : (
+            <a href="#accounts">Ocean Accounts</a>
+          )}
           <a href="#about">About</a>
           <a href="#licence">Licence</a>
         </div>
@@ -137,7 +149,7 @@ export default function App() {
 
   return (
     <Flex
-      className="khm-shell"
+      className={onAccounts ? "khm-shell khm-shell-accounts" : "khm-shell"}
       direction={{ default: "column" }}
       gap={{ default: "gapNone" }}
       spacer={{ default: "spacerNone" }}
@@ -158,7 +170,7 @@ export default function App() {
             belowMd && navOpen ? (
               <PageSidebar isSidebarOpen>
                 <PageSidebarBody>
-                  <Nav aria-label="Main">
+                  <Nav aria-label="Restoration screen">
                     <NavList>
                       <NavItem
                         itemId="#home"
@@ -200,13 +212,17 @@ export default function App() {
                       >
                         5. Act
                       </NavItem>
+                    </NavList>
+                  </Nav>
+                  <Nav aria-label="Separate products">
+                    <NavList>
                       <NavItem
                         itemId="#accounts"
                         to="#accounts"
                         isActive={onAccounts}
                         onClick={() => setNavOpen(false)}
                       >
-                        Accounts
+                        Ocean Accounts
                       </NavItem>
                       <NavItem itemId="#about" to="#about" isActive={onAbout} onClick={() => setNavOpen(false)}>
                         About
@@ -221,13 +237,15 @@ export default function App() {
           skipToContent={<SkipToContent href="#main-content">Skip to content</SkipToContent>}
           mainContainerId="main-content"
         >
-          <PageSection
-            padding={{ default: "noPadding" }}
-            className="khm-rail-section"
-            aria-label="Decision flow"
-          >
-            <StepRail current={currentStep} onSelect={goStep} />
-          </PageSection>
+          {!onAccounts && (
+            <PageSection
+              padding={{ default: "noPadding" }}
+              className="khm-rail-section"
+              aria-label="Decision flow"
+            >
+              <StepRail current={currentStep} onSelect={goStep} />
+            </PageSection>
+          )}
           <Suspense
             fallback={
               <PageSection>

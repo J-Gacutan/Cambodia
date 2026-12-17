@@ -1127,16 +1127,74 @@
 .khm-accounts-downloads {
   margin-block-start: 0.75rem;
 }
+.khm-accounts-chart-figure {
+  margin: 0.5rem 0 1rem;
+  max-width: 46rem;
+}
 .khm-accounts-chart {
   display: block;
-  width: min(100%, 40rem);
+  width: 100%;
   max-width: 100%;
   height: auto;
-  margin: 0.5rem 0 1rem;
   background: var(--pf-t--global--background--color--secondary--default, #f6f6f6);
+  outline: none;
+}
+.khm-accounts-chart:focus-visible {
+  outline: 2px solid #1f6b4a;
+  outline-offset: 2px;
+}
+.khm-accounts-chart-grid {
+  stroke: #d2d2d2;
+  stroke-width: 1;
+}
+.khm-accounts-chart-axis {
+  stroke: #4d4d4d;
+  stroke-width: 1.25;
+}
+.khm-accounts-chart-tick,
+.khm-accounts-chart-axis-label {
+  fill: #3d3d3d;
+  font-size: 18px;
+}
+.khm-accounts-chart-axis-label {
+  font-size: 20px;
+  font-weight: 600;
+}
+.khm-accounts-chart-line {
+  stroke: #1f6b4a;
+  stroke-width: 2.5;
+}
+.khm-accounts-chart-point {
+  fill: #1f6b4a;
+}
+.khm-accounts-chart-point.is-active {
+  fill: #0b3d2a;
+  stroke: #fff;
+  stroke-width: 1.5;
+}
+.khm-accounts-chart-guide {
+  stroke: #1f6b4a;
+  stroke-dasharray: 3 3;
+  stroke-width: 1;
+}
+.khm-accounts-chart-tooltip rect {
+  fill: #1b1b1b;
+}
+.khm-accounts-chart-tooltip text {
+  fill: #fff;
+  font-size: 16px;
+}
+.khm-accounts-table-toggle {
+  margin: 0.75rem 0;
 }
 
 @media (max-width: 47.9375rem) {
+  .khm-accounts-chart-tick {
+    font-size: 22px;
+  }
+  .khm-accounts-chart-axis-label {
+    font-size: 24px;
+  }
   .khm-banner {
     font-size: 0.875rem;
     line-height: 1.25;
