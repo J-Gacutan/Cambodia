@@ -1,0 +1,172 @@
+[
+ {
+  "id": "CO-1",
+  "severity": "fatal",
+  "quote": "There is no AIIB project on mangroves or seagrass in Cambodia. None of the three banks has a dedicated blue carbon or carbon-credit project there.",
+  "location": "Finding",
+  "defect": "Unsupported negative stated flatly at the top, while Limits admits the AIIB list did not load, ADB's page was blocked and the FFEM database was not checked.",
+  "reader_action": "Takes 'no AIIB project' and 'no dedicated blue carbon project' as confirmed, drops AIIB and ADB/AFD blue carbon pipeline from partner mapping, and is caught out when ADB or the Ministry names one.",
+  "fix_direction": "Rewrite as 'none found in the sources checked', name what was and was not searched in the Finding itself, and move the Limits caveat up beside it.",
+  "lens": "Client official reading it cold"
+ },
+ {
+  "id": "CO-2",
+  "severity": "major",
+  "quote": "Mangrove targets: 30,000 ha mapped, demarcated and titled, 130 ha planted, and productivity raised on 1,175 ha (1,100 ha in the project manual's main text).",
+  "location": "The ADB and AFD project, bullets",
+  "defect": "Targets are listed beside status 'Active' with no label that they are design targets, and the conflicting 1,175 versus 1,100 ha figures are left unresolved with no source document named.",
+  "reader_action": "Quotes a hectare figure to the Ministry or ADB as the project's commitment or delivery, and is contradicted by the other document.",
+  "fix_direction": "Label as design targets, cite the exact document and version for each figure, and say which governs.",
+  "lens": "Client official reading it cold"
+ },
+ {
+  "id": "CO-3",
+  "severity": "major",
+  "quote": "about 5,400 ha in all, against a target of about 1,300 ha. Final sites were still to be chosen.",
+  "location": "Shortlisted mangrove areas bullet",
+  "defect": "The 1,300 ha target is not reconcilable with the 130 ha planted or 1,175 ha productivity targets above, 'still to be chosen' has no date or source, and the reader cannot tell what the 1,300 ha refers to.",
+  "reader_action": "Treats 5,400 ha as available restoration area or tenure data and plans a seed grant overlap or avoidance on it.",
+  "fix_direction": "State what the 1,300 ha measures, date the site-selection status and its source, and mark the shortlist as provisional.",
+  "lens": "Client official reading it cold"
+ },
+ {
+  "id": "CO-4",
+  "severity": "major",
+  "quote": "reductions of 97,032 tCO2e a year from mangroves and 8,731 from seagrass. These are design-stage estimates, not verified credits.",
+  "location": "Carbon bullet",
+  "defect": "Precise five-digit figures with no source, method, baseline or period, and no note on whether they are gross or net or include the 30,000 ha; the caveat is one sentence and the figures could be lifted alone.",
+  "reader_action": "Lifts the numbers into a brief as the project's mitigation outcome, or uses them to argue carbon is already counted, undermining the stated carbon accounting gap.",
+  "fix_direction": "Cite the source document and page, state the basis and period, and label as ex-ante design estimates beside the figures.",
+  "lens": "Client official reading it cold"
+ },
+ {
+  "id": "CO-5",
+  "severity": "major",
+  "quote": "The apparent gap is carbon accounting, crediting and benefit-sharing.",
+  "location": "What this means for CI",
+  "defect": "The recommendation outruns the evidence: ADB's page was blocked, no delivery data was seen, and the project's own carbon estimates and safeguard or benefit-sharing design are not reviewed, so the gap is inferred from absence.",
+  "reader_action": "Positions the Seed Fund around a gap that ADB or AFD may already cover, then cannot defend it to ADB.",
+  "fix_direction": "Frame the gap as a hypothesis to test against the project documents and say what evidence would confirm it.",
+  "lens": "Client official reading it cold"
+ },
+ {
+  "id": "CO-6",
+  "severity": "minor",
+  "quote": "Agencies | MAFF executes; Fisheries Administration, MoE and Khmer Enterprise implement",
+  "location": "Project table",
+  "defect": "MAFF, MoE, AFD, AIIB, FFEM and 'seed grant' are used without expansion or explanation, and the table gives no source or access date for any row.",
+  "reader_action": "Cannot check or cite the table and loses trust in a note that names no URL for any claim.",
+  "fix_direction": "Expand acronyms on first use and add a source and access date per row or a source list.",
+  "lens": "Client official reading it cold"
+ },
+ {
+  "id": "DP-1",
+  "severity": "major",
+  "quote": "Mangrove mapping: about USD 119,000.",
+  "location": "Procurement still open",
+  "defect": "The plan lists mangrove mapping twice (NC-06 at 119,000 for Q4/2026 and NC-06 at 119,100 for Q3/2026, different package IDs NC0006 and NC0008), and a Q3/2026 advertisement date has already passed, so the package may already be advertised; the draft gives one undated line.",
+  "reader_action": "Treats mapping as one open future package when it may be a duplicate entry or already in bidding, and mis-times any CI approach or deconflicts nothing.",
+  "fix_direction": "State both entries and their advertisement quarters, say it is unclear whether they are duplicates or whether bidding has started, and give the MoE package's Q3/2026 date likewise.",
+  "lens": "Data provenance"
+ },
+ {
+  "id": "DP-2",
+  "severity": "major",
+  "quote": "Seagrass: protected with anti-trawling structures.",
+  "location": "The ADB and AFD project",
+  "defect": "The plan's awarded section shows the Fisheries Productivity Structure contract (anti-trawling structures with CFi consultation) already awarded to Marine Conservation Cambodia for USD 2,803,135, 30 Nov 2023 to 30 Jun 2029; the draft's 'Procurement still open' framing omits that the seagrass component is contracted and names a likely partner.",
+  "reader_action": "Misses an existing implementer in the same geography and proposes duplicative seagrass or community work.",
+  "fix_direction": "Add an awarded-contracts line citing section C of the plan (p.21 onward), with contractor, value and term.",
+  "lens": "Data provenance"
+ },
+ {
+  "id": "DP-3",
+  "severity": "major",
+  "quote": "Budget: USD 19.63M of climate adaptation finance for the mangrove and nature-based component.",
+  "location": "The ADB and AFD project, Budget bullet",
+  "defect": "CCA p.4 attributes 19.63M (100% standalone adaptation cost) to output 2.2, which also covers salt-pan and agricultural SLR protection and infrastructure support; it is not a mangrove-only budget.",
+  "reader_action": "Cites 19.63M as the mangrove restoration envelope when sizing duplication or co-financing.",
+  "fix_direction": "Describe what output 2.2 includes and cite CCA p.4; do not present it as a mangrove budget.",
+  "lens": "Data provenance"
+ },
+ {
+  "id": "DP-4",
+  "severity": "major",
+  "quote": "reductions of 97,032 tCO2e a year from mangroves and 8,731 from seagrass.",
+  "location": "The ADB and AFD project, Carbon bullet",
+  "defect": "CCA p.5 and TACR2 p.6 derive these as avoided losses (protection against biomass loss; removal of trawling with an assumed 7% yearly seagrass decline), grouped in a row with salt-pan protection and regeneration, which the draft does not say.",
+  "reader_action": "Reads them as sequestration from the 130 ha of planting or as creditable removals and builds crediting logic on them.",
+  "fix_direction": "State the avoided-loss basis and the assumed seagrass decline rate.",
+  "lens": "Data provenance"
+ },
+ {
+  "id": "DP-5",
+  "severity": "minor",
+  "quote": "about 5,400 ha in all, against a target of about 1,300 ha. Final sites were still to be chosen.",
+  "location": "Shortlisted mangrove areas bullet",
+  "defect": "Figures are right (5,405 ha CPF p.15, TACR1 p.460, TACR2 p.44; 1,306 ha TACR2 p.44) but the 5,405 ha is a 2022 design shortlist labelled 'long list' in TACR3 p.191, is 68% Kampong Prek Smach, and the 1,306 ha is a planting-intervention target made of 130 ha and 1,176 ha productivity.",
+  "reader_action": "Reads the shortlist as current project sites and the 1,300 ha as all planting.",
+  "fix_direction": "Add 'design-stage, 2022-23' and the Kampong Prek Smach share; keep the 130 ha planting versus productivity split.",
+  "lens": "Data provenance"
+ },
+ {
+  "id": "LF-1",
+  "severity": "fatal",
+  "quote": "Its mapping and titling could supply the tenure and extent data a carbon project needs.",
+  "location": "What this means for CI",
+  "defect": "State land registration records the State as owner and gives neither a community nor a project proponent tenure or carbon entitlement: State public property is inalienable and use authorisations are temporary and revocable (Land Law 2001 Arts 16, 43); CFi members cannot transfer the area or enter agreements over it with third parties (Sub-decree 80, Art 12); and title to GHG emission reduction units for international transfer passes only under a Letter of Authorization (Article 6 Operations Manual, p.16).",
+  "reader_action": "MoE or MAFF rejects the inference; a design team relying on it picks a site believing tenure is solved and fails the proponent's right-of-use test.",
+  "fix_direction": "Limit the claim to extent, boundary and State-ownership data, and state separately that community use rights (CFi or CPA agreement), proponent authority and carbon entitlement must each be obtained elsewhere.",
+  "lens": "Planning and legal framework"
+ },
+ {
+  "id": "LF-2",
+  "severity": "major",
+  "quote": "Mangrove targets: 30,000 ha mapped, demarcated and titled",
+  "location": "The ADB and AFD project",
+  "defect": "The draft omits that ADB-financed titling covers only mangroves in the fishing domain: the project 'will not support any demarcation or titling of land associated with the National Protected Areas under the jurisdiction of MoE at the request of the RGC' (PAM p.738; also pp.46, 273), and parcels with outstanding claims are excluded (TA report Part IV pp.42-43). The wording 'titled' also hides that the title is to be registered as 'State Land - Mangroves', not to communities.",
+  "reader_action": "MoE contests any reading that the project titles mangroves in its protected areas; CI expects titling at protected-area sites where none will occur, while the same project's planting and restoration does reach MoE areas.",
+  "fix_direction": "State the fishing-domain limit, the MoE exclusion and the State as registered owner beside the target, and separate titling from restoration by jurisdiction.",
+  "lens": "Planning and legal framework"
+ },
+ {
+  "id": "LF-3",
+  "severity": "major",
+  "quote": "A useful tenure precedent.",
+  "location": "Earlier and adjacent projects",
+  "defect": "The Biodiversity Conservation Corridors work registered State land inside an MoE protected area, so it is precedent for State land registration there, not for community or carbon tenure; CPA rights rest on an agreement of at most 25 years, revocable for non-compliance (ENR Code Art 371), and ClientEarth (2024, p.7) finds they exist in contract only. It also does not carry over to the ADB/AFD project, which excludes MoE protected areas.",
+  "reader_action": "A legal officer says the precedent proves the State's title, not the community's; the design team cites it for a right it did not create.",
+  "fix_direction": "Call it a precedent for State land registration in a protected area and say what it did not confer.",
+  "lens": "Planning and legal framework"
+ },
+ {
+  "id": "LF-4",
+  "severity": "major",
+  "quote": "The apparent gap is carbon accounting, crediting and benefit-sharing.",
+  "location": "What this means for CI",
+  "defect": "The gap is presented as open, but the repository holds a VCS project description (PD5584, Krasop Blue Carbon, v2.2c, 20 Oct 2026) in which Climate+ Pte. Ltd. claims proponent authority over a project area of about 31,011 ha centred on Peam Krasop Wildlife Sanctuary, the same place offered as the tenure precedent, with crediting from 15 March 2024 to 14 March 2064 and its own benefit-sharing framework. These are proponent claims, not confirmed MoE grants.",
+  "reader_action": "MoE or the proponent contests a seed grant there as an overlapping claim; CI fills a 'gap' in an area where carbon is already claimed.",
+  "fix_direction": "Confine the gap to the three banks' portfolios and disclose the existing carbon claim at Peam Krasop, marked as the proponent's own statement.",
+  "lens": "Planning and legal framework"
+ },
+ {
+  "id": "LF-5",
+  "severity": "major",
+  "quote": "MAFF executes; Fisheries Administration, MoE and Khmer Enterprise implement",
+  "location": "The ADB and AFD project",
+  "defect": "An implementation role is shown without the legal mandates a partner choice turns on: fishing-domain mangroves fall to the fisheries authority and protected-area mangroves to MoE, demarcation runs through an inter-ministerial group chaired by MAFF (PAM p.273), and only the cadastral administration under the land ministry can survey for and issue title (Land Law Art 226; PAM p.872), yet the land ministry is not mentioned.",
+  "reader_action": "CI approaches the wrong authority for a site, or reads MAFF or ADB as able to deliver title.",
+  "fix_direction": "Add a short note on who holds the mandate by site type, naming the land ministry for registration, and the National Authority for GHG Emission Reduction Mechanisms for carbon authorisation.",
+  "lens": "Planning and legal framework"
+ },
+ {
+  "id": "LF-6",
+  "severity": "minor",
+  "quote": "ADB's project page blocked access, so there are no figures on hectares delivered.",
+  "location": "Limits",
+  "defect": "The limits do not disclose that titling depends on a MAFF sub-decree whose adoption is not reported, or that the project design predates the 2025 Fisheries Law (Art 104 repeals the earlier law) and Sub-decree 321 of 2023 (Art 31 repeals Sub-decree 118 on State land management).",
+  "reader_action": "The authority notes that the 2022 titling design is presented as current without a check against the replacement instruments.",
+  "fix_direction": "Disclose that the titling design dates from 2022, that the sub-decree's status was not established, and that the 2023 and 2025 instruments now apply.",
+  "lens": "Planning and legal framework"
+ }
+]

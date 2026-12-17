@@ -1,0 +1,59 @@
+{
+  "lens": "Planning and legal framework",
+  "findings": [
+    {
+      "id": "LF-1",
+      "severity": "fatal",
+      "quote": "Its mapping and titling could supply the tenure and extent data a carbon project needs.",
+      "location": "What this means for CI",
+      "defect": "State land registration records the State as owner and gives neither a community nor a project proponent tenure or carbon entitlement: State public property is inalienable and use authorisations are temporary and revocable (Land Law 2001 Arts 16, 43); CFi members cannot transfer the area or enter agreements over it with third parties (Sub-decree 80, Art 12); and title to GHG emission reduction units for international transfer passes only under a Letter of Authorization (Article 6 Operations Manual, p.16).",
+      "reader_action": "MoE or MAFF rejects the inference; a design team relying on it picks a site believing tenure is solved and fails the proponent's right-of-use test.",
+      "fix_direction": "Limit the claim to extent, boundary and State-ownership data, and state separately that community use rights (CFi or CPA agreement), proponent authority and carbon entitlement must each be obtained elsewhere."
+    },
+    {
+      "id": "LF-2",
+      "severity": "major",
+      "quote": "Mangrove targets: 30,000 ha mapped, demarcated and titled",
+      "location": "The ADB and AFD project",
+      "defect": "The draft omits that ADB-financed titling covers only mangroves in the fishing domain: the project 'will not support any demarcation or titling of land associated with the National Protected Areas under the jurisdiction of MoE at the request of the RGC' (PAM p.738; also pp.46, 273), and parcels with outstanding claims are excluded (TA report Part IV pp.42-43). The wording 'titled' also hides that the title is to be registered as 'State Land - Mangroves', not to communities.",
+      "reader_action": "MoE contests any reading that the project titles mangroves in its protected areas; CI expects titling at protected-area sites where none will occur, while the same project's planting and restoration does reach MoE areas.",
+      "fix_direction": "State the fishing-domain limit, the MoE exclusion and the State as registered owner beside the target, and separate titling from restoration by jurisdiction."
+    },
+    {
+      "id": "LF-3",
+      "severity": "major",
+      "quote": "A useful tenure precedent.",
+      "location": "Earlier and adjacent projects",
+      "defect": "The Biodiversity Conservation Corridors work registered State land inside an MoE protected area, so it is precedent for State land registration there, not for community or carbon tenure; CPA rights rest on an agreement of at most 25 years, revocable for non-compliance (ENR Code Art 371), and ClientEarth (2024, p.7) finds they exist in contract only. It also does not carry over to the ADB/AFD project, which excludes MoE protected areas.",
+      "reader_action": "A legal officer says the precedent proves the State's title, not the community's; the design team cites it for a right it did not create.",
+      "fix_direction": "Call it a precedent for State land registration in a protected area and say what it did not confer."
+    },
+    {
+      "id": "LF-4",
+      "severity": "major",
+      "quote": "The apparent gap is carbon accounting, crediting and benefit-sharing.",
+      "location": "What this means for CI",
+      "defect": "The gap is presented as open, but the repository holds a VCS project description (PD5584, Krasop Blue Carbon, v2.2c, 20 Oct 2026) in which Climate+ Pte. Ltd. claims proponent authority over a project area of about 31,011 ha centred on Peam Krasop Wildlife Sanctuary, the same place offered as the tenure precedent, with crediting from 15 March 2024 to 14 March 2064 and its own benefit-sharing framework. These are proponent claims, not confirmed MoE grants.",
+      "reader_action": "MoE or the proponent contests a seed grant there as an overlapping claim; CI fills a 'gap' in an area where carbon is already claimed.",
+      "fix_direction": "Confine the gap to the three banks' portfolios and disclose the existing carbon claim at Peam Krasop, marked as the proponent's own statement."
+    },
+    {
+      "id": "LF-5",
+      "severity": "major",
+      "quote": "MAFF executes; Fisheries Administration, MoE and Khmer Enterprise implement",
+      "location": "The ADB and AFD project",
+      "defect": "An implementation role is shown without the legal mandates a partner choice turns on: fishing-domain mangroves fall to the fisheries authority and protected-area mangroves to MoE, demarcation runs through an inter-ministerial group chaired by MAFF (PAM p.273), and only the cadastral administration under the land ministry can survey for and issue title (Land Law Art 226; PAM p.872), yet the land ministry is not mentioned.",
+      "reader_action": "CI approaches the wrong authority for a site, or reads MAFF or ADB as able to deliver title.",
+      "fix_direction": "Add a short note on who holds the mandate by site type, naming the land ministry for registration, and the National Authority for GHG Emission Reduction Mechanisms for carbon authorisation."
+    },
+    {
+      "id": "LF-6",
+      "severity": "minor",
+      "quote": "ADB's project page blocked access, so there are no figures on hectares delivered.",
+      "location": "Limits",
+      "defect": "The limits do not disclose that titling depends on a MAFF sub-decree whose adoption is not reported, or that the project design predates the 2025 Fisheries Law (Art 104 repeals the earlier law) and Sub-decree 321 of 2023 (Art 31 repeals Sub-decree 118 on State land management).",
+      "reader_action": "The authority notes that the 2022 titling design is presented as current without a check against the replacement instruments.",
+      "fix_direction": "Disclose that the titling design dates from 2022, that the sub-decree's status was not established, and that the 2023 and 2025 instruments now apply."
+    }
+  ]
+}

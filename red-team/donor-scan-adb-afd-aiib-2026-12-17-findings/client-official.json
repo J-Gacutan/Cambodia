@@ -1,0 +1,59 @@
+{
+  "lens": "Client official reading it cold",
+  "findings": [
+    {
+      "id": "CO-1",
+      "severity": "fatal",
+      "quote": "There is no AIIB project on mangroves or seagrass in Cambodia. None of the three banks has a dedicated blue carbon or carbon-credit project there.",
+      "location": "Finding",
+      "defect": "Unsupported negative stated flatly at the top, while Limits admits the AIIB list did not load, ADB's page was blocked and the FFEM database was not checked.",
+      "reader_action": "Takes 'no AIIB project' and 'no dedicated blue carbon project' as confirmed, drops AIIB and ADB/AFD blue carbon pipeline from partner mapping, and is caught out when ADB or the Ministry names one.",
+      "fix_direction": "Rewrite as 'none found in the sources checked', name what was and was not searched in the Finding itself, and move the Limits caveat up beside it."
+    },
+    {
+      "id": "CO-2",
+      "severity": "major",
+      "quote": "Mangrove targets: 30,000 ha mapped, demarcated and titled, 130 ha planted, and productivity raised on 1,175 ha (1,100 ha in the project manual's main text).",
+      "location": "The ADB and AFD project, bullets",
+      "defect": "Targets are listed beside status 'Active' with no label that they are design targets, and the conflicting 1,175 versus 1,100 ha figures are left unresolved with no source document named.",
+      "reader_action": "Quotes a hectare figure to the Ministry or ADB as the project's commitment or delivery, and is contradicted by the other document.",
+      "fix_direction": "Label as design targets, cite the exact document and version for each figure, and say which governs."
+    },
+    {
+      "id": "CO-3",
+      "severity": "major",
+      "quote": "about 5,400 ha in all, against a target of about 1,300 ha. Final sites were still to be chosen.",
+      "location": "Shortlisted mangrove areas bullet",
+      "defect": "The 1,300 ha target is not reconcilable with the 130 ha planted or 1,175 ha productivity targets above, 'still to be chosen' has no date or source, and the reader cannot tell what the 1,300 ha refers to.",
+      "reader_action": "Treats 5,400 ha as available restoration area or tenure data and plans a seed grant overlap or avoidance on it.",
+      "fix_direction": "State what the 1,300 ha measures, date the site-selection status and its source, and mark the shortlist as provisional."
+    },
+    {
+      "id": "CO-4",
+      "severity": "major",
+      "quote": "reductions of 97,032 tCO2e a year from mangroves and 8,731 from seagrass. These are design-stage estimates, not verified credits.",
+      "location": "Carbon bullet",
+      "defect": "Precise five-digit figures with no source, method, baseline or period, and no note on whether they are gross or net or include the 30,000 ha; the caveat is one sentence and the figures could be lifted alone.",
+      "reader_action": "Lifts the numbers into a brief as the project's mitigation outcome, or uses them to argue carbon is already counted, undermining the stated carbon accounting gap.",
+      "fix_direction": "Cite the source document and page, state the basis and period, and label as ex-ante design estimates beside the figures."
+    },
+    {
+      "id": "CO-5",
+      "severity": "major",
+      "quote": "The apparent gap is carbon accounting, crediting and benefit-sharing.",
+      "location": "What this means for CI",
+      "defect": "The recommendation outruns the evidence: ADB's page was blocked, no delivery data was seen, and the project's own carbon estimates and safeguard or benefit-sharing design are not reviewed, so the gap is inferred from absence.",
+      "reader_action": "Positions the Seed Fund around a gap that ADB or AFD may already cover, then cannot defend it to ADB.",
+      "fix_direction": "Frame the gap as a hypothesis to test against the project documents and say what evidence would confirm it."
+    },
+    {
+      "id": "CO-6",
+      "severity": "minor",
+      "quote": "Agencies | MAFF executes; Fisheries Administration, MoE and Khmer Enterprise implement",
+      "location": "Project table",
+      "defect": "MAFF, MoE, AFD, AIIB, FFEM and 'seed grant' are used without expansion or explanation, and the table gives no source or access date for any row.",
+      "reader_action": "Cannot check or cite the table and loses trust in a note that names no URL for any claim.",
+      "fix_direction": "Expand acronyms on first use and add a source and access date per row or a source list."
+    }
+  ]
+}

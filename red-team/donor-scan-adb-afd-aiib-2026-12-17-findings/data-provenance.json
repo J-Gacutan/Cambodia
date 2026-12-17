@@ -1,0 +1,66 @@
+{
+  "lens": "Data provenance",
+  "check_groups": {
+    "a_procurement": "PARTLY WRONG/UNDISCLOSED. Unit values and counts match the 14 Dec 2026 plan (MoE CP-01 53,780 x about 25, AFD loan, p.7; FIA CP-02 89,750, Q1/2027, p.8-9; monitoring NC-07 265,000, Q3/2027, p.20). Mapping appears twice (NC-06: 119,000 Q4/2026 under NC0006, and 119,100 Q3/2026 under NC0008, p.20-21). No mangrove or mapping package is in the awarded section C (p.21+), but the Fisheries Productivity Structure (seagrass anti-trawling) is awarded to Marine Conservation Cambodia, USD 2,803,135, signed 30 Nov 2023, to 30 Jun 2029. The MoE package (Q3/2026) and one mapping entry (Q3/2026) have advertisement dates already past at 17 Dec 2026.",
+    "b_19_63M_and_tCO2e": "PARTLY WRONG. USD 19.63M is CCA p.4 output 2.2: standalone (100%) adaptation cost for mangrove demarcation, mapping, planting, productivity and infrastructure support, and also covers salt-enterprise/agricultural SLR protection; it is not a mangrove-only figure. 97,032 tCO2e/yr and 8,730.89 are CCA p.5 / TACR2 p.6 and are avoided-loss estimates (mangrove extent protected to prevent biomass loss; seagrass trawl-damage removal assuming 7% per-year decline), not sequestration from planting. The 97,032 sits in a row grouping mangrove management, farm and salt-pan protection and regeneration. Draft's 'design-stage estimates, not verified credits' is right but omits avoided-loss basis.",
+    "c_5400_and_1300_ha": "CONFIRMED with caveat. 5,405 ha: CPF p.15 (four areas: Koh Kong Bay 751, Srea Ambell 664, Kampong Prek Smach 3,689, Kep 299) and TACR1 p.460 / TACR2 p.44 (41 sites in 21 CFi/CPAs shortlisted from a 9,375 ha long list). TACR3 p.191 labels the same four-area table 'long list'. Target 1,306 ha (130 + 1,176): TACR2 p.44, CPF p.15. Three-quarters of the 5,405 ha is in Kampong Prek Smach (3,689 ha, accretion model); draft does not say. Printed totals do not sum exactly (INDEX.md).",
+    "d_biodiversity_corridors": "CONFIRMED at secondary level. TACR1 p.316 and p.319: ADB BCCP financed state-land titling for CPAs with mangrove cover in Peam Kasaob/Krasaob, Koh Kong; p.324: contracted community members at Boeung Krachang CPA produced mangrove seedlings. The source's titled area is 246,250 ha of the whole sanctuary, not mangrove-only. Described only through SCMFP design reports; no BCCP project document was checked.",
+    "e_financing_and_closing": "CONFIRMED with gaps. PAM p.12 and p.73: ADB OCR loan 41.0, ADF grants 5+15+2=22, IFNIF/AIF loan 10.0, AFD loan 20.0, government 11.0, total 104.0 (plan p.1 agrees). Closing 28 Feb 2030 matches plan p.1 and PAM p.21; physical completion is 31 Aug 2029 (PAM p.21) and is not stated in the draft. 'Approved December 2022' unchecked (PAM p.688 hit is an annex date). 'Loan equivalent to USD 20M' wording unchecked (PAM states USD 20.0m). Seagrass 250,000 ha target unchecked (my grep hit riel prices, not hectares)."
+  },
+  "findings": [
+    {
+      "id": "DP-1",
+      "severity": "major",
+      "quote": "Mangrove mapping: about USD 119,000.",
+      "location": "Procurement still open",
+      "defect": "The plan lists mangrove mapping twice (NC-06 at 119,000 for Q4/2026 and NC-06 at 119,100 for Q3/2026, different package IDs NC0006 and NC0008), and a Q3/2026 advertisement date has already passed, so the package may already be advertised; the draft gives one undated line.",
+      "reader_action": "Treats mapping as one open future package when it may be a duplicate entry or already in bidding, and mis-times any CI approach or deconflicts nothing.",
+      "fix_direction": "State both entries and their advertisement quarters, say it is unclear whether they are duplicates or whether bidding has started, and give the MoE package's Q3/2026 date likewise."
+    },
+    {
+      "id": "DP-2",
+      "severity": "major",
+      "quote": "Seagrass: protected with anti-trawling structures.",
+      "location": "The ADB and AFD project",
+      "defect": "The plan's awarded section shows the Fisheries Productivity Structure contract (anti-trawling structures with CFi consultation) already awarded to Marine Conservation Cambodia for USD 2,803,135, 30 Nov 2023 to 30 Jun 2029; the draft's 'Procurement still open' framing omits that the seagrass component is contracted and names a likely partner.",
+      "reader_action": "Misses an existing implementer in the same geography and proposes duplicative seagrass or community work.",
+      "fix_direction": "Add an awarded-contracts line citing section C of the plan (p.21 onward), with contractor, value and term."
+    },
+    {
+      "id": "DP-3",
+      "severity": "major",
+      "quote": "Budget: USD 19.63M of climate adaptation finance for the mangrove and nature-based component.",
+      "location": "The ADB and AFD project, Budget bullet",
+      "defect": "CCA p.4 attributes 19.63M (100% standalone adaptation cost) to output 2.2, which also covers salt-pan and agricultural SLR protection and infrastructure support; it is not a mangrove-only budget.",
+      "reader_action": "Cites 19.63M as the mangrove restoration envelope when sizing duplication or co-financing.",
+      "fix_direction": "Describe what output 2.2 includes and cite CCA p.4; do not present it as a mangrove budget."
+    },
+    {
+      "id": "DP-4",
+      "severity": "major",
+      "quote": "reductions of 97,032 tCO2e a year from mangroves and 8,731 from seagrass.",
+      "location": "The ADB and AFD project, Carbon bullet",
+      "defect": "CCA p.5 and TACR2 p.6 derive these as avoided losses (protection against biomass loss; removal of trawling with an assumed 7% yearly seagrass decline), grouped in a row with salt-pan protection and regeneration, which the draft does not say.",
+      "reader_action": "Reads them as sequestration from the 130 ha of planting or as creditable removals and builds crediting logic on them.",
+      "fix_direction": "State the avoided-loss basis and the assumed seagrass decline rate."
+    },
+    {
+      "id": "DP-5",
+      "severity": "minor",
+      "quote": "about 5,400 ha in all, against a target of about 1,300 ha. Final sites were still to be chosen.",
+      "location": "Shortlisted mangrove areas bullet",
+      "defect": "Figures are right (5,405 ha CPF p.15, TACR1 p.460, TACR2 p.44; 1,306 ha TACR2 p.44) but the 5,405 ha is a 2022 design shortlist labelled 'long list' in TACR3 p.191, is 68% Kampong Prek Smach, and the 1,306 ha is a planting-intervention target made of 130 ha and 1,176 ha productivity.",
+      "reader_action": "Reads the shortlist as current project sites and the 1,300 ha as all planting.",
+      "fix_direction": "Add 'design-stage, 2022-23' and the Kampong Prek Smach share; keep the 130 ha planting versus productivity split."
+    },
+    {
+      "id": "DP-6",
+      "severity": "minor",
+      "quote": "Status: Active; approved December 2022, closes 28 February 2030",
+      "location": "Project table, Status row",
+      "defect": "28 Feb 2030 is the project closing date (plan p.1, PAM p.21) but physical completion is 31 Aug 2029; draft omits it, and 'approved December 2022' and 'loan equivalent to USD 20M' were not traced to a page.",
+      "reader_action": "Plans partner activity to 2030 when physical works end August 2029.",
+      "fix_direction": "Add physical completion 31 Aug 2029 and cite a page for the approval date, or drop it."
+    }
+  ]
+}
