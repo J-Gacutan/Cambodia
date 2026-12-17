@@ -184,13 +184,13 @@ export default function AccountsPage() {
             setExportError(null);
           }}
         >
-          Export displayed account CSV
+          Export SEEA account CSV
         </Button>
         <p className="khm-accounts-method">
-          Exports the {place} mangrove extent account
+          Exports the {place} SEEA extent account
           {place === "Coastal four" ? ", including the province split," : " for this province,"}{" "}
-          with an audit trail. Displayed hectares follow the page rounding. Snapshot hectares stay
-          as measured. Draft / UNVERIFIED.
+          with an audit trail. Stock columns keep the measured hectares. Additions and reductions
+          stay <code>..</code>. Draft / UNVERIFIED.
         </p>
         {exportError && (
           <Alert variant="warning" title="Export not written" isInline>
