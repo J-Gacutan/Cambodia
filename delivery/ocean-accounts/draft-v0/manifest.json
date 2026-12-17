@@ -1,0 +1,18 @@
+{
+  "snapshot_id": "ocean-accounts-draft-v0",
+  "built": "2026-12-17T12:30:03Z",
+  "public_ready": false,
+  "accounts_clearance": "not_cleared",
+  "status": "Draft / UNVERIFIED",
+  "not_in_open_cleared_pin": true,
+  "files": [
+    "snapshot.json",
+    "seea_extent_account.csv",
+    "seea_extent_account_provinces.csv",
+    "seea_extent_timeseries.csv",
+    "seea_extent_timeseries_provinces.csv",
+    "seea_extent_year_2015.csv",
+    "gaps.csv",
+    "seea_extent_account_notes.md"
+  ]
+}

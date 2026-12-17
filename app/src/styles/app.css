@@ -17,6 +17,8 @@
 .khm-shell .pf-v6-c-page__main {
   height: auto;
   max-height: none;
+  min-width: 0;
+  max-width: 100%;
   overflow: visible;
 }
 .khm-banner {
@@ -1047,6 +1049,93 @@
 .khm-licence-table th {
   font-weight: 600;
 }
+.khm-accounts {
+  max-width: min(68rem, 100%);
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+.khm-accounts-kicker {
+  margin: 0 0 0.35rem;
+  font-size: 0.875rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--pf-t--global--text--color--subtle, #4d4d4d);
+}
+.khm-accounts-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.75rem 0;
+}
+.khm-accounts .khm-accounts-banner,
+.khm-accounts .khm-accounts-banner * {
+  white-space: normal;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.khm-accounts-banner {
+  margin: 0.75rem 0 1rem;
+}
+.khm-accounts-lead,
+.khm-accounts-method,
+.khm-accounts-foot {
+  max-width: 52rem;
+}
+.khm-accounts section {
+  margin-block: 1.5rem;
+}
+.khm-accounts-table-wrap {
+  overflow-x: auto;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+.khm-accounts-table {
+  width: max-content;
+  min-width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+}
+.khm-accounts-table caption {
+  text-align: start;
+  margin-block-end: 0.4rem;
+  font-size: 0.875rem;
+}
+.khm-accounts-table th,
+.khm-accounts-table td {
+  text-align: start;
+  vertical-align: top;
+  padding: 0.4rem 0.55rem;
+  border-block-end: 1px solid var(--pf-t--global--border--color--default);
+  white-space: nowrap;
+}
+.khm-accounts-table th {
+  font-weight: 600;
+}
+.khm-accounts-notes {
+  white-space: pre-wrap;
+  max-width: 52rem;
+  padding: 0.75rem 0.9rem;
+  background: var(--pf-t--global--background--color--secondary--default, #f0f0f0);
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+.khm-accounts-refused {
+  max-width: 52rem;
+}
+.khm-accounts-downloads {
+  margin-block-start: 0.75rem;
+}
+.khm-accounts-chart {
+  display: block;
+  width: min(100%, 40rem);
+  max-width: 100%;
+  height: auto;
+  margin: 0.5rem 0 1rem;
+  background: var(--pf-t--global--background--color--secondary--default, #f6f6f6);
+}
+
 @media (max-width: 47.9375rem) {
   .khm-banner {
     font-size: 0.875rem;
@@ -1056,6 +1145,9 @@
     min-width: 0;
     overflow: hidden;
     text-overflow: ellipsis;
+  }
+  .khm-masthead-links {
+    display: none;
   }
   .khm-map-workspace {
     grid-template-columns: 1fr;

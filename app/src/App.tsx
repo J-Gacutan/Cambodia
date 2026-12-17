@@ -35,6 +35,7 @@ const MapPage = lazy(() => import("./pages/MapPage"));
 const CasesPage = lazy(() => import("./pages/CasesPage"));
 const LicencePage = lazy(() => import("./pages/LicencePage"));
 const AboutPage = lazy(() => import("./pages/AboutPage"));
+const AccountsPage = lazy(() => import("./pages/AccountsPage"));
 
 function useBelowMd() {
   const [below, setBelow] = useState(() => window.matchMedia("(max-width: 47.9375rem)").matches);
@@ -58,6 +59,8 @@ function route(hash: string) {
       return <CasesPage />;
     case "act":
       return <LicencePage />;
+    case "accounts":
+      return <AccountsPage />;
     case "licence":
     case "law":
     case "about":
@@ -80,6 +83,7 @@ export default function App() {
   const currentStep = stepFromHash(hash);
   const path = hashPath(hash);
   const onAbout = path === "about" || path === "licence" || path === "law";
+  const onAccounts = path === "accounts";
 
   useEffect(() => {
     document.title = publicReady
@@ -123,6 +127,7 @@ export default function App() {
       </MastheadMain>
       <MastheadContent>
         <div className="khm-masthead-links">
+          <a href="#accounts">Accounts</a>
           <a href="#about">About</a>
           <a href="#licence">Licence</a>
         </div>
@@ -194,6 +199,14 @@ export default function App() {
                         onClick={() => setNavOpen(false)}
                       >
                         5. Act
+                      </NavItem>
+                      <NavItem
+                        itemId="#accounts"
+                        to="#accounts"
+                        isActive={onAccounts}
+                        onClick={() => setNavOpen(false)}
+                      >
+                        Accounts
                       </NavItem>
                       <NavItem itemId="#about" to="#about" isActive={onAbout} onClick={() => setNavOpen(false)}>
                         About
