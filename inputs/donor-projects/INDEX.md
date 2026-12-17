@@ -1,6 +1,6 @@
 # ADB, AFD and AIIB project documents: index
 
-Added 17 Dec 2026 (`khm-6yv`). PDFs are public disclosures but are kept local and out of git, because this repository is public and no reuse licence was confirmed for any of them. Cite findings with the source URL. Indexed files are copied to `rag/sources/`; the corpus is `3371a6d437df` (60 documents, 8,868 chunks).
+Added 17 Dec 2026 (`khm-6yv`). PDFs are public disclosures but are kept local and out of git, because this repository is public and no reuse licence was confirmed for any of them. Cite findings with the source URL. Indexed files are copied to `rag/sources/`; the corpus is `e054ee695f31` (62 documents, 9,822 chunks).
 
 SCMFP = Sustainable Coastal and Marine Fisheries Project, ADB 53261-001, co-financed by AFD. `<ADB>` = `https://www.adb.org/sites/default/files/project-documents/53261/53261-001-`.
 
@@ -9,6 +9,7 @@ SCMFP = Sustainable Coastal and Marine Fisheries Project, ADB 53261-001, co-fina
 | `../desk-checks/adb-scmfp-pam-2022-en.pdf` (already held) | 1087 | Nov 2022 | `adb-scmfp-pam-2022` | `<ADB>pam-en.pdf` |
 | `adb-53261-procurement-plan-2026-12-14.pdf` | 25 | 14 Dec 2026 | `adb-scmfp-procurement-plan-2026` | `<ADB>pp-en.pdf` (URL always serves the latest version) |
 | `adb-53261-climate-change-assessment-2022.pdf` | 5 | Nov 2022 | `adb-scmfp-climate-assessment-2022` | https://www.adb.org/sites/default/files/linked-documents/53261-001-cca.pdf |
+| `adb-53261-tacr1-part3-2023.pdf` (Part III; about 80% repeats the PAM, 854 of 905 chunks flagged duplicate) | 532 | Jan 2023 | `adb-scmfp-tacr1-2023` | `<ADB>tacr-en_1.pdf` |
 | `adb-53261-tacr2-2023.pdf` (Part IV) | 368 | Jan 2023 | `adb-scmfp-tacr2-2023` | `<ADB>tacr-en_2.pdf` |
 | `adb-53261-tacr3-part5-2023.pdf` (Part V) | 410 | Jan 2023 | `adb-scmfp-tacr3-2023` | `<ADB>tacr-en_3.pdf` |
 | `adb-53261-community-participation-framework-2022.pdf` | 77 | Oct 2022 | `adb-scmfp-cpf-2022` | `<ADB>rf-en_0.pdf` |
@@ -28,5 +29,4 @@ SCMFP = Sustainable Coastal and Marine Fisheries Project, ADB 53261-001, co-fina
 
 ## Not obtained
 
-- `<ADB>tacr-en_1.pdf`: over the 10 MB fetch limit. Needs a manual download.
 - https://www.adb.org/projects/53261-001/main: 403 to automated fetch.
