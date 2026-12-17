@@ -18,7 +18,7 @@ import {
   type OceanAccountsSnapshot
 } from "../lib/oceanAccounts";
 import {
-  buildMangroveAccountCsv,
+  buildMangroveAccountPackage,
   mangroveExportFilename
 } from "../lib/oceanAccountsExport";
 import { AccountsChart } from "./AccountsChart";
@@ -173,8 +173,7 @@ export default function AccountsPage() {
               return;
             }
             const generatedAt = new Date().toISOString();
-            const csv = buildMangroveAccountCsv(snapshot, place, snapshotSha256, generatedAt);
-            const blob = new Blob([csv], { type: "text/csv;charset=utf-8" });
+            const blob = buildMangroveAccountPackage(snapshot, place, snapshotSha256, generatedAt);
             const url = URL.createObjectURL(blob);
             const link = document.createElement("a");
             link.href = url;
@@ -184,12 +183,12 @@ export default function AccountsPage() {
             setExportError(null);
           }}
         >
-          Export SEEA account CSV
+          Export SEEA account
         </Button>
         <p className="khm-accounts-method">
-          Exports the {place} SEEA extent account
-          {place === "Coastal four" ? ", including the province split," : " for this province,"}{" "}
-          with an audit trail. Stock columns keep the measured hectares. Additions and reductions
+          Exports the {place} net-only SEEA extent account
+          {place === "Coastal four" ? ", including one row per province," : ""} with companion notes
+          and an audit trail. Stock columns keep the measured hectares. Additions and reductions
           stay <code>..</code>. Draft / UNVERIFIED.
         </p>
         {exportError && (
