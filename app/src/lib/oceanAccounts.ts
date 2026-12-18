@@ -157,6 +157,21 @@ export const oceanAccountsSnapshotSchema = z.object({
   screen_truth: z.string(),
   sdf: z.string(),
   accounting_bot: z.string(),
+  measure: z
+    .object({
+      source_files: z
+        .object({
+          l20: z.object({ path: z.string(), sha256: z.string() }).optional(),
+          gmw_1996: z
+            .object({ file: z.string(), sha256: z.string(), zenodo: z.string() })
+            .optional(),
+          gmw_2025: z
+            .object({ file: z.string(), sha256: z.string(), zenodo: z.string() })
+            .optional()
+        })
+        .optional()
+    })
+    .optional(),
   downloads: z.object({
     extent_csv: z.string(),
     province_csv: z.string(),
@@ -171,12 +186,26 @@ export const oceanAccountsSnapshotSchema = z.object({
 export type OceanAccountsSnapshot = z.infer<typeof oceanAccountsSnapshotSchema>;
 
 export async function loadOceanAccountsSnapshot(): Promise<OceanAccountsSnapshot> {
+  const loaded = await loadOceanAccountsSnapshotWithHash();
+  return loaded.snapshot;
+}
+
+/** Load the snapshot and hash the exact bytes served to this page. */
+export async function loadOceanAccountsSnapshotWithHash(): Promise<{
+  snapshot: OceanAccountsSnapshot;
+  snapshotSha256: string;
+}> {
   const res = await fetch(oceanAccountsUrl("snapshot.json"));
   if (!res.ok) {
     throw new Error(`Ocean Accounts snapshot missing (${res.status})`);
   }
-  const raw: unknown = await res.json();
-  return oceanAccountsSnapshotSchema.parse(raw);
+  const bytes = await res.arrayBuffer();
+  const digest = await crypto.subtle.digest("SHA-256", bytes);
+  const snapshotSha256 = [...new Uint8Array(digest)]
+    .map((byte) => byte.toString(16).padStart(2, "0"))
+    .join("");
+  const raw: unknown = JSON.parse(new TextDecoder().decode(bytes));
+  return { snapshot: oceanAccountsSnapshotSchema.parse(raw), snapshotSha256 };
 }
 
 export async function loadOceanAccountsNotes(): Promise<string> {
